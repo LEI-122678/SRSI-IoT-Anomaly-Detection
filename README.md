@@ -22,7 +22,8 @@ Este repositório reúne o código, os protocolos e os resultados de uma investi
 | [Centralizado vs. federado](docs/results/centralized-vs-federated.md) | Comparação quantitativa |
 | [Limitações](docs/results/limitations.md) | Validade e alcance das conclusões |
 | [Reprodutibilidade](docs/reproducibility.md) | Ambiente, scripts e precauções |
-| [Demonstração federada e segurança](docs/federated-security-demo.md) | Simulação Flower de 20 rondas e ataque de model poisoning |
+| [Demonstração federada e segurança](docs/federated-security-demo.md) | Simulações históricas Flower/Ray e model poisoning |
+| [Protocolo de segurança da Fase 1A](docs/experiments/security-protocol.md) | Infraestrutura benigna Flower in-process |
 
 
 ## Objetivos
@@ -163,7 +164,6 @@ São necessários Python compatível com [`requirements.txt`](requirements.txt),
 ```powershell
 git clone https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection.git
 cd SRSI-IoT-Anomaly-Detection
-git switch goncalo
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -260,6 +260,12 @@ e as limitações:
 
 ---
 
+## Infraestrutura experimental de segurança
+
+A V2-C Final é a avaliação reservada dos 18 modelos definitivos. A demonstração histórica de segurança usou Flower/Ray em dados internos. A infraestrutura da Fase 1A usa os mesmos conjuntos internos e agrega os cinco clientes em sequência no processo principal com Flower in-process. O protocolo fixa 20 rondas e guarda separadamente os checkpoints de menor perda de validação e da última ronda.
+
+A telemetria reporta tempos, RSS do processo partilhado e bytes dos tensores serializados. O tráfego real de rede e a execução distribuída estão fora das medições deste backend. Consulta o [protocolo](docs/experiments/security-protocol.md) para os comandos de verificação e a descrição dos artefactos.
+
 ## Limitações científicas
 
 - **IPs de origem não são necessariamente dispositivos físicos.**
@@ -283,21 +289,15 @@ Os CSV/JSON versionados são a referência para as tabelas e gráficos científi
 
 ## Validação técnica do protótipo
 
-Foram realizados quatro testes automáticos:
-- GRU, LSTM e Transformer: forward e cálculo de gradientes.
-- Flower/FedAvg: agregação ponderada com parâmetros sintéticos.
-- Resultado: 4 testes aprovados.
+A suite valida o ambiente, o forward e os gradientes dos três modelos e a agregação ponderada do Flower. Os testes da Fase 1A cobrem partições, scaler, metadados, métricas, reprodutibilidade, hashes, checkpoints e proteção contra sobrescrita.
 
 Os 18 checkpoints finais V2-C foram carregados nas arquiteturas
 correspondentes com `strict=True`. Os seis artefactos JSON/CSV
 finais também foram verificados.
 
-Para executar os testes: `python -m pytest tests/ -v`.
+Executar a suite local com `.\.venv\Scripts\python.exe -B -m pytest -p no:cacheprovider -q`. Os testes de integração in-process usam dados sintéticos.
 
-Os quatro testes automáticos não constituem uma bateria
-exaustiva de testes de integração Flower.
-
-Foram, contudo, executadas simulações federadas completas
+Na demonstração histórica foram executadas simulações federadas completas
 com cinco clientes e 20 rondas, incluindo um cenário
 benigno e outro com model poisoning.
 

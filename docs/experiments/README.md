@@ -43,6 +43,10 @@ Os três IPs reservados para a avaliação final V2-C
 não foram utilizados. Por isso, esta experiência
 não altera os 18 resultados finais V2-C.
 
+## Infraestrutura experimental de segurança — Fase 1A
+
+O [protocolo da Fase 1A](security-protocol.md) usa exclusivamente o treino e a validação internos da V2-C. O runner benigno executa os cinco clientes em sequência com agregação Flower in-process. Esta execução tem resultados próprios em `results/security/`, separados da V2-C Final e da demonstração histórica Flower/Ray. A telemetria mede bytes dos tensores serializados. O tráfego real de rede exige uma medição no transporte.
+
 ## Leitura recomendada
 
 Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C](v2c.md) e termina em [comparação centralizada/federada](../results/centralized-vs-federated.md) e [limitações](../results/limitations.md).

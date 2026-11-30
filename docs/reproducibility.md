@@ -53,14 +53,35 @@ A avaliação oficial foi executada uma vez através de `src/evaluation/evaluate
 - [`v2c_final_mixed_ips_summary.csv`](../results/tables/v2c_final_mixed_ips_summary.csv)
 - [`v2c_final_results_consolidated.json`](../results/v2c_final_results_consolidated.json)
 
-## Verificações não destrutivas
+## Verificações locais sem treino nos dados internos
 
 ```powershell
-python -m compileall -q src tests
-python -m pytest -q
+.\.venv\Scripts\python.exe -B -m pytest -p no:cacheprovider -q
+.\.venv\Scripts\python.exe -B -m pip check
+.\.venv\Scripts\python.exe -B -m src.federated.run_experiment --model gru --seed 42 --check-only
 ```
 
-A execução do `pytest` depende das ferramentas efetivamente instaladas. `compileall` verifica sintaxe, mas não substitui testes de integração; o projeto contém um conjunto limitado de testes automatizados.
+Os testes usam dados sintéticos nas verificações da infraestrutura. O modo `--check-only` lê os dados internos sem treinar, sem escrever resultados e sem abrir os dados da V2-C Final.
+
+## Referência benigna da Fase 1A
+
+O [runner in-process](experiments/security-protocol.md) usa a agregação ponderada do Flower e clientes sequenciais em CPU. As execuções ficam em `results/security/`. O manifesto regista o commit e o estado local, além dos hashes do código Python, protocolo, configuração, dados e estados dos modelos. Os relatórios anteriores da V2-C Final ficam em `results/models/`, `results/federated/` e `results/tables/`. A demonstração histórica Flower/Ray tem os seus próprios resultados em `results/demonstration/`.
+
+Os bytes registados pelo runner correspondem aos tensores serializados. A distribuição por workers e o tráfego real de rede requerem medições no backend distribuído.
+
+### Reprodutibilidade e portabilidade da Fase 1A
+
+Os nove manifestos registam Windows AMD64, Python 3.14.3, PyTorch 2.15.0, Flower 1.44.0, Ray 2.60.0, NumPy 2.5.5, pandas 3.1.1, scikit-learn 1.9.1 e psutil 7.2.2. O treino de referência usou CPU, uma thread PyTorch, algoritmos determinísticos e ordem fixa de clientes. Ray estava instalado e inativo no backend in-process.
+
+No ambiente original, duas execuções sintéticas com configuração e seed idênticas já tinham produzido os mesmos hashes de estados e as mesmas métricas determinísticas. Na auditoria de encerramento, reconstruíram-se apenas os nove modelos iniciais, sem treino. Os nove SHA-256 dos estados coincidiram com os manifestos. Esta verificação confirma a inicialização local. A matriz real foi preservada sem repetir as nove experiências.
+
+Os 18 checkpoints carregaram com `strict=True` localmente e na revisão externa, e os hashes dos estados guardados coincidiram. O hash do ficheiro `.pt` verifica os bytes do artefacto arquivado. O hash do estado verifica os nomes, tipos, formas e valores binários dos tensores. A reprodução numérica compara saídas ou métricas com uma tolerância explícita. A reprodução bit a bit exige igualdade de bytes e é uma condição mais forte.
+
+A revisão externa obteve hashes de inicialização diferentes ao recriar os modelos no seu ambiente. A causa específica da diferença ficou indeterminada. A igualdade binária de uma nova inicialização ou treino entre versões de PyTorch e Python, sistemas operativos ou plataformas precisa de verificação própria. O carregamento e a integridade dos pesos arquivados são verificações distintas da recriação desses pesos.
+
+### Arquivo científico e controlo de versões
+
+Os manifestos, configurações efetivas, relatórios, históricos e telemetrias das nove execuções, bem como os consolidados e figuras da matriz aprovada, estão explicitamente elegíveis para versionamento em `results/security/`. A política Git preserva os bytes dos artefactos arquivados e os finais de linha originais dos ficheiros de código e protocolo referidos pelos hashes. Os 18 checkpoints ficam no ZIP de revisão, com os SHA-256 dos ficheiros e dos estados no manifesto. Os dados, índices e restantes binários de treino permanecem excluídos do Git.
 
 ## Preservação do histórico
 
@@ -68,23 +89,15 @@ O commit `aebb592` na branch `goncalo` guarda o código V2-C final, os relatóri
 
 ## Testes automáticos e validação técnica
 
-Executar a partir da raiz do repositório:
-
-`python -m pytest tests/ -v`
-
-- `tests/test_models.py`: forward e gradientes dos três modelos.
-- `tests/test_fedavg.py`: agregação ponderada Flower/FedAvg
-  utilizando parâmetros sintéticos.
-
-Resultado observado: 4 testes aprovados.
+A suite inclui testes de modelos, ambiente e FedAvg, mais testes sintéticos da Fase 1A para validação de dados, reprodutibilidade, métricas, checkpoints, manifestos e telemetria.
 
 Adicionalmente, os 18 checkpoints finais foram carregados
 com `strict=True` e os seis artefactos finais JSON/CSV
 foram verificados.
 
 
-Foram também executadas simulações federadas completas
-com Flower, envolvendo cinco clientes lógicos e 20 rondas
+Na demonstração histórica foram executadas simulações federadas completas
+com Flower/Ray, envolvendo cinco clientes lógicos e 20 rondas
 de treino, tanto num cenário benigno como num cenário
 com um cliente malicioso.
 

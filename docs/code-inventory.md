@@ -13,7 +13,8 @@ Este inventário identifica os scripts Python do projeto **SRSI — Deteção de
 | V2-C — separação e validação interna | `src/preprocessing/prepare_v2_ip_generalization.py`, `src/preprocessing/prepare_v2c_internal_validation.py`, `src/training/train_v2c.py`, `src/federated/run_flower_simulation_v2c.py` |
 | V2-C — treino final | `src/training/train_v2c_final.py`, `src/federated/run_flower_simulation_v2c_final.py` |
 | V2-C — avaliação final (já realizada) | `src/evaluation/evaluate_v2c_final.py` |
-| Demonstração de segurança — Flower e model poisoning | `src/federated/demo_20rounds_benign.py`, `src/federated/demo_20rounds_malicious.py`, `src/federated/demo_malicious_client.py` |
+| Demonstração histórica de segurança — Flower/Ray e model poisoning | `src/federated/demo_20rounds_benign.py`, `src/federated/demo_20rounds_malicious.py`, `src/federated/demo_malicious_client.py` |
+| Fase 1A — referência benigna Flower in-process | `src/federated/run_experiment.py`, `configs/security_experiments.json` |
 
 Os scripts exploratórios e as experiências anteriores continuam arquivados por razões de rastreabilidade. **Não voltar a executar o teste final V2-C** nem utilizar os seus resultados para selecionar modelos.
 
@@ -24,6 +25,8 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 | [`gru.py`](../src/models/gru.py) | Definição do modelo GRU. |
 | [`lstm.py`](../src/models/lstm.py) | Definição do modelo LSTM. |
 | [`transformer.py`](../src/models/transformer.py) | Definição do modelo Transformer. |
+
+O módulo [`factory.py`](../src/models/factory.py) instancia as arquiteturas da Fase 1A com os parâmetros históricos e calcula hashes dos estados dos modelos.
 
 ## `src/preprocessing/`
 
@@ -65,6 +68,8 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 | [`train_v2c_final.py`](../src/training/train_v2c_final.py) | Treino centralizado final V2-C, segundo o protocolo congelado. |
 
 ## `src/federated/`
+
+Na Fase 1A, [`experiment_data.py`](../src/federated/experiment_data.py) valida os artefactos internos, [`local_training.py`](../src/federated/local_training.py) executa o treino benigno, [`run_experiment.py`](../src/federated/run_experiment.py) gere rondas e proveniência e [`telemetry.py`](../src/federated/telemetry.py) regista tempos, RSS e bytes dos tensores serializados. O runner in-process usa o mesmo processo para os cinco clientes. Os lançadores históricos de Flower/Ray correspondem aos percursos de simulação distribuída e a medição de tráfego real requer instrumentação de transporte.
 
 | Script | Responsabilidade |
 |---|---|
@@ -124,11 +129,9 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 
 ## Testes automatizados
 
-- [`test_models.py`](../tests/test_models.py): testes de
-  forward e gradientes de GRU, LSTM e Transformer.
-- [`test_fedavg.py`](../tests/test_fedavg.py): teste
-  de agregação ponderada com parâmetros sintéticos.
-- `tests/test_environment.py`: verificação manual do ambiente,
-  não recolhida automaticamente pelo pytest.
+- [`test_models.py`](../tests/test_models.py) verifica forward e gradientes de GRU, LSTM e Transformer.
+- [`test_fedavg.py`](../tests/test_fedavg.py) verifica a agregação ponderada Flower com parâmetros sintéticos.
+- [`test_environment.py`](../tests/test_environment.py) verifica a integração básica de pandas, NumPy, scikit-learn e PyTorch.
+- [`test_security_experiment.py`](../tests/test_security_experiment.py) verifica o protocolo da Fase 1A, a validação dos dados, a reprodutibilidade, os checkpoints, os manifestos e a telemetria com dados sintéticos.
 
-Executar: `python -m pytest tests/ -v`.
+Executar a partir da raiz com `.\.venv\Scripts\python.exe -B -m pytest -p no:cacheprovider -q`.

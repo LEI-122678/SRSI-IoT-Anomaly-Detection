@@ -1,13 +1,16 @@
-import torch
+"""Basic checks for the installed scientific stack."""
+
+import numpy as np
 import pandas as pd
-import sklearn
+import torch
+from sklearn.preprocessing import StandardScaler
 
-print("PyTorch:", torch.__version__)
-print("Pandas:", pd.__version__)
-print("Scikit-learn:", sklearn.__version__)
 
-print("CUDA disponível:", torch.cuda.is_available())
-
-x = torch.randn(3, 3)
-print("Tensor de teste:")
-print(x)
+def test_environment():
+    frame = pd.DataFrame({"value": [1.0, 3.0, 5.0]})
+    scaled = StandardScaler().fit_transform(frame)
+    tensor = torch.from_numpy(scaled)
+    assert tensor.shape == (3, 1)
+    assert tensor.device.type == "cpu"
+    assert torch.isfinite(tensor).all()
+    np.testing.assert_allclose(scaled.mean(axis=0), [0.0], atol=1e-12)
