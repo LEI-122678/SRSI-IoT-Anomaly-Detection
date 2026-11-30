@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "architecture": "synthetic-federated",
+  "clients": {
+    "c0": 10,
+    "c1": 20,
+    "c2": 30,
+    "c3": 40,
+    "c4": 50
+  },
+  "previous_state": {
+    "weight": [
+      0,
+      0
+    ],
+    "bias": [
+      0
+    ]
+  },
+  "tolerance": {
+    "rtol": 0.00001,
+    "atol": 1e-7
+  },
+  "cases": [
+    {
+      "id": "conforming",
+      "expected_status": "completed",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c2",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c3",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c4",
+          "fixture": "valid",
+          "expected_reasons": []
+        }
+      ]
+    },
+    {
+      "id": "metadata",
+      "expected_status": "insufficient_quorum",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "wrong_round",
+          "expected_reasons": [
+            "wrong_round"
+          ]
+        },
+        {
+          "client": "c2",
+          "fixture": "wrong_architecture",
+          "expected_reasons": [
+            "wrong_architecture"
+          ]
+        },
+        {
+          "client": "c3",
+          "fixture": "unknown_client",
+          "expected_reasons": [
+            "unknown_client"
+          ]
+        },
+        {
+          "client": "c4",
+          "fixture": "unexpected_examples",
+          "expected_reasons": [
+            "unexpected_examples"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "expected_status": "insufficient_quorum",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "tensor_shape",
+          "expected_reasons": [
+            "tensor_shape"
+          ]
+        },
+        {
+          "client": "c2",
+          "fixture": "tensor_dtype",
+          "expected_reasons": [
+            "tensor_dtype"
+          ]
+        },
+        {
+          "client": "c3",
+          "fixture": "tensor_order",
+          "expected_reasons": [
+            "tensor_order"
+          ]
+        },
+        {
+          "client": "c4",
+          "fixture": "tensor_names",
+          "expected_reasons": [
+            "tensor_names"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nonfinite",
+      "expected_status": "completed",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "nan",
+          "expected_reasons": [
+            "nonfinite_tensor"
+          ]
+        },
+        {
+          "client": "c2",
+          "fixture": "infinity",
+          "expected_reasons": [
+            "nonfinite_tensor"
+          ]
+        },
+        {
+          "client": "c3",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c4",
+          "fixture": "valid",
+          "expected_reasons": []
+        }
+      ]
+    },
+    {
+      "id": "duplicates",
+      "expected_status": "completed",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c0",
+          "fixture": "repeat",
+          "expected_reasons": [
+            "duplicate_contribution"
+          ]
+        },
+        {
+          "client": "c1",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c2",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c2",
+          "fixture": "repeat",
+          "expected_reasons": [
+            "duplicate_contribution"
+          ]
+        },
+        {
+          "client": "c4",
+          "fixture": "valid",
+          "expected_reasons": []
+        }
+      ]
+    },
+    {
+      "id": "conforming_outlier",
+      "expected_status": "completed",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c2",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c3",
+          "fixture": "outlier",
+          "expected_reasons": []
+        },
+        {
+          "client": "c4",
+          "fixture": "valid",
+          "expected_reasons": []
+        }
+      ]
+    },
+    {
+      "id": "two_clients",
+      "expected_status": "insufficient_quorum",
+      "entries": [
+        {
+          "client": "c0",
+          "fixture": "valid",
+          "expected_reasons": []
+        },
+        {
+          "client": "c1",
+          "fixture": "valid",
+          "expected_reasons": []
+        }
+      ]
+    },
+    {
+      "id": "empty_round",
+      "expected_status": "insufficient_quorum",
+      "entries": []
+    }
+  ]
+}

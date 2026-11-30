@@ -47,6 +47,10 @@ não altera os 18 resultados finais V2-C.
 
 O [protocolo da Fase 1A](security-protocol.md) usa exclusivamente o treino e a validação internos da V2-C. O runner benigno executa os cinco clientes em sequência com agregação Flower in-process. Esta execução tem resultados próprios em `results/security/`, separados da V2-C Final e da demonstração histórica Flower/Ray. A telemetria mede bytes dos tensores serializados. O tráfego real de rede exige uma medição no transporte.
 
+## Fase 1B — Comparação emparelhada e integridade
+
+O [encerramento científico](phase-1b-summary.md) reúne a reprodução GRU seed 42, o controlo de atrasos programados e a bateria sintética de validação das contribuições. Os resultados da Fase 1A continuam a ser as referências benignas.
+
 ## Leitura recomendada
 
 Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C](v2c.md) e termina em [comparação centralizada/federada](../results/centralized-vs-federated.md) e [limitações](../results/limitations.md).

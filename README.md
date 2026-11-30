@@ -24,6 +24,7 @@ Este repositório reúne o código, os protocolos e os resultados de uma investi
 | [Reprodutibilidade](docs/reproducibility.md) | Ambiente, scripts e precauções |
 | [Demonstração federada e segurança](docs/federated-security-demo.md) | Simulações históricas Flower/Ray e model poisoning |
 | [Protocolo de segurança da Fase 1A](docs/experiments/security-protocol.md) | Infraestrutura benigna Flower in-process |
+| [Encerramento da Fase 1B](docs/experiments/phase-1b-summary.md) | Comparação emparelhada, atrasos programados e integridade estrutural |
 
 
 ## Objetivos
