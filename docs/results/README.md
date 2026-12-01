@@ -1,47 +1,11 @@
 # Resultados experimentais
 
-[← Índice da documentação](../README.md)
+[Documentação](../README.md) · [Síntese final](../experiments/final-experimental-summary.md)
 
-A análise distingue as experiências **V2-B (divisão temporal)** e **V2-C (separação por IP)**. O conjunto de avaliação V2-C já foi utilizado uma vez no protocolo congelado; não é fonte para novas escolhas de hiperparâmetros.
+- **Aprendizagem.** [V2-C global](../../results/tables/v2c_final_evaluation_summary.csv) · [V2-C IPs mistos](../../results/tables/v2c_final_mixed_ips_summary.csv) · [Referências benignas 1A](../../results/security/baseline-matrix-v1/README.md) · [Comparação 5D.2 a três braços](../../results/security/phase-5d2-learning-academic-v1/README.md).
+- **Integridade e robustez.** [Resultados 1B](../experiments/phase-1b-summary.md) · [Bateria 1B.2, edição de leitura](integrity-1b2-readme-utf8.md) · [Agregação robusta 2A–2C](../experiments/phase-2-summary.md).
+- **Privacidade.** [Agregados autorizados da 3A](../../results/security/phase-3a-academic-v1/README.md) · [Indicadores de pertença 3B](../../results/security/membership-phase-3b-v1/README.md) · [Padrões artificiais 3C](../../results/security/pattern-phase-3c-v1/README.md).
+- **Comunicações.** [Matriz WSL2 4A](../../results/security/communication-phase-4a2r2-wsl-v1/README.md) · [Diagnóstico TCP_NODELAY 5B](../experiments/phase-5b-latency-diagnosis-results.md).
+- **Agregação segura e eficiência.** [SecAgg+ 4B.2](../../results/security/secagg-phase-4b2-v1/README.md) · [Protótipo 5C](../experiments/phase-5c-integrated-demonstration-results.md) · [Inferência 5D.2](../experiments/phase-5d2-inference-efficiency-evaluation.md).
 
-## Páginas
-
-- [Comparação centralizada vs. federada](centralized-vs-federated.md)
-- [Limitações e validade das conclusões](limitations.md)
-- [Experiência V2-B](../experiments/v2b.md)
-- [Experiência V2-C](../experiments/v2c.md)
-- [Demonstração Flower e model poisoning](../federated-security-demo.md)
-
-## Resultados da agregação robusta
-
-- [Síntese da Fase 2](../experiments/phase-2-summary.md)
-- [Fase 2A · Manifesto matemático](../../results/security/aggregation-35a19939b8c1409e96df8ac48a385401/manifest.json)
-- [Fase 2B · Manifesto da matriz benigna](../../results/security/utility-phase-2b-v1/utility_manifest.json)
-- [Fase 2C · Manifesto da bateria sintética](../../results/security/robustness-phase-2c-v1/manifest.json)
-
-## Dados publicados
-
-Os CSV em [`results/tables/`](../../results/tables/) e o consolidado [`results/v2c_final_results_consolidated.json`](../../results/v2c_final_results_consolidated.json) contêm as métricas reais, enquanto os checkpoints `.pt` se mantêm locais.
-
-- `v2c_final_evaluation_models.csv`: 18 linhas, uma por modelo, abordagem e seed.
-- `v2c_final_evaluation_summary.csv`: 6 linhas, médias e desvios-padrão.
-- `v2c_final_evaluation_per_ip.csv`: 54 linhas, métricas por IP.
-- `v2c_final_mixed_ips_summary.csv`: 6 linhas, análise derivada dos dois IPs mistos.
-
-Não interpretar resultados de validação interna como se fossem resultados de avaliação final.
-
-## Experiência complementar de segurança
-
-Foi realizada uma demonstração federada com Flower,
-envolvendo cinco clientes lógicos e 20 rondas de treino.
-
-Na ronda 20, a GRU obteve um F1-score de 0,8705
-no cenário benigno e de 0,0000 no cenário com um
-cliente malicioso.
-
-Estes resultados foram obtidos com validação interna,
-separadamente da avaliação final V2-C.
-
-A configuração, os resultados, os artefactos e as
-limitações encontram-se descritos em
-[Demonstração federada e segurança](../federated-security-demo.md).
+Seeds, clientes, rondas, janelas, sessões e casos de conformidade têm papéis diferentes. A V2-C reservada e a validação interna posterior representam populações distintas. As condições de divulgação limitam o detalhe de A06, B07 e B03. [Comparabilidade](../experiments/phase-5a-comparability-matrix.md) · [Registo de divulgação](../experiments/final-release-register.md) · [Limitações](limitations.md).

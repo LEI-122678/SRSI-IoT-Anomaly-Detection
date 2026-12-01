@@ -19,3 +19,7 @@ A unidade indicada em cada linha corresponde ao protocolo da fase. As nove refer
 | 5D.2 | Real, 45 locais, nove centrais, nove referências reutilizadas; benchmark artificial independente | 18 processos, 1 800 passagens, 29 700 janelas artificiais. [Aprendizagem](../../results/security/phase-5d2-learning-academic-v1/README.md) · [Inferência](phase-5d2-inference-efficiency-evaluation.md) |
 
 [Compatibilidade dos mecanismos](security-mechanism-compatibility.md) · [Síntese e limitações](final-experimental-summary.md) · [Índice do relatório](final-report-outline.md).
+
+## Disponibilidade da evidência final
+
+A publicação v1 abrange A01–A05 e A07, e B01–B06 e B08. A06 e B07 mantêm-se restritas e B03 limita-se ao recorte autorizado. A tag experimental está congelada; a [auditoria documental](../documentation-audit.md) acompanha a revisão editorial posterior à integração do PR #11. [Registo de divulgação](final-release-register.md).

@@ -2,7 +2,7 @@
 
 [← Índice da documentação](README.md) · [Metodologia](methodology.md)
 
-## Ambiente
+## Ambiente histórico
 
 Os módulos Python devem ser executados a partir da raiz do repositório com um ambiente virtual e as dependências de `requirements.txt` instaladas.
 
@@ -53,7 +53,7 @@ A avaliação oficial foi executada uma vez através de `src/evaluation/evaluate
 - [`v2c_final_mixed_ips_summary.csv`](../results/tables/v2c_final_mixed_ips_summary.csv)
 - [`v2c_final_results_consolidated.json`](../results/v2c_final_results_consolidated.json)
 
-## Verificações locais sem treino nos dados internos
+## Verificações históricas em ambiente local
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m pytest -p no:cacheprovider -q
@@ -61,7 +61,7 @@ A avaliação oficial foi executada uma vez através de `src/evaluation/evaluate
 .\.venv\Scripts\python.exe -B -m src.federated.run_experiment --model gru --seed 42 --check-only
 ```
 
-Os testes usam dados sintéticos nas verificações da infraestrutura. O modo `--check-only` lê os dados internos sem treinar, sem escrever resultados e sem abrir os dados da V2-C Final.
+A suite completa inclui fixtures sintéticas e verificações com dependências locais. O modo `--check-only` lê os dados internos sem treinar, sem escrever resultados e sem abrir os dados da V2-C Final.
 
 ## Referência benigna da Fase 1A
 
@@ -81,7 +81,7 @@ A revisão externa obteve hashes de inicialização diferentes ao recriar os mod
 
 ### Arquivo científico e controlo de versões
 
-Os manifestos, configurações efetivas, relatórios, históricos e telemetrias das nove execuções, bem como os consolidados e figuras da matriz aprovada, estão explicitamente elegíveis para versionamento em `results/security/`. A política Git preserva os bytes dos artefactos arquivados e os finais de linha originais dos ficheiros de código e protocolo referidos pelos hashes. Os 18 checkpoints ficam no ZIP de revisão, com os SHA-256 dos ficheiros e dos estados no manifesto. Os dados, índices e restantes binários de treino permanecem excluídos do Git.
+Os manifestos, configurações efetivas, relatórios, históricos e telemetrias das nove execuções, bem como os consolidados e figuras da matriz aprovada, estão explicitamente elegíveis para versionamento em `results/security/`. A política Git preserva os bytes dos artefactos arquivados e os finais de linha originais dos ficheiros de código e protocolo referidos pelos hashes. O ZIP histórico de revisão da matriz incluiu 18 checkpoints; a publicação GitHub preserva a documentação e as referências verificáveis. A presença de hashes no manifesto não implica disponibilidade dos pesos no GitHub. Os dados, índices e restantes binários de treino permanecem excluídos do Git.
 
 ## Preservação do histórico
 
@@ -113,3 +113,23 @@ automatizados de integração, comunicação ou segurança.
 
 As experiências utilizaram dados de desenvolvimento.
 A avaliação final reservada V2-C não foi repetida.
+## Execução e verificação da versão publicada
+
+| Modalidade | Requisitos e fronteira |
+| --- | --- |
+| Windows sem dados originais | Python 3.14.3 no ambiente experimental, NumPy 2.5.5, PyTorch 2.15.0, Flower 1.44.0, cryptography 50.0.2 e pytest 9.2.0. Instalação e seleção pública no [README](../README.md). As verificações arquivísticas 5A e 5D.2 usam os artefactos publicados. Os testes que exigem arquivos privados ou ZIP extraído ignoram a verificação quando o requisito falta. |
+| WSL2 de comunicações | Python 3.12.3, Flower 1.44.0, NumPy 2.5.5 e cryptography 50.0.2 no ambiente da 5C. A [demonstração](experiments/phase-5c-demonstration-README.md) e a suite integrada usam vetores artificiais e loopback. A reprodução de latência depende da plataforma e da fronteira. |
+| Runtime seguro de privacidade diferencial | Ambiente separado no WSL2 com Opacus, fonte de aleatoriedade criptograficamente segura e versões validadas no [protocolo específico](experiments/phase-3a-secure-runtime.md). Consultar as decisões e a projeção publicada para verificar a contabilização sem repetir a matriz. |
+| Reprodução com dados | Obter ToN_IoT na [UNSW](https://research.unsw.edu.au/projects/toniot-datasets), cumprir [condições e referências](experiments/final-dataset-terms.md) e preparar dados numa área separada. A V2-C reservada tem resultados congelados. |
+| Arquivos privados | Os manifestos privados e as verificações de treino real ficam com o operador autorizado. O GitHub disponibiliza resumos v1 e manifestos públicos. |
+
+Nos manifestos públicos, resolver cada caminho a partir da base indicada pelo manifesto e verificar SHA-256 sobre os bytes originais. Manifestos de fases antigas podem apontar para revisões históricas de código ou ficheiros deliberadamente locais. Para os outputs académicos usar os [manifestos e tabelas do Grupo A](../results/security/phase-3a-academic-v1/README.md) e [do Grupo B](../results/security/phase-5d2-learning-academic-v1/README.md). Os agregados de origem podem ser conferidos com os CSV já publicados. Recalcular a exportação desde os arquivos exige autorização local.
+
+O módulo [plot_academic_results](../src/evaluation/plot_academic_results.py) gera PDF e PNG a partir dos CSV públicos. Criar cópias de trabalho dos dois diretórios de resultados e usar o comando na raiz do repositório, com o ambiente Windows ou outro ambiente compatível ativo.
+
+```text
+python -B -m src.evaluation.plot_academic_results a caminho/para/copia-grupo-a
+python -B -m src.evaluation.plot_academic_results b caminho/para/copia-grupo-b
+```
+
+As figuras podem variar nos metadados e na renderização entre versões. Para os bytes publicados, usar o manifesto. [Auditoria de publicação](experiments/final-publication-verification.md) · [Compatibilidade](experiments/security-mechanism-compatibility.md).

@@ -22,3 +22,7 @@ O arquivo local Windows fica fora do repositório, com ACL dedicada para a conta
 
 A avaliação reservada histórica V2-C e as matrizes anteriores foram preservadas. Não houve treino DP, consulta aos três IPs reservados ou nova avaliação final. [Complemento académico](phase-5d2-academic-closeout.md).
 
+
+## Atualização editorial · agregados públicos
+
+B01–B06 e B08 foram publicados, com B03 limitado à média emparelhada e ao número de pares. B07 e os ficheiros por modelo ou cliente permanecem sob acesso local. O Grupo B não dispõe de garantia DP. [Tabelas e figuras v1](../../results/security/phase-5d2-learning-academic-v1/README.md) · [Registo final](final-release-register.md).

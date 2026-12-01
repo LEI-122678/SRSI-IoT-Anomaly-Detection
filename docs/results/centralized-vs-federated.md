@@ -42,3 +42,7 @@ A diferença entre o F1 global da GRU federada (**0,9314**) e o F1 nos IPs misto
 - A seleção dos IPs reservados não foi aleatória; os resultados não autorizam intervalos populacionais de confiança.
 
 As métricas originais e suas contagens estão em [`v2c_final_evaluation_models.csv`](../../results/tables/v2c_final_evaluation_models.csv), [`v2c_final_evaluation_per_ip.csv`](../../results/tables/v2c_final_evaluation_per_ip.csv) e no [JSON consolidado](../../results/v2c_final_results_consolidated.json).
+
+## Comparação interna posterior de três estratégias
+
+A Fase 5D.2 acrescentou treino exclusivamente local, com cinco clientes aninhados em cada seed, e avaliou os três braços na validação interna comum. Usa 20 épocas/rondas como endpoint primário e seleção secundária por menor BCE. As tabelas acima pertencem à V2-C histórica e à respetiva população de avaliação. A tabela 5D.2 tem protocolo e população próprios. [Protocolo 5D.2](../experiments/phase-5d2-learning-strategies-evaluation.md) · [Resultados publicados](../../results/security/phase-5d2-learning-academic-v1/README.md).

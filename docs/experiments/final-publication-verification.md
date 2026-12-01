@@ -10,3 +10,7 @@ Antes da publicação foram conferidos os 344 ficheiros históricos protegidos, 
 | WSL2 · demonstração integrada | 15 | 0 | 0 | — |
 
 Os dois testes ignorados no Windows requerem uma extração de revisão. Os manifestos são verificados separadamente. A suite DP inclui fixtures unitárias em memória com dados artificiais. As suites podem sobrepor-se. `pip check` passou nos três ambientes. O operador validou as origens internas e as saídas públicas; a regeneração das figuras autorizadas lê apenas os CSV públicos. [Escopo e decisões](final-release-register.md).
+
+## Verificação posterior ao merge
+
+A auditoria documental confirmou a visibilidade pública, o PR #11 integrado em `main` no commit `e78023e384f3b7fd721b281f900a88900e4c819f` e a referência remota de `goncalo` em `81947a7ba67b418d9e9764911ccbf3e210d628c4`. A tag científica permanece em `31baff64f2768252343e1869b5c5b2bec86328ae`. As contagens de testes acima são as da publicação científica. A nova auditoria é estática. [Auditoria documental](../documentation-audit.md) · [PR #11](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/pull/11).

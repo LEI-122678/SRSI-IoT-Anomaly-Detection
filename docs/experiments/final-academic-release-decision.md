@@ -1,6 +1,6 @@
 # Decisão de divulgação académica
 
-**Estado em 1 de dezembro de 2026.** Os Grupos A e B aguardam autorização explícita de divulgação por saída e audiência. O catálogo administrativo lista os ficheiros de origem já existentes. Aprovar os campos e a agregação mínima requer identificar dependências e o canal antes de qualquer exportação. [Catálogo](final-academic-artifact-catalog.csv).
+**Decisão vigente.** Os agregados v1 estão publicados nos termos do [registo final](final-release-register.md). A proposta anterior abaixo documenta a avaliação prévia à autorização por saída e audiência. O catálogo administrativo lista os ficheiros de origem já existentes. Aprovar os campos e a agregação mínima requer identificar dependências e o canal antes de qualquer exportação. [Catálogo](final-academic-artifact-catalog.csv).
 
 ## Grupo A · Fase 3A
 
