@@ -1,4 +1,5 @@
 
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -8,6 +9,7 @@ import torch
 from src.models.gru import GRUClassifier
 from src.models.lstm import LSTMClassifier
 from src.models.transformer import TransformerClassifier
+from src.evaluation.checkpoints import load_model_checkpoint
 from src.federated.train_fedavg_gru import evaluate
 
 
@@ -77,24 +79,8 @@ def build_model(model_name):
 
 
 def evaluate_checkpoint(path, model_name, X_val, y_val):
-    if not path.is_file():
-        raise FileNotFoundError(
-            f"Checkpoint não encontrado: {path}"
-        )
-
-    checkpoint = torch.load(
-        path,
-        map_location="cpu",
-        weights_only=False
-    )
-
-    if "model_state_dict" not in checkpoint:
-        raise KeyError(
-            f"Checkpoint sem model_state_dict: {path}"
-        )
-
     model = build_model(model_name)
-
+    checkpoint = load_model_checkpoint(path, model)
     model.load_state_dict(
         checkpoint["model_state_dict"],
         strict=True
@@ -107,6 +93,14 @@ def evaluate_checkpoint(path, model_name, X_val, y_val):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Compara checkpoints históricos V2-B")
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
+    args = parser.parse_args()
+    detail_path = args.output_dir / "v2b_centralized_vs_federated_models.csv"
+    summary_path = args.output_dir / "v2b_centralized_vs_federated_models_summary.csv"
+    if detail_path.exists() or summary_path.exists():
+        raise FileExistsError("Use --output-dir para guardar a comparação sem substituir tabelas existentes")
+
     torch.set_num_threads(1)
 
     X_val, y_val = load_validation()
@@ -174,23 +168,9 @@ def main():
 
     summary = summary.reset_index()
 
-    OUTPUT_DIR.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    detail_path = (
-        OUTPUT_DIR
-        / "v2b_centralized_vs_federated_models.csv"
-    )
-
-    summary_path = (
-        OUTPUT_DIR
-        / "v2b_centralized_vs_federated_models_summary.csv"
-    )
-
-    df.to_csv(detail_path, index=False)
-    summary.to_csv(summary_path, index=False)
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    df.to_csv(detail_path, index=False, mode="x")
+    summary.to_csv(summary_path, index=False, mode="x")
 
     print("\n=== MÉDIA ± DESVIO-PADRÃO ===")
 

@@ -8,10 +8,10 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "processed" / "pilot_scanning"
 OUT_DIR = ROOT / "data" / "processed" / "pilot_scanning"
 
-OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     train = pd.read_csv(DATA_DIR / "train.csv", low_memory=False)
     val = pd.read_csv(DATA_DIR / "validation.csv", low_memory=False)
     test = pd.read_csv(DATA_DIR / "test.csv", low_memory=False)

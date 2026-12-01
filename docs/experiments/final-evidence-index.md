@@ -22,4 +22,4 @@ A unidade indicada em cada linha corresponde ao protocolo da fase. As nove refer
 
 ## Disponibilidade da evidência final
 
-A publicação v1 abrange A01–A05 e A07, e B01–B06 e B08. A06 e B07 mantêm-se restritas e B03 limita-se ao recorte autorizado. A tag experimental está congelada; a [auditoria documental](../documentation-audit.md) acompanha a revisão editorial posterior à integração do PR #11. [Registo de divulgação](final-release-register.md).
+A publicação v1 abrange A01–A05 e A07, e B01–B06 e B08. A06 e B07 mantêm-se restritas e B03 limita-se ao recorte autorizado. A tag experimental está congelada; a [auditoria documental](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/blob/3376ff8cf45665b7b25160c476416df2aa978bf1/docs/documentation-audit.md) acompanha a revisão editorial posterior à integração do PR #11. [Registo de divulgação](final-release-register.md).

@@ -8,12 +8,12 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "raw" / "ton_iot"
 OUTPUT_DIR = ROOT / "results" / "tables"
 
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 CHUNK_SIZE = 100_000
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     files = sorted(
         DATA_DIR.glob("Network_dataset_*.csv"),
         key=lambda f: int(f.stem.split("_")[-1])

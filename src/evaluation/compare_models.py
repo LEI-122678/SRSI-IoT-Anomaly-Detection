@@ -31,7 +31,6 @@ DATA_FILE = (
 MODEL_DIR = ROOT / "results" / "models"
 OUTPUT_DIR = ROOT / "results" / "tables"
 
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 DEVICE = torch.device("cpu")
 BATCH_SIZE = 32
@@ -119,6 +118,7 @@ def predict(model, X):
 
 def main():
     torch.set_num_threads(1)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     with np.load(DATA_FILE) as data:
         X = data["X"].astype(np.float32)

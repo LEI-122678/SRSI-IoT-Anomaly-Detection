@@ -22,6 +22,7 @@ import torch
 import torchcsprng
 from torch.nn import functional as F
 
+from src.evaluation.private_output import validate_private_directory
 from src.federated.contribution_validation import (
     WEIGHT_KEY, Contribution, RoundContract, TensorSpec, tensor_issues, validate_contribution,
 )
@@ -204,9 +205,13 @@ def write_json(path, data):
 
 
 def protected_root(path):
-    root=path.parent.resolve(strict=True)
-    if (root!=path.parent or not root.is_relative_to(RUNS_ROOT)
-            or (root.stat().st_mode&0o777)!=0o700 or root.stat().st_uid!=os.getuid()):
+    if os.name != "posix" or not path.is_absolute():
+        raise ValueError("Use an owner-only native Linux directory under /var/tmp")
+    try:
+        root = validate_private_directory(path.parent, ROOT)
+    except ValueError as error:
+        raise ValueError("Use an owner-only native Linux directory under /var/tmp") from error
+    if not root.is_relative_to(RUNS_ROOT):
         raise ValueError("Use an owner-only native Linux directory under /var/tmp")
 
 

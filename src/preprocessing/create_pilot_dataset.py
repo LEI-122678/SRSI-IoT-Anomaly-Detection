@@ -8,7 +8,6 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "raw" / "ton_iot"
 OUT_DIR = ROOT / "data" / "processed" / "pilot_scanning"
 
-OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 SEED = 42
 SAMPLE_PER_CLASS_DAY = 12000
@@ -21,6 +20,7 @@ TYPES = {"normal": 0, "scanning": 1}
 
 
 def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     files = sorted(
         DATA_DIR.glob("Network_dataset_*.csv"),
         key=lambda p: int(p.stem.split("_")[-1])

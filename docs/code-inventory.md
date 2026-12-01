@@ -2,7 +2,7 @@
 
 [Documentação](README.md) · [Reprodutibilidade](reproducibility.md)
 
-A árvore auditada contém **160 ficheiros Python em src/**, dos quais **149 módulos funcionais** e **11 inicializadores**. A pasta de testes tem **29 ficheiros Python**. Estes números contam ficheiros, com os casos pytest, parametrizações e seleções registados separadamente.
+A árvore auditada contém **163 ficheiros Python em src/**, dos quais **152 módulos funcionais** e **11 inicializadores**. A pasta de testes tem **31 ficheiros Python**. Estes números contam ficheiros, com os casos pytest, parametrizações e seleções registados separadamente.
 
 ## Pré-processamento e análise de dados
 
@@ -251,3 +251,11 @@ A disponibilidade de dados, arquivos e dependências depende da seleção. [Guia
 - [tests/test_security_robustness.py](../tests/test_security_robustness.py)
 - [tests/test_synthetic_membership.py](../tests/test_synthetic_membership.py)
 - [tests/test_synthetic_pattern_audit.py](../tests/test_synthetic_pattern_audit.py)
+
+## Segurança e integridade de manutenção
+
+- [Carregamento de checkpoints tensor-only](../src/evaluation/checkpoints.py)
+- [Verificação de integridade histórica](../src/evaluation/historical_integrity.py)
+- [Validação de diretórios privados](../src/evaluation/private_output.py)
+- [Seleção de testes](../tests/conftest.py)
+- [Regressões 5E](../tests/test_phase_5e_safety.py)

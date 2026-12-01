@@ -27,7 +27,6 @@ DATA_DIR = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "models"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 SEED = 42
 EPOCHS = 50
@@ -132,6 +131,7 @@ def evaluate(model, loader, criterion, device):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     set_seed(SEED)
 
     device = torch.device(

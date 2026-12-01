@@ -2,7 +2,6 @@
 from pathlib import Path
 from collections import Counter
 from datetime import datetime, timezone
-import csv
 import re
 
 import pandas as pd
@@ -11,7 +10,6 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT / "data" / "raw" / "ton_iot"
 RESULTS_DIR = ROOT / "results" / "tables"
 
-RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
 CHUNK_SIZE = 100_000
 
@@ -165,6 +163,7 @@ def analyze_file(file):
 
 
 def main():
+    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
     files = sorted(
         DATA_DIR.glob("Network_dataset_*.csv"),
         key=file_order

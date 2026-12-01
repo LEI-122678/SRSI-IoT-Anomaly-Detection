@@ -1,24 +1,23 @@
 
 import os
 
-# Evitar excesso de threads em cada processo Ray.
-os.environ["OMP_NUM_THREADS"] = "1"
-os.environ["MKL_NUM_THREADS"] = "1"
-
-from flwr.simulation import run_simulation
-
-from src.federated.flower_client import (
-    app as client_app,
-)
-from src.federated.flower_server import (
-    app as server_app,
-    MODEL_NAME,
-    NUM_ROUNDS,
-    NUM_CLIENTS,
-)
-
-
 def main():
+    # Evitar excesso de threads em cada processo Ray.
+    os.environ["OMP_NUM_THREADS"] = "1"
+    os.environ["MKL_NUM_THREADS"] = "1"
+
+    from flwr.simulation import run_simulation
+
+    from src.federated.flower_client import (
+        app as client_app,
+    )
+    from src.federated.flower_server import (
+        app as server_app,
+        MODEL_NAME,
+        NUM_ROUNDS,
+        NUM_CLIENTS,
+    )
+
     print("=== SIMULAÇÃO FLOWER V2-B ===")
     print("Arquitetura:", MODEL_NAME.upper())
     print("Clientes:", NUM_CLIENTS)

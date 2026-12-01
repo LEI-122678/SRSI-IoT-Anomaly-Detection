@@ -6,31 +6,45 @@ from math import isclose
 
 import pytest
 
-from src.evaluation.consolidate_phase_5a import METRICS, OUT, ROOT, SEC, build, digest, rounded
+from src.evaluation.consolidate_phase_5a import METRICS, OUT, ROOT, build, digest, rounded
+from src.evaluation.historical_integrity import (
+    PHASE_5A_POLICY, phase_5a_artifact, read_source, source_status,
+)
 
 DIRECTORY = ROOT / OUT
+
+
+def policy():
+    return json.loads((ROOT / PHASE_5A_POLICY).read_bytes())
 
 def read_csv(name):
     with (DIRECTORY / name).open(encoding="utf-8", newline="") as stream:
         return list(csv.DictReader(stream))
 
 def read_json(name):
-    return json.loads((DIRECTORY / name).read_bytes())
+    return json.loads(phase_5a_artifact(ROOT, name, policy()["canonical_artifacts"]))
 
 def test_manifest_and_sources():
     manifest = read_json("manifest.json")
-    assert set(manifest["artifacts_sha256"]) == {p.name for p in DIRECTORY.iterdir()} - {"manifest.json"}
+    rules = policy()
+    aliases = rules["canonical_artifacts"]
+    present = {p.name for p in DIRECTORY.iterdir()} - {"manifest.json"}
+    assert set(manifest["artifacts_sha256"]) == present | set(aliases)
     for name, value in manifest["artifacts_sha256"].items():
-        assert digest((DIRECTORY / name).read_bytes()) == value
-    available = {name for name in manifest["source_sha256"] if (ROOT / name).is_file()}
-    for name in available:
-        assert digest((ROOT / name).read_bytes()) == manifest["source_sha256"][name]
-    if available == set(manifest["source_sha256"]):
-        outputs, sources = build()
-        assert sources == manifest["source_sha256"]
-        assert all((DIRECTORY / n).read_bytes() == value for n, value in outputs.items())
-    else:
-        assert (ROOT / "REVIEW_SCOPE.md").is_file()
+        assert digest(phase_5a_artifact(ROOT, name, aliases)) == value
+        if name in aliases:
+            assert digest((ROOT / aliases[name]).read_bytes()) == value
+    assert rules["manifest"] == OUT + "manifest.json"
+    assert set(rules["text"]) <= set(manifest["source_sha256"])
+    for name, value in manifest["source_sha256"].items():
+        status = source_status(read_source(ROOT, name), value,
+                               text_representations=rules["text"].get(name))
+        assert status in {"exact", "line-endings"}, (name, status)
+
+    outputs, sources = build()
+    assert sources.keys() == manifest["source_sha256"].keys()
+    assert all(phase_5a_artifact(ROOT, name, aliases) == value for name, value in outputs.items())
+
 
 def test_inventory_units_and_no_double_counting():
     rows = read_csv("experimental-inventory.csv")
