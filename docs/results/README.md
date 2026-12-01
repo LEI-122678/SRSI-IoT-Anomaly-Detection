@@ -12,6 +12,13 @@ A análise distingue as experiências **V2-B (divisão temporal)** e **V2-C (sep
 - [Experiência V2-C](../experiments/v2c.md)
 - [Demonstração Flower e model poisoning](../federated-security-demo.md)
 
+## Resultados da agregação robusta
+
+- [Síntese da Fase 2](../experiments/phase-2-summary.md)
+- [Fase 2A · Manifesto matemático](../../results/security/aggregation-35a19939b8c1409e96df8ac48a385401/manifest.json)
+- [Fase 2B · Manifesto da matriz benigna](../../results/security/utility-phase-2b-v1/utility_manifest.json)
+- [Fase 2C · Manifesto da bateria sintética](../../results/security/robustness-phase-2c-v1/manifest.json)
+
 ## Dados publicados
 
 Os CSV em [`results/tables/`](../../results/tables/) e o consolidado [`results/v2c_final_results_consolidated.json`](../../results/v2c_final_results_consolidated.json) contêm as métricas reais, enquanto os checkpoints `.pt` se mantêm locais.

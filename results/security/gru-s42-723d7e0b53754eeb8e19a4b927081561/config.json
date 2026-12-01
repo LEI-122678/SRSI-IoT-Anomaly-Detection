@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset": "v2c_internal",
+  "model": "gru",
+  "seed": 42,
+  "num_clients": 5,
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "aggregation": "fedavg",
+  "backend": "flower_in_process",
+  "device": "cpu",
+  "model_arguments": {
+    "input_size": 6,
+    "hidden_size": 32,
+    "num_layers": 1,
+    "dropout": 0.2
+  },
+  "train_optimizer": "Adam",
+  "train_loss": "BCEWithLogitsLoss",
+  "gradient_max_norm": 1.0,
+  "torch_threads": 1,
+  "deterministic_algorithms": true
+}

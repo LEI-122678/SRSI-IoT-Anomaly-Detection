@@ -6,13 +6,15 @@ Este repositório reúne o código, os protocolos e os resultados de uma investi
 
 > **Estado do projeto:** as experiências V2-B e V2-C estão concluídas. Na V2-C, os **18 modelos finais** (3 arquiteturas × 2 abordagens × 3 sementes) foram avaliados uma vez num conjunto reservado de 3 IPs. O protocolo foi fixado antes dessa avaliação; os seus resultados não são utilizados para reajustar modelos.
 
+A Fase 2 concluiu a validação matemática, a comparação benigna interna e a avaliação sintética da agregação robusta. [Síntese científica](docs/experiments/phase-2-summary.md).
+
 ## Navegação
 
 | Documentação | Conteúdo |
 |---|---|
 | [Documentação completa](docs/README.md) | Índice de todas as páginas técnicas |
 | [Arquitetura](docs/architecture.md) | Componentes, modelos e interdependências |
-| [Inventário do código](docs/code-inventory.md) | Lista e responsabilidades dos 71 scripts Python |
+| [Inventário do código](docs/code-inventory.md) | Lista e responsabilidades dos 91 scripts Python |
 | [Dataset](docs/dataset.md) | ToN_IoT, características e preparação |
 | [Metodologia](docs/methodology.md) | Desenho experimental e métricas |
 | [Experiências](docs/experiments/README.md) | Percurso experimental e versões |
@@ -25,7 +27,7 @@ Este repositório reúne o código, os protocolos e os resultados de uma investi
 | [Demonstração federada e segurança](docs/federated-security-demo.md) | Simulações históricas Flower/Ray e model poisoning |
 | [Protocolo de segurança da Fase 1A](docs/experiments/security-protocol.md) | Infraestrutura benigna Flower in-process |
 | [Encerramento da Fase 1B](docs/experiments/phase-1b-summary.md) | Comparação emparelhada, atrasos programados e integridade estrutural |
-
+| [Encerramento da Fase 2](docs/experiments/phase-2-summary.md) | Correção matemática, utilidade benigna e sensibilidade sintética |
 
 ## Objetivos
 

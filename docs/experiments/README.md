@@ -51,6 +51,13 @@ O [protocolo da Fase 1A](security-protocol.md) usa exclusivamente o treino e a v
 
 O [encerramento científico](phase-1b-summary.md) reúne a reprodução GRU seed 42, o controlo de atrasos programados e a bateria sintética de validação das contribuições. Os resultados da Fase 1A continuam a ser as referências benignas.
 
+## Fase 2 — Agregação robusta
+
+- [Síntese científica](phase-2-summary.md)
+- [Fase 2A · Correção matemática](phase-2a-aggregation-validation.md)
+- [Fase 2B · Utilidade benigna](phase-2b-aggregation-utility.md)
+- [Fase 2C · Sensibilidade sintética](phase-2c-aggregation-robustness.md)
+
 ## Leitura recomendada
 
 Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C](v2c.md) e termina em [comparação centralizada/federada](../results/centralized-vs-federated.md) e [limitações](../results/limitations.md).

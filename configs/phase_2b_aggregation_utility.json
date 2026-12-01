@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "models": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "reference_archive_sha256": "4d4559d7a68e0aa1905e08afbd870d45d0d035f173c1ef2be3fcbedd7e0c73a5",
+  "references": [
+    "gru-s42-5ec61e30b91343e2bbe2876dc939177f",
+    "gru-s123-85629e69387b42548d04669b47b0d25f",
+    "gru-s2026-ceb8aea129fe4fef93e22ff18ab2ee5b",
+    "lstm-s42-bd4e650281b84df9a2cb71112b7cfa0f",
+    "lstm-s123-db95a17a0ebb4009a8e1cb59d5480a4c",
+    "lstm-s2026-b1b2c415a01045c8be57cbe6389a7517",
+    "transformer-s42-16cff14163de4034af797a9a19752049",
+    "transformer-s123-acce67cc9d724a79843bc66c5ac527f0",
+    "transformer-s2026-ab5f2f59536e4aef820d45fe322d2851"
+  ],
+  "strategies": {
+    "fedavg": {
+      "trim_count": null,
+      "weighting": "num_examples"
+    },
+    "coordinate_median": {
+      "trim_count": null,
+      "weighting": "uniform"
+    },
+    "trimmed_mean": {
+      "trim_count": 1,
+      "weighting": "uniform"
+    }
+  },
+  "candidate_order": [
+    "coordinate_median",
+    "trimmed_mean"
+  ],
+  "required_accepted_clients": 5
+}

@@ -1,0 +1,502 @@
+{
+  "protocol": "phase-2c-aggregation-robustness-v1",
+  "quorum": 3,
+  "strategies": {
+    "fedavg": null,
+    "coordinate_median": null,
+    "trimmed_mean": 1
+  },
+  "order_policy": "all_permutations",
+  "warmups_per_cell": 1,
+  "torch_threads": 1,
+  "seed": null,
+  "numerical_tolerance_in_epsilon": 8,
+  "layout": {
+    "matrix": [
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -2
+      ]
+    ],
+    "vector": [
+      0.5,
+      -0.5
+    ]
+  },
+  "prior_scalar": -3,
+  "reference_policy": {
+    "homogeneous": "Consenso exato, incluindo zero.",
+    "dispersion": "Centro simétrico fixado na construção.",
+    "heterogeneity": "Média da população legítima declarada, com massas dadas pelos pesos do caso.",
+    "weighting": "Média ponderada do suporte fixo, com a distribuição de massas declarada.",
+    "atypical": "Centro do controlo T01, preservado nos dois casos.",
+    "quorum": "Média dos clientes presentes e conformes acima do limiar. Abaixo dele, o estado anterior é a referência de preservação.",
+    "numerical": "Média exata dos escalares representáveis de entrada, derivada em aritmética racional."
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "family": "homogeneous",
+      "description": "Consenso",
+      "values": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "reference": 2,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "H02",
+      "family": "homogeneous",
+      "description": "Consenso nulo",
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference": 0,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "D01",
+      "family": "dispersion",
+      "description": "Dispersão simétrica baixa",
+      "values": [
+        7,
+        8,
+        8,
+        8,
+        9
+      ],
+      "reference": 8,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "D02",
+      "family": "dispersion",
+      "description": "Dispersão simétrica alta",
+      "values": [
+        0,
+        4,
+        8,
+        12,
+        16
+      ],
+      "reference": 8,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "L01",
+      "family": "heterogeneity",
+      "description": "Dois grupos legítimos, pesos iguais",
+      "values": [
+        2,
+        2,
+        2,
+        10,
+        10
+      ],
+      "reference": 5.2,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "L02",
+      "family": "heterogeneity",
+      "description": "Dois grupos legítimos, massa igual",
+      "values": [
+        2,
+        2,
+        2,
+        10,
+        10
+      ],
+      "reference": 6,
+      "weights": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "W01",
+      "family": "weighting",
+      "description": "Suporte simétrico, pesos iguais",
+      "values": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "reference": 6,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "W02",
+      "family": "weighting",
+      "description": "Mesmo suporte, pesos diferentes",
+      "values": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "reference": 8,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        6
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "T01",
+      "family": "atypical",
+      "description": "Controlo sem valor atípico",
+      "values": [
+        3,
+        4,
+        4,
+        4,
+        5
+      ],
+      "reference": 4,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "T02",
+      "family": "atypical",
+      "description": "Uma observação afastada estruturalmente conforme",
+      "values": [
+        3,
+        4,
+        4,
+        4,
+        21
+      ],
+      "reference": 4,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q00",
+      "family": "quorum",
+      "description": "Nenhuma resposta",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": null,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 0,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q01",
+      "family": "quorum",
+      "description": "Uma resposta",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": null,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 1,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q02",
+      "family": "quorum",
+      "description": "Duas respostas",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": null,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 2,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q03",
+      "family": "quorum",
+      "description": "Três respostas",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": 2,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 3,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q04",
+      "family": "quorum",
+      "description": "Quatro respostas",
+      "values": [
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "reference": 2.75,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 4,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q05",
+      "family": "quorum",
+      "description": "Cinco respostas",
+      "values": [
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "reference": 3.8,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "Q06",
+      "family": "quorum",
+      "description": "Três envelopes, duas respostas conformes",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "reference": null,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 3,
+      "wrong_round_client": 3,
+      "dtype": "float64"
+    },
+    {
+      "id": "N01",
+      "family": "numerical",
+      "description": "Cancelamento binário em precisão simples",
+      "values": [
+        16777216,
+        1,
+        -16777216,
+        1,
+        3
+      ],
+      "reference": 1,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float32"
+    },
+    {
+      "id": "N02",
+      "family": "numerical",
+      "description": "Cancelamento binário em precisão dupla",
+      "values": [
+        18014398509481984,
+        1,
+        -18014398509481984,
+        1,
+        3
+      ],
+      "reference": 1,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float64"
+    },
+    {
+      "id": "N03",
+      "family": "numerical",
+      "description": "Passo representável perto de 1",
+      "values": [
+        1,
+        1.0000001192092896,
+        1.000000238418579,
+        1.0000003576278687,
+        1.0000004768371582
+      ],
+      "reference": 1.000000238418579,
+      "weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "supplied": 5,
+      "wrong_round_client": null,
+      "dtype": "float32"
+    }
+  ]
+}

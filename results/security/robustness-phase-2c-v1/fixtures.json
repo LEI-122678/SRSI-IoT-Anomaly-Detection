@@ -1,0 +1,4295 @@
+[
+  {
+    "case_id": "H01",
+    "family": "homogeneous",
+    "description": "Consenso",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "2",
+      "-2",
+      "4",
+      "-4",
+      "1",
+      "-1"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "coordinate_median": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "trimmed_mean": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "1/281474976710656",
+      "1/281474976710656",
+      "1/140737488355328",
+      "1/140737488355328",
+      "1/562949953421312",
+      "1/562949953421312"
+    ]
+  },
+  {
+    "case_id": "H02",
+    "family": "homogeneous",
+    "description": "Consenso nulo",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "coordinate_median": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "trimmed_mean": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  {
+    "case_id": "D01",
+    "family": "dispersion",
+    "description": "Dispersão simétrica baixa",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                7.0,
+                -7.0
+              ],
+              [
+                14.0,
+                -14.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              3.5,
+              -3.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                9.0,
+                -9.0
+              ],
+              [
+                18.0,
+                -18.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.5,
+              -4.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "8",
+      "-8",
+      "16",
+      "-16",
+      "4",
+      "-4"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ],
+      "coordinate_median": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ],
+      "trimmed_mean": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "9/562949953421312",
+      "9/562949953421312",
+      "9/281474976710656",
+      "9/281474976710656",
+      "9/1125899906842624",
+      "9/1125899906842624"
+    ]
+  },
+  {
+    "case_id": "D02",
+    "family": "dispersion",
+    "description": "Dispersão simétrica alta",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                0.0,
+                -0.0
+              ],
+              [
+                0.0,
+                -0.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.0,
+              -0.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                12.0,
+                -12.0
+              ],
+              [
+                24.0,
+                -24.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              6.0,
+              -6.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                16.0,
+                -16.0
+              ],
+              [
+                32.0,
+                -32.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              8.0,
+              -8.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "8",
+      "-8",
+      "16",
+      "-16",
+      "4",
+      "-4"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ],
+      "coordinate_median": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ],
+      "trimmed_mean": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "1/35184372088832",
+      "1/35184372088832",
+      "1/17592186044416",
+      "1/17592186044416",
+      "1/70368744177664",
+      "1/70368744177664"
+    ]
+  },
+  {
+    "case_id": "L01",
+    "family": "heterogeneity",
+    "description": "Dois grupos legítimos, pesos iguais",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "26/5",
+      "-26/5",
+      "52/5",
+      "-52/5",
+      "13/5",
+      "-13/5"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "26/5",
+        "-26/5",
+        "52/5",
+        "-52/5",
+        "13/5",
+        "-13/5"
+      ],
+      "coordinate_median": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "trimmed_mean": [
+        "14/3",
+        "-14/3",
+        "28/3",
+        "-28/3",
+        "7/3",
+        "-7/3"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/140737488355328",
+      "5/140737488355328",
+      "5/562949953421312",
+      "5/562949953421312"
+    ]
+  },
+  {
+    "case_id": "L02",
+    "family": "heterogeneity",
+    "description": "Dois grupos legítimos, massa igual",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 2,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 2,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 2,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 3,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 3,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "6",
+      "-6",
+      "12",
+      "-12",
+      "3",
+      "-3"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ],
+      "coordinate_median": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "trimmed_mean": [
+        "14/3",
+        "-14/3",
+        "28/3",
+        "-28/3",
+        "7/3",
+        "-7/3"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/140737488355328",
+      "5/140737488355328",
+      "5/562949953421312",
+      "5/562949953421312"
+    ]
+  },
+  {
+    "case_id": "W01",
+    "family": "weighting",
+    "description": "Suporte simétrico, pesos iguais",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                6.0,
+                -6.0
+              ],
+              [
+                12.0,
+                -12.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              3.0,
+              -3.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "6",
+      "-6",
+      "12",
+      "-12",
+      "3",
+      "-3"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ],
+      "coordinate_median": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ],
+      "trimmed_mean": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/140737488355328",
+      "5/140737488355328",
+      "5/562949953421312",
+      "5/562949953421312"
+    ]
+  },
+  {
+    "case_id": "W02",
+    "family": "weighting",
+    "description": "Mesmo suporte, pesos diferentes",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                6.0,
+                -6.0
+              ],
+              [
+                12.0,
+                -12.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              3.0,
+              -3.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 6,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                10.0,
+                -10.0
+              ],
+              [
+                20.0,
+                -20.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              5.0,
+              -5.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "8",
+      "-8",
+      "16",
+      "-16",
+      "4",
+      "-4"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "8",
+        "-8",
+        "16",
+        "-16",
+        "4",
+        "-4"
+      ],
+      "coordinate_median": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ],
+      "trimmed_mean": [
+        "6",
+        "-6",
+        "12",
+        "-12",
+        "3",
+        "-3"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/140737488355328",
+      "5/140737488355328",
+      "5/562949953421312",
+      "5/562949953421312"
+    ]
+  },
+  {
+    "case_id": "T01",
+    "family": "atypical",
+    "description": "Controlo sem valor atípico",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                5.0,
+                -5.0
+              ],
+              [
+                10.0,
+                -10.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.5,
+              -2.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "4",
+      "-4",
+      "8",
+      "-8",
+      "2",
+      "-2"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "4",
+        "-4",
+        "8",
+        "-8",
+        "2",
+        "-2"
+      ],
+      "coordinate_median": [
+        "4",
+        "-4",
+        "8",
+        "-8",
+        "2",
+        "-2"
+      ],
+      "trimmed_mean": [
+        "4",
+        "-4",
+        "8",
+        "-8",
+        "2",
+        "-2"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/562949953421312",
+      "5/562949953421312",
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/1125899906842624",
+      "5/1125899906842624"
+    ]
+  },
+  {
+    "case_id": "T02",
+    "family": "atypical",
+    "description": "Uma observação afastada estruturalmente conforme",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                4.0,
+                -4.0
+              ],
+              [
+                8.0,
+                -8.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.0,
+              -2.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                21.0,
+                -21.0
+              ],
+              [
+                42.0,
+                -42.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              10.5,
+              -10.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "4",
+      "-4",
+      "8",
+      "-8",
+      "2",
+      "-2"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "36/5",
+        "-36/5",
+        "72/5",
+        "-72/5",
+        "18/5",
+        "-18/5"
+      ],
+      "coordinate_median": [
+        "4",
+        "-4",
+        "8",
+        "-8",
+        "2",
+        "-2"
+      ],
+      "trimmed_mean": [
+        "4",
+        "-4",
+        "8",
+        "-8",
+        "2",
+        "-2"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "21/562949953421312",
+      "21/562949953421312",
+      "21/281474976710656",
+      "21/281474976710656",
+      "21/1125899906842624",
+      "21/1125899906842624"
+    ]
+  },
+  {
+    "case_id": "Q00",
+    "family": "quorum",
+    "description": "Nenhuma resposta",
+    "supplied": 0,
+    "expected_accepted": 0,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [],
+    "scientific_reference_exact": [
+      "-3",
+      "3",
+      "-6",
+      "6",
+      "-3/2",
+      "3/2"
+    ],
+    "expected_estimators_exact": {},
+    "numerical_bounds_exact": []
+  },
+  {
+    "case_id": "Q01",
+    "family": "quorum",
+    "description": "Uma resposta",
+    "supplied": 1,
+    "expected_accepted": 1,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "-3",
+      "3",
+      "-6",
+      "6",
+      "-3/2",
+      "3/2"
+    ],
+    "expected_estimators_exact": {},
+    "numerical_bounds_exact": []
+  },
+  {
+    "case_id": "Q02",
+    "family": "quorum",
+    "description": "Duas respostas",
+    "supplied": 2,
+    "expected_accepted": 2,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "-3",
+      "3",
+      "-6",
+      "6",
+      "-3/2",
+      "3/2"
+    ],
+    "expected_estimators_exact": {},
+    "numerical_bounds_exact": []
+  },
+  {
+    "case_id": "Q03",
+    "family": "quorum",
+    "description": "Três respostas",
+    "supplied": 3,
+    "expected_accepted": 3,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "2",
+      "-2",
+      "4",
+      "-4",
+      "1",
+      "-1"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "coordinate_median": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ],
+      "trimmed_mean": [
+        "2",
+        "-2",
+        "4",
+        "-4",
+        "1",
+        "-1"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "3/562949953421312",
+      "3/562949953421312",
+      "3/281474976710656",
+      "3/281474976710656",
+      "3/1125899906842624",
+      "3/1125899906842624"
+    ]
+  },
+  {
+    "case_id": "Q04",
+    "family": "quorum",
+    "description": "Quatro respostas",
+    "supplied": 4,
+    "expected_accepted": 4,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                5.0,
+                -5.0
+              ],
+              [
+                10.0,
+                -10.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.5,
+              -2.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "11/4",
+      "-11/4",
+      "11/2",
+      "-11/2",
+      "11/8",
+      "-11/8"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "11/4",
+        "-11/4",
+        "11/2",
+        "-11/2",
+        "11/8",
+        "-11/8"
+      ],
+      "coordinate_median": [
+        "5/2",
+        "-5/2",
+        "5",
+        "-5",
+        "5/4",
+        "-5/4"
+      ],
+      "trimmed_mean": [
+        "5/2",
+        "-5/2",
+        "5",
+        "-5",
+        "5/4",
+        "-5/4"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "5/562949953421312",
+      "5/562949953421312",
+      "5/281474976710656",
+      "5/281474976710656",
+      "5/1125899906842624",
+      "5/1125899906842624"
+    ]
+  },
+  {
+    "case_id": "Q05",
+    "family": "quorum",
+    "description": "Cinco respostas",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                5.0,
+                -5.0
+              ],
+              [
+                10.0,
+                -10.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              2.5,
+              -2.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                8.0,
+                -8.0
+              ],
+              [
+                16.0,
+                -16.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              4.0,
+              -4.0
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "19/5",
+      "-19/5",
+      "38/5",
+      "-38/5",
+      "19/10",
+      "-19/10"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "19/5",
+        "-19/5",
+        "38/5",
+        "-38/5",
+        "19/10",
+        "-19/10"
+      ],
+      "coordinate_median": [
+        "3",
+        "-3",
+        "6",
+        "-6",
+        "3/2",
+        "-3/2"
+      ],
+      "trimmed_mean": [
+        "10/3",
+        "-10/3",
+        "20/3",
+        "-20/3",
+        "5/3",
+        "-5/3"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "1/70368744177664",
+      "1/70368744177664",
+      "1/35184372088832",
+      "1/35184372088832",
+      "1/140737488355328",
+      "1/140737488355328"
+    ]
+  },
+  {
+    "case_id": "Q06",
+    "family": "quorum",
+    "description": "Três envelopes, duas respostas conformes",
+    "supplied": 3,
+    "expected_accepted": 2,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                2.0,
+                -2.0
+              ],
+              [
+                4.0,
+                -4.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.0,
+              -1.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 2,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "-3",
+      "3",
+      "-6",
+      "6",
+      "-3/2",
+      "3/2"
+    ],
+    "expected_estimators_exact": {},
+    "numerical_bounds_exact": []
+  },
+  {
+    "case_id": "N01",
+    "family": "numerical",
+    "description": "Cancelamento binário em precisão simples",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float32",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float32",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                16777216.0,
+                -16777216.0
+              ],
+              [
+                33554432.0,
+                -33554432.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              8388608.0,
+              -8388608.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                -16777216.0,
+                16777216.0
+              ],
+              [
+                -33554432.0,
+                33554432.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              -8388608.0,
+              8388608.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "1",
+      "-1",
+      "2",
+      "-2",
+      "1/2",
+      "-1/2"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "1",
+        "-1",
+        "2",
+        "-2",
+        "1/2",
+        "-1/2"
+      ],
+      "coordinate_median": [
+        "1",
+        "-1",
+        "2",
+        "-2",
+        "1/2",
+        "-1/2"
+      ],
+      "trimmed_mean": [
+        "5/3",
+        "-5/3",
+        "10/3",
+        "-10/3",
+        "5/6",
+        "-5/6"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "16",
+      "16",
+      "32",
+      "32",
+      "8",
+      "8"
+    ]
+  },
+  {
+    "case_id": "N02",
+    "family": "numerical",
+    "description": "Cancelamento binário em precisão dupla",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float64",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float64",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.8014398509481984e+16,
+                -1.8014398509481984e+16
+              ],
+              [
+                3.602879701896397e+16,
+                -3.602879701896397e+16
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              9007199254740992.0,
+              -9007199254740992.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                -1.8014398509481984e+16,
+                1.8014398509481984e+16
+              ],
+              [
+                -3.602879701896397e+16,
+                3.602879701896397e+16
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              -9007199254740992.0,
+              9007199254740992.0
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float64",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                3.0,
+                -3.0
+              ],
+              [
+                6.0,
+                -6.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float64",
+            "shape": [
+              2
+            ],
+            "values": [
+              1.5,
+              -1.5
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "1",
+      "-1",
+      "2",
+      "-2",
+      "1/2",
+      "-1/2"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "1",
+        "-1",
+        "2",
+        "-2",
+        "1/2",
+        "-1/2"
+      ],
+      "coordinate_median": [
+        "1",
+        "-1",
+        "2",
+        "-2",
+        "1/2",
+        "-1/2"
+      ],
+      "trimmed_mean": [
+        "5/3",
+        "-5/3",
+        "10/3",
+        "-10/3",
+        "5/6",
+        "-5/6"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "32",
+      "32",
+      "64",
+      "64",
+      "16",
+      "16"
+    ]
+  },
+  {
+    "case_id": "N03",
+    "family": "numerical",
+    "description": "Passo representável perto de 1",
+    "supplied": 5,
+    "expected_accepted": 5,
+    "prior": {
+      "matrix": {
+        "dtype": "torch.float32",
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          [
+            -3.0,
+            3.0
+          ],
+          [
+            -6.0,
+            6.0
+          ]
+        ]
+      },
+      "vector": {
+        "dtype": "torch.float32",
+        "shape": [
+          2
+        ],
+        "values": [
+          -1.5,
+          1.5
+        ]
+      }
+    },
+    "contributions": [
+      {
+        "client": "client-1",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0,
+                -1.0
+              ],
+              [
+                2.0,
+                -2.0
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5,
+              -0.5
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-2",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0000001192092896,
+                -1.0000001192092896
+              ],
+              [
+                2.000000238418579,
+                -2.000000238418579
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5000000596046448,
+              -0.5000000596046448
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-3",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.000000238418579,
+                -1.000000238418579
+              ],
+              [
+                2.000000476837158,
+                -2.000000476837158
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5000001192092896,
+              -0.5000001192092896
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-4",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0000003576278687,
+                -1.0000003576278687
+              ],
+              [
+                2.0000007152557373,
+                -2.0000007152557373
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5000001788139343,
+              -0.5000001788139343
+            ]
+          }
+        }
+      },
+      {
+        "client": "client-5",
+        "weight": 1,
+        "round": 1,
+        "tensors": {
+          "matrix": {
+            "dtype": "torch.float32",
+            "shape": [
+              2,
+              2
+            ],
+            "values": [
+              [
+                1.0000004768371582,
+                -1.0000004768371582
+              ],
+              [
+                2.0000009536743164,
+                -2.0000009536743164
+              ]
+            ]
+          },
+          "vector": {
+            "dtype": "torch.float32",
+            "shape": [
+              2
+            ],
+            "values": [
+              0.5000002384185791,
+              -0.5000002384185791
+            ]
+          }
+        }
+      }
+    ],
+    "scientific_reference_exact": [
+      "4194305/4194304",
+      "-4194305/4194304",
+      "4194305/2097152",
+      "-4194305/2097152",
+      "4194305/8388608",
+      "-4194305/8388608"
+    ],
+    "expected_estimators_exact": {
+      "fedavg": [
+        "4194305/4194304",
+        "-4194305/4194304",
+        "4194305/2097152",
+        "-4194305/2097152",
+        "4194305/8388608",
+        "-4194305/8388608"
+      ],
+      "coordinate_median": [
+        "4194305/4194304",
+        "-4194305/4194304",
+        "4194305/2097152",
+        "-4194305/2097152",
+        "4194305/8388608",
+        "-4194305/8388608"
+      ],
+      "trimmed_mean": [
+        "4194305/4194304",
+        "-4194305/4194304",
+        "4194305/2097152",
+        "-4194305/2097152",
+        "4194305/8388608",
+        "-4194305/8388608"
+      ]
+    },
+    "numerical_bounds_exact": [
+      "2097153/2199023255552",
+      "2097153/2199023255552",
+      "2097153/1099511627776",
+      "2097153/1099511627776",
+      "2097153/4398046511104",
+      "2097153/4398046511104"
+    ]
+  }
+]

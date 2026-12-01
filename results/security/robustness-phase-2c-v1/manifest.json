@@ -1,0 +1,72 @@
+{
+  "protocol": "phase-2c-aggregation-robustness-v1",
+  "status": "completed",
+  "run_id": "robustness-phase-2c-v1",
+  "base_commit": "65ff66e9b1a356e5e0aaa74262878e210110a4a3",
+  "original_config_sha256": "555fae425c764c4856b7895748fe42c3588a13ba77803c933c6d6fa1943744ac",
+  "cases": [
+    "H01",
+    "H02",
+    "D01",
+    "D02",
+    "L01",
+    "L02",
+    "W01",
+    "W02",
+    "T01",
+    "T02",
+    "Q00",
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "N01",
+    "N02",
+    "N03"
+  ],
+  "canonical_strategy_cases": 60,
+  "counts": {
+    "completed": 5130,
+    "insufficient_quorum": 30
+  },
+  "environment": {
+    "python": "3.14.3",
+    "system": "Windows",
+    "system_release": "11",
+    "machine": "AMD64",
+    "libraries": {
+      "torch": "2.15.0",
+      "flwr": "1.44.0",
+      "numpy": "2.5.5",
+      "psutil": "7.2.2",
+      "matplotlib": "3.11.2",
+      "pillow": "13.0.0"
+    }
+  },
+  "source_sha256": {
+    "src/evaluation/evaluate_aggregation_robustness.py": "e750dc010c3fd339f486d614fcfeda72174174b44e2f8495234ad845aa0e4c16",
+    "src/evaluation/plot_aggregation_robustness.py": "4fc94dd09823bce4a8e9e0948ca384a4cc2facd89da0899b883cb63696825b96",
+    "src/federated/robust_aggregation.py": "7bc11787a09d92104ccffb5f8925461ee2113bf24cd76e61864cd14b6d9f25b0",
+    "src/federated/contribution_validation.py": "135b85a6b3a5d289a3dad3f8c19a9b6ae27240e401bc469925a74c178a09e8e5",
+    "src/federated/telemetry.py": "94083958bf7baee624635ab9c9e0386b485185f752c52c1931b39a5c174ba6b1",
+    "requirements.txt": "fecf53884893067a6314e6492077f235edfeded85f98706b740ee49244eb35b6"
+  },
+  "artifacts_sha256": {
+    "cases.csv": "fe9a3088f43248b81633af6a0d3b6e55043b144e2a07e7e84f4f23c1578e47d5",
+    "configuration-effective.json": "4bb3064fa315bd302420600cd524bcf1841a26a51ffd9f487ca90fe0d345cb3d",
+    "configuration-original.json": "555fae425c764c4856b7895748fe42c3588a13ba77803c933c6d6fa1943744ac",
+    "figures/numerical_sensitivity.pdf": "4c06816fb9b9896d5da9ea7a2f0b2353d50d3723dadd553c7be7154e1bb02803",
+    "figures/numerical_sensitivity.png": "7fe3e1877373c052d9979136584727e9b614528f1567e60f53728eeff91e8542",
+    "figures/observed_costs.pdf": "38c3062840073c377fbef447fa5513eb2049693f0ebec6258568a61bf395115d",
+    "figures/observed_costs.png": "1e509e159650bea99e6e28a8244940355aa21108200b3b832515611cdd56a417",
+    "figures/synthetic_distance.pdf": "32612770465596cb84e2ebe613b349cf1dd05ce79c671e68ba03d9c821510461",
+    "figures/synthetic_distance.png": "ee039ea75df1e15fe78ee107d65f052d46effdaff36cb0d8feeddd3eea12736b",
+    "fixtures.json": "1244c69b80dfc544f2826eb43ce4d487c460e3842492ba42e48639c5b27f0124",
+    "observations.jsonl": "965995986c81f8aa2f1b13185a0a02760bf50c227ce1db4e1b42d935b6540e5c",
+    "README.md": "285f7c07c7e345c30a03136cef058c98fa06371608b0e4742c25148bb5808b44",
+    "summary.csv": "ac289437e1fa0f90463957f9927f746e54a7253bc1ffe42b98140c6ab7aff08e",
+    "telemetry.csv": "fabaa0e85b8ba5741730333d53473b458b1db554c5e63fb386cd71ac874c34d1"
+  }
+}
