@@ -2,9 +2,15 @@
 
 [← Índice da documentação](README.md) · [Metodologia](methodology.md)
 
-Os comandos de instalação e as suites da manutenção estão no [guia 5E](maintenance-5e.md). Os passos históricos abaixo referem-se ao código e aos artefactos congelados.
+## Utilização da versão atual
 
-## Ambiente histórico
+Usar os perfis de dependências e os comandos por ambiente do [guia de manutenção](maintenance-5e.md#ambientes). No Windows, a seleção pública rápida usa Python 3.14.3 e `requirements-windows.txt`, tal como o GitHub Actions. Em WSL2, usar o perfil de comunicação ou de privacidade e selecionar os ficheiros de teste indicados no guia. O filtro `-m` é aplicado depois da recolha e não resolve dependências ausentes.
+
+## Reprodução científica histórica
+
+Os comandos seguintes documentam o procedimento original. Usar a [referência científica da fase](maintenance-5e.md#saídas-e-integridade) numa cópia separada, com os dados e artefactos autorizados e os destinos de escrita independentes. Os comandos históricos de preparação, treino e avaliação não são passos de instalação ou verificação da versão atual.
+
+### Ambiente histórico
 
 Os módulos Python devem ser executados a partir da raiz do repositório com um ambiente virtual e as dependências de `requirements.txt` instaladas.
 
@@ -134,4 +140,4 @@ python -B -m src.evaluation.plot_academic_results a caminho/para/copia-grupo-a
 python -B -m src.evaluation.plot_academic_results b caminho/para/copia-grupo-b
 ```
 
-As figuras podem variar nos metadados e na renderização entre versões. Para os bytes publicados, usar o manifesto. [Auditoria de publicação](experiments/final-publication-verification.md) · [Compatibilidade](experiments/security-mechanism-compatibility.md).
+As figuras podem variar nos metadados e na renderização entre versões. Para os bytes publicados, usar o manifesto. [Compatibilidade](experiments/security-mechanism-compatibility.md).

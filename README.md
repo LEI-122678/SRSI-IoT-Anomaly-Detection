@@ -1,5 +1,7 @@
 # Deteção de Anomalias em Séries Temporais para IoT: Avaliação de Modelos Sequenciais e Mecanismos de Privacidade e Segurança
 
+[![GitHub Actions](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/actions/workflows/public-checks.yml/badge.svg?branch=main)](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/actions/workflows/public-checks.yml)
+
 Projeto académico SRSI. A componente experimental está concluída. O projeto compara GRU, LSTM e Transformer na deteção de anomalias em janelas de tráfego ToN_IoT, com aprendizagem exclusivamente local, centralizada e federada. Avalia integridade de contribuições, agregação robusta, privacidade diferencial (DP), indicadores sintéticos de exposição, autenticação mútua em TLS (mTLS), assinaturas Ed25519 e agregação segura (SecAgg+).
 
 A demonstração integrada usa mTLS, Ed25519, validação pública de envelopes, SecAgg+ e FedAvg ponderado em processos locais. O benchmark de inferência mede latência, throughput e memória de processo num computador. A topologia Edge/Gateway/Cloud é uma proposta.
@@ -52,3 +54,9 @@ python -B -m src.evaluation.phase_5c_integrated --mode demo --output "$(mktemp -
 O último comando executa uma demonstração artificial opcional em loopback. A revisão estática pode usar a saída publicada, a configuração e o oráculo documentado. [Guia 5C](docs/experiments/phase-5c-demonstration-README.md)
 
 A versão científica congelada está na [tag phase-5-final-evaluation-v1](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/tree/phase-5-final-evaluation-v1). O [PR #11](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/pull/11) integrou-a em `main`.
+
+## Identificação académica
+
+Projeto do Mestrado em Engenharia Informática do Iscte — Instituto Universitário de Lisboa, na unidade curricular de [Segurança em Redes e Sistemas de Informação](https://fenix-mais.iscte-iul.pt/degrees/mestrado-engenharia-informatica/curriculo), ano letivo 2026/2027. Docente: Valderi Leithardt.
+
+**Autores** — Daniel Filipe Rita Gutierrez, Diogo Alves Figueira, Eduardo David Rivas Correia, Gonçalo Costa Rua e Tiago Filipe Soares Horta Nogueira.

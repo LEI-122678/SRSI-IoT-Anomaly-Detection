@@ -18,7 +18,7 @@ A unidade indicada em cada linha corresponde ao protocolo da fase. As nove refer
 | 5D.1 | Administrativa | 24 objetivos da proposta. [Matriz atualizada](final-academic-objective-matrix.md) |
 | 5D.2 | Real, 45 locais, nove centrais, nove referências reutilizadas; benchmark artificial independente | 18 processos, 1 800 passagens, 29 700 janelas artificiais. [Aprendizagem](../../results/security/phase-5d2-learning-academic-v1/README.md) · [Inferência](phase-5d2-inference-efficiency-evaluation.md) |
 
-[Compatibilidade dos mecanismos](security-mechanism-compatibility.md) · [Síntese e limitações](final-experimental-summary.md) · [Índice do relatório](final-report-outline.md).
+[Compatibilidade dos mecanismos](security-mechanism-compatibility.md) · [Síntese e limitações](final-experimental-summary.md).
 
 ## Disponibilidade da evidência final
 

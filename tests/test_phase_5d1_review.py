@@ -31,8 +31,14 @@ class AcademicAuditTests(unittest.TestCase):
                       "Não avaliado", "Evidência insuficiente", "Dependente de autorização"):
             self.assertIn(state, audit)
         for name in ("final-iot-architecture-proposal.md", "phase-5d2-minimal-evaluation-plan.md",
-                     "phase-5d1-report-inventory.md"):
+                     "final-academic-objective-matrix.md"):
             self.assertTrue((DOCS / name).is_file())
+        matrix = (DOCS / "final-academic-objective-matrix.md").read_text(encoding="utf-8")
+        disclosure = next(line for line in matrix.splitlines()
+                          if line.startswith("| Divulgar métricas reais restritas"))
+        self.assertIn("| Parcialmente cumprido |", disclosure)
+        for identifier in ("A06", "B07", "B03"):
+            self.assertIn(identifier, disclosure)
         self.assertTrue((DOCS / "figures/final-iot-architecture.pdf").read_bytes().startswith(b"%PDF-"))
 
     def test_review_uses_standard_sha256_for_every_file(self):

@@ -1,6 +1,6 @@
 # Decisão de divulgação académica
 
-**Decisão vigente.** Os agregados v1 estão publicados nos termos do [registo final](final-release-register.md). A proposta anterior abaixo documenta a avaliação prévia à autorização por saída e audiência. O catálogo administrativo lista os ficheiros de origem já existentes. Aprovar os campos e a agregação mínima requer identificar dependências e o canal antes de qualquer exportação. [Catálogo](final-academic-artifact-catalog.csv).
+**Decisão vigente.** Os agregados v1 estão publicados nos termos do [registo final](final-release-register.md). A proposta anterior abaixo documenta a avaliação prévia à autorização por saída e audiência. Aprovar os campos e a agregação mínima requer identificar dependências e o canal antes de qualquer exportação.
 
 ## Grupo A · Fase 3A
 
