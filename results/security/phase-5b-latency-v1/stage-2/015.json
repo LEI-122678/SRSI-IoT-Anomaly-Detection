@@ -1,0 +1,7309 @@
+{
+  "case": {
+    "stage": 2,
+    "block": 2,
+    "order": 15,
+    "payload_bytes": 15492,
+    "transport": "mtls",
+    "clients": 5,
+    "writes": 2,
+    "nodelay": false
+  },
+  "pilot": false,
+  "warmup": 2,
+  "rounds": [
+    {
+      "round": 3,
+      "active_s": 0.05445853700000214
+    },
+    {
+      "round": 4,
+      "active_s": 0.04795320099999856
+    },
+    {
+      "round": 5,
+      "active_s": 0.0563781879999965
+    },
+    {
+      "round": 6,
+      "active_s": 0.052829638999995154
+    },
+    {
+      "round": 7,
+      "active_s": 0.0510466890000032
+    },
+    {
+      "round": 8,
+      "active_s": 0.05100995900001237
+    },
+    {
+      "round": 9,
+      "active_s": 0.053777729999993085
+    },
+    {
+      "round": 10,
+      "active_s": 0.05590112900000577
+    },
+    {
+      "round": 11,
+      "active_s": 0.05427841899999919
+    },
+    {
+      "round": 12,
+      "active_s": 0.046865513999989616
+    },
+    {
+      "round": 13,
+      "active_s": 0.04807439800001134
+    },
+    {
+      "round": 14,
+      "active_s": 0.049496239999996305
+    },
+    {
+      "round": 15,
+      "active_s": 0.04625289800000587
+    },
+    {
+      "round": 16,
+      "active_s": 0.04735423799999694
+    },
+    {
+      "round": 17,
+      "active_s": 0.053713459999997326
+    },
+    {
+      "round": 18,
+      "active_s": 0.05259608800000137
+    },
+    {
+      "round": 19,
+      "active_s": 0.053438407999991
+    },
+    {
+      "round": 20,
+      "active_s": 0.05056124500001147
+    },
+    {
+      "round": 21,
+      "active_s": 0.05445225100000073
+    },
+    {
+      "round": 22,
+      "active_s": 0.052284685000003606
+    }
+  ],
+  "contributions": [
+    {
+      "round": 3,
+      "client": {
+        "client": 0,
+        "round": 3,
+        "connect_s": 2.4467000002914574e-05,
+        "handshake_s": 0.0023283939999885206,
+        "send_s": 3.989100000012513e-05,
+        "wait_s": 0.05099144099999364,
+        "latency_s": 0.053464192999996385,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.047315202999996586,
+        "response_s": 0.002636732999988567,
+        "handshake_s": 0.0028105899999957273,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 3,
+      "client": {
+        "client": 1,
+        "round": 3,
+        "connect_s": 2.7759000005289636e-05,
+        "handshake_s": 0.0024146509999951604,
+        "send_s": 3.8781000000653876e-05,
+        "wait_s": 0.04630651000000796,
+        "latency_s": 0.04886494300001232,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04401717199999666,
+        "response_s": 0.0008723279999998113,
+        "handshake_s": 0.0028831999999994196,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 3,
+      "client": {
+        "client": 2,
+        "round": 3,
+        "connect_s": 2.8251000003365334e-05,
+        "handshake_s": 0.0025691649999970423,
+        "send_s": 4.389900000489888e-05,
+        "wait_s": 0.044866519999999355,
+        "latency_s": 0.047591307999994115,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04304275799999857,
+        "response_s": 0.0016131100000080778,
+        "handshake_s": 0.003526301999997372,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 3,
+      "client": {
+        "client": 3,
+        "round": 3,
+        "connect_s": 4.545000000177879e-05,
+        "handshake_s": 0.002117075000001023,
+        "send_s": 3.890400000727823e-05,
+        "wait_s": 0.04703836299999864,
+        "latency_s": 0.04932595900000081,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04522077000000024,
+        "response_s": 0.0010325260000030312,
+        "handshake_s": 0.002557314000000588,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 3,
+      "client": {
+        "client": 4,
+        "round": 3,
+        "connect_s": 2.7903000002993394e-05,
+        "handshake_s": 0.0023027529999950502,
+        "send_s": 4.0490000003501336e-05,
+        "wait_s": 0.049409874000005516,
+        "latency_s": 0.05186514400000419,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04677028800000471,
+        "response_s": 0.0010414939999918715,
+        "handshake_s": 0.0034602530000000797,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 4,
+      "client": {
+        "client": 0,
+        "round": 4,
+        "connect_s": 4.760200000930581e-05,
+        "handshake_s": 0.0023180750000051376,
+        "send_s": 3.523499999857904e-05,
+        "wait_s": 0.04292413800000361,
+        "latency_s": 0.0454400440000029,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.041546158999992144,
+        "response_s": 0.00013954099999580194,
+        "handshake_s": 0.0028954649999946014,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 4,
+      "client": {
+        "client": 1,
+        "round": 4,
+        "connect_s": 4.4776999999385225e-05,
+        "handshake_s": 0.0024692020000003367,
+        "send_s": 3.3942000001729866e-05,
+        "wait_s": 0.04173058799999296,
+        "latency_s": 0.04437866300000337,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.039980658999994034,
+        "response_s": 0.0008880849999997054,
+        "handshake_s": 0.0027575200000029554,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 4,
+      "client": {
+        "client": 2,
+        "round": 4,
+        "connect_s": 3.968299999712599e-05,
+        "handshake_s": 0.0028043889999906924,
+        "send_s": 2.654099999688242e-05,
+        "wait_s": 0.04437966500000812,
+        "latency_s": 0.04733506899999895,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04359554100000196,
+        "response_s": 4.894500000318658e-05,
+        "handshake_s": 0.0022028260000013233,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 4,
+      "client": {
+        "client": 3,
+        "round": 4,
+        "connect_s": 4.273199999715871e-05,
+        "handshake_s": 0.002796611999997367,
+        "send_s": 4.8652999993237245e-05,
+        "wait_s": 0.04145852199999922,
+        "latency_s": 0.04444593199998792,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04029421399999933,
+        "response_s": 0.0009087239999985286,
+        "handshake_s": 0.0029791119999913462,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 4,
+      "client": {
+        "client": 4,
+        "round": 4,
+        "connect_s": 2.9574999999226748e-05,
+        "handshake_s": 0.0027474860000040735,
+        "send_s": 3.35869999901206e-05,
+        "wait_s": 0.04421903399999394,
+        "latency_s": 0.04711136199999544,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04319854599999928,
+        "response_s": 0.00013895499999705407,
+        "handshake_s": 0.002538219000001618,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 5,
+      "client": {
+        "client": 0,
+        "round": 5,
+        "connect_s": 6.520899999884477e-05,
+        "handshake_s": 0.0037821269999938067,
+        "send_s": 3.8883000001987966e-05,
+        "wait_s": 0.0474971959999948,
+        "latency_s": 0.051477007999992,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04588769699999773,
+        "response_s": 0.0013404890000003888,
+        "handshake_s": 0.004019596000006231,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 5,
+      "client": {
+        "client": 1,
+        "round": 5,
+        "connect_s": 4.111399999828791e-05,
+        "handshake_s": 0.003409164000004239,
+        "send_s": 2.7579999994031823e-05,
+        "wait_s": 0.04480230600000823,
+        "latency_s": 0.04835597699999994,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.043495051000007834,
+        "response_s": 0.0011376759999990327,
+        "handshake_s": 0.0026804989999931195,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 5,
+      "client": {
+        "client": 2,
+        "round": 5,
+        "connect_s": 2.573599999777798e-05,
+        "handshake_s": 0.0036784720000042626,
+        "send_s": 3.0053000003249508e-05,
+        "wait_s": 0.048716734000009865,
+        "latency_s": 0.05252905900000826,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04498202199999923,
+        "response_s": 0.0045824369999962755,
+        "handshake_s": 0.0029890620000116996,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 5,
+      "client": {
+        "client": 3,
+        "round": 5,
+        "connect_s": 4.3028999996863604e-05,
+        "handshake_s": 0.0024924949999984847,
+        "send_s": 7.137699999759661e-05,
+        "wait_s": 0.05132842100000801,
+        "latency_s": 0.05406009499999698,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.050028729000004546,
+        "response_s": 0.0011853370000096675,
+        "handshake_s": 0.002853600999998207,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 5,
+      "client": {
+        "client": 4,
+        "round": 5,
+        "connect_s": 3.972100000737555e-05,
+        "handshake_s": 0.0025568020000008573,
+        "send_s": 6.89120000032517e-05,
+        "wait_s": 0.04896330699999396,
+        "latency_s": 0.051746416000000295,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.0476607380000047,
+        "response_s": 0.00046469400000148653,
+        "handshake_s": 0.002938100999998028,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 6,
+      "client": {
+        "client": 0,
+        "round": 6,
+        "connect_s": 9.8206999993522e-05,
+        "handshake_s": 0.004234906000007754,
+        "send_s": 3.4511999999153886e-05,
+        "wait_s": 0.04300950900000089,
+        "latency_s": 0.04748476099999266,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.041571841999996195,
+        "response_s": 0.0007114299999955165,
+        "handshake_s": 0.0036607950000018263,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 6,
+      "client": {
+        "client": 1,
+        "round": 6,
+        "connect_s": 0.00010041699999874254,
+        "handshake_s": 0.0041462589999952115,
+        "send_s": 3.680099999314734e-05,
+        "wait_s": 0.045461647999999855,
+        "latency_s": 0.049874193999997374,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.0411584280000028,
+        "response_s": 0.003119565000005764,
+        "handshake_s": 0.005099497000003339,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 6,
+      "client": {
+        "client": 2,
+        "round": 6,
+        "connect_s": 6.674299999076538e-05,
+        "handshake_s": 0.003976557000001435,
+        "send_s": 3.833399999564335e-05,
+        "wait_s": 0.04392873700000166,
+        "latency_s": 0.04813557199999252,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04195572800000491,
+        "response_s": 0.000989669000006188,
+        "handshake_s": 0.005081059999994864,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 6,
+      "client": {
+        "client": 3,
+        "round": 6,
+        "connect_s": 5.8428000002663794e-05,
+        "handshake_s": 0.003795980999996118,
+        "send_s": 3.754499999786276e-05,
+        "wait_s": 0.04756490799999824,
+        "latency_s": 0.05156862300000853,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04560907100000122,
+        "response_s": 0.0007640299999991385,
+        "handshake_s": 0.003917188000002625,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 6,
+      "client": {
+        "client": 4,
+        "round": 6,
+        "connect_s": 3.955500000074608e-05,
+        "handshake_s": 0.003932855999991602,
+        "send_s": 3.506800000252497e-05,
+        "wait_s": 0.04323907900000279,
+        "latency_s": 0.04734728300000768,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.041267840000003275,
+        "response_s": 0.0009155980000059571,
+        "handshake_s": 0.0032053570000130094,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 7,
+      "client": {
+        "client": 0,
+        "round": 7,
+        "connect_s": 4.2163000003370144e-05,
+        "handshake_s": 0.0028918879999935143,
+        "send_s": 3.34260000016684e-05,
+        "wait_s": 0.04385168000000306,
+        "latency_s": 0.04691412000001094,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04250264000000925,
+        "response_s": 0.0005809369999951741,
+        "handshake_s": 0.0033367839999982607,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 7,
+      "client": {
+        "client": 1,
+        "round": 7,
+        "connect_s": 6.337400000688831e-05,
+        "handshake_s": 0.00262760700000797,
+        "send_s": 2.8173999993441612e-05,
+        "wait_s": 0.04641783900000007,
+        "latency_s": 0.049246418999999264,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04487542600000438,
+        "response_s": 0.0004629550000032623,
+        "handshake_s": 0.002805632000004721,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 7,
+      "client": {
+        "client": 2,
+        "round": 7,
+        "connect_s": 4.2969000006110036e-05,
+        "handshake_s": 0.002316442999998003,
+        "send_s": 3.259799999000279e-05,
+        "wait_s": 0.04702584099999285,
+        "latency_s": 0.049515908000003606,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04581187800000919,
+        "response_s": 0.0003373940000130915,
+        "handshake_s": 0.0022757560000030708,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 7,
+      "client": {
+        "client": 3,
+        "round": 7,
+        "connect_s": 3.854599999897346e-05,
+        "handshake_s": 0.002868562000003294,
+        "send_s": 3.0339000005596972e-05,
+        "wait_s": 0.04269234100000574,
+        "latency_s": 0.04574171800000215,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.041367243999999914,
+        "response_s": 0.00042441400000825524,
+        "handshake_s": 0.002220815000001153,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 7,
+      "client": {
+        "client": 4,
+        "round": 7,
+        "connect_s": 6.53249999942318e-05,
+        "handshake_s": 0.0028886380000017198,
+        "send_s": 3.058599999405942e-05,
+        "wait_s": 0.045850968999999964,
+        "latency_s": 0.04893180399999153,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04443567299999529,
+        "response_s": 0.0005991479999920557,
+        "handshake_s": 0.0034144189999949504,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 8,
+      "client": {
+        "client": 0,
+        "round": 8,
+        "connect_s": 5.689600000380324e-05,
+        "handshake_s": 0.0029820259999979726,
+        "send_s": 3.454800000213254e-05,
+        "wait_s": 0.04489395500000626,
+        "latency_s": 0.0480689800000107,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.041869654999999284,
+        "response_s": 0.0016412989999992078,
+        "handshake_s": 0.00361276499999974,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 8,
+      "client": {
+        "client": 1,
+        "round": 8,
+        "connect_s": 5.254700000989487e-05,
+        "handshake_s": 0.0038468460000018467,
+        "send_s": 2.5082000007614624e-05,
+        "wait_s": 0.042031149999999684,
+        "latency_s": 0.04605631100000096,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04104731299999287,
+        "response_s": 0.001661372000000938,
+        "handshake_s": 0.003257063999996035,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 8,
+      "client": {
+        "client": 2,
+        "round": 8,
+        "connect_s": 2.868900000407848e-05,
+        "handshake_s": 0.004129471000013041,
+        "send_s": 3.909899999143818e-05,
+        "wait_s": 0.04510068899999453,
+        "latency_s": 0.04937629900000218,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04433808899999292,
+        "response_s": 0.0005294179999992821,
+        "handshake_s": 0.002279594000000884,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 8,
+      "client": {
+        "client": 3,
+        "round": 8,
+        "connect_s": 4.751599999508471e-05,
+        "handshake_s": 0.0028389630000020816,
+        "send_s": 3.5070999999220476e-05,
+        "wait_s": 0.04360681800000066,
+        "latency_s": 0.04662147599999855,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.042154071000013005,
+        "response_s": 0.0010899140000049101,
+        "handshake_s": 0.0028144989999958625,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 8,
+      "client": {
+        "client": 4,
+        "round": 8,
+        "connect_s": 2.9458000000204265e-05,
+        "handshake_s": 0.003927656000001889,
+        "send_s": 2.6074999993852543e-05,
+        "wait_s": 0.04420360600001061,
+        "latency_s": 0.04826630100001239,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04163723599999969,
+        "response_s": 0.0036195449999922857,
+        "handshake_s": 0.002449923999989778,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 9,
+      "client": {
+        "client": 0,
+        "round": 9,
+        "connect_s": 3.827500000852524e-05,
+        "handshake_s": 0.0033431749999977,
+        "send_s": 2.4811000002955552e-05,
+        "wait_s": 0.04367356800000266,
+        "latency_s": 0.04716333700000064,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.042609118000001445,
+        "response_s": 0.0005260220000025129,
+        "handshake_s": 0.003205622999999491,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 9,
+      "client": {
+        "client": 1,
+        "round": 9,
+        "connect_s": 5.675399999915953e-05,
+        "handshake_s": 0.003382056000006628,
+        "send_s": 2.442000000257849e-05,
+        "wait_s": 0.042642807999996535,
+        "latency_s": 0.046202403999998864,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04130669799999964,
+        "response_s": 0.0004562620000001516,
+        "handshake_s": 0.0026193650000010393,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 9,
+      "client": {
+        "client": 2,
+        "round": 9,
+        "connect_s": 3.255400000057307e-05,
+        "handshake_s": 0.0024478440000024193,
+        "send_s": 2.6105000003440182e-05,
+        "wait_s": 0.047862655000002974,
+        "latency_s": 0.05044402200000775,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.046718279000003804,
+        "response_s": 0.0018300499999952535,
+        "handshake_s": 0.002057340000007457,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 9,
+      "client": {
+        "client": 3,
+        "round": 9,
+        "connect_s": 5.771900001150243e-05,
+        "handshake_s": 0.0025288110000047936,
+        "send_s": 2.6085000001785374e-05,
+        "wait_s": 0.0466218600000019,
+        "latency_s": 0.049320759000011094,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.044913631999989434,
+        "response_s": 0.0008635009999977683,
+        "handshake_s": 0.0029059799999942015,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 9,
+      "client": {
+        "client": 4,
+        "round": 9,
+        "connect_s": 4.055400000879672e-05,
+        "handshake_s": 0.0025226019999990967,
+        "send_s": 2.5888999999779116e-05,
+        "wait_s": 0.047265043999999534,
+        "latency_s": 0.04993387100000746,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04587846199999035,
+        "response_s": 0.0005809059999961619,
+        "handshake_s": 0.0024536929999925405,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 10,
+      "client": {
+        "client": 0,
+        "round": 10,
+        "connect_s": 7.721000000060485e-05,
+        "handshake_s": 0.0029029960000030997,
+        "send_s": 3.769100000283743e-05,
+        "wait_s": 0.04825991699999577,
+        "latency_s": 0.05139032799999654,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04704034600000284,
+        "response_s": 0.001726259999998092,
+        "handshake_s": 0.003220558999998957,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 10,
+      "client": {
+        "client": 1,
+        "round": 10,
+        "connect_s": 5.417299999521674e-05,
+        "handshake_s": 0.00357264199999463,
+        "send_s": 3.6350000002016714e-05,
+        "wait_s": 0.04664915099999689,
+        "latency_s": 0.0504251759999903,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.045101121000001854,
+        "response_s": 0.0010892869999992172,
+        "handshake_s": 0.0034522419999944987,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 10,
+      "client": {
+        "client": 2,
+        "round": 10,
+        "connect_s": 8.080700000334673e-05,
+        "handshake_s": 0.003993373000000133,
+        "send_s": 3.2085999990272285e-05,
+        "wait_s": 0.044542784999990204,
+        "latency_s": 0.04875548999999069,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04266276700001015,
+        "response_s": 0.0017973129999973025,
+        "handshake_s": 0.0033476100000058295,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 10,
+      "client": {
+        "client": 3,
+        "round": 10,
+        "connect_s": 3.423900000143476e-05,
+        "handshake_s": 0.0039516339999892125,
+        "send_s": 3.583200000889519e-05,
+        "wait_s": 0.04874834500000702,
+        "latency_s": 0.052878938000006315,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04753452399999958,
+        "response_s": 0.0004132689999920558,
+        "handshake_s": 0.0025089979999961542,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 10,
+      "client": {
+        "client": 4,
+        "round": 10,
+        "connect_s": 4.684600000359751e-05,
+        "handshake_s": 0.0035347370000096134,
+        "send_s": 3.283299999168321e-05,
+        "wait_s": 0.0451060769999998,
+        "latency_s": 0.048820308000003365,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04418019000000584,
+        "response_s": 0.0008996330000030639,
+        "handshake_s": 0.0027212569999903735,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 11,
+      "client": {
+        "client": 0,
+        "round": 11,
+        "connect_s": 6.686700000102519e-05,
+        "handshake_s": 0.0024764590000074804,
+        "send_s": 3.633599999375292e-05,
+        "wait_s": 0.046226895000003765,
+        "latency_s": 0.04890269199999864,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04484257000000014,
+        "response_s": 0.001267827000006605,
+        "handshake_s": 0.002533167999999364,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 11,
+      "client": {
+        "client": 1,
+        "round": 11,
+        "connect_s": 4.933900000025915e-05,
+        "handshake_s": 0.00222256600000037,
+        "send_s": 3.6678000000733846e-05,
+        "wait_s": 0.047518768999992744,
+        "latency_s": 0.049928336999997214,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04370448800000304,
+        "response_s": 0.002722230999992803,
+        "handshake_s": 0.00288710800001013,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 11,
+      "client": {
+        "client": 2,
+        "round": 11,
+        "connect_s": 7.485599999768056e-05,
+        "handshake_s": 0.002585506000002624,
+        "send_s": 3.522299999758616e-05,
+        "wait_s": 0.049670071999997845,
+        "latency_s": 0.052468487999988156,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04816504199999372,
+        "response_s": 0.0007755280000054654,
+        "handshake_s": 0.0027568649999949457,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 11,
+      "client": {
+        "client": 3,
+        "round": 11,
+        "connect_s": 4.381499999794869e-05,
+        "handshake_s": 0.0029512210000035566,
+        "send_s": 3.2506000010812386e-05,
+        "wait_s": 0.0445412880000049,
+        "latency_s": 0.04766181200000119,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04344517999999198,
+        "response_s": 0.0018993110000025126,
+        "handshake_s": 0.0025438899999983278,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 11,
+      "client": {
+        "client": 4,
+        "round": 11,
+        "connect_s": 4.25519999964763e-05,
+        "handshake_s": 0.002725440000006074,
+        "send_s": 3.1976000002487126e-05,
+        "wait_s": 0.04669181200000594,
+        "latency_s": 0.04958368399999813,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.045355024000002686,
+        "response_s": 0.0014438620000021274,
+        "handshake_s": 0.0025522680000023,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 12,
+      "client": {
+        "client": 0,
+        "round": 12,
+        "connect_s": 7.477699999469678e-05,
+        "handshake_s": 0.002817299000000162,
+        "send_s": 3.1008999997084175e-05,
+        "wait_s": 0.043048654999992664,
+        "latency_s": 0.04610468899998921,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04214431999999135,
+        "response_s": 0.00030710699999758617,
+        "handshake_s": 0.0030987239999973326,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 12,
+      "client": {
+        "client": 1,
+        "round": 12,
+        "connect_s": 4.101399999001387e-05,
+        "handshake_s": 0.0030289759999959642,
+        "send_s": 2.8655999997795334e-05,
+        "wait_s": 0.04174057500000572,
+        "latency_s": 0.044966017999996666,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04058122799999353,
+        "response_s": 0.00022145700000919533,
+        "handshake_s": 0.003486844999997629,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 12,
+      "client": {
+        "client": 2,
+        "round": 12,
+        "connect_s": 7.917399999257668e-05,
+        "handshake_s": 0.002609245000002147,
+        "send_s": 4.093100000090999e-05,
+        "wait_s": 0.0424315890000031,
+        "latency_s": 0.04524530999999854,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04084546600000749,
+        "response_s": 0.0004659810000049447,
+        "handshake_s": 0.0032067109999900367,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 12,
+      "client": {
+        "client": 3,
+        "round": 12,
+        "connect_s": 3.860799999699793e-05,
+        "handshake_s": 0.0029207500000012487,
+        "send_s": 2.8532999991170982e-05,
+        "wait_s": 0.0414389970000002,
+        "latency_s": 0.04450977800000544,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04039971299999934,
+        "response_s": 0.0002941040000052908,
+        "handshake_s": 0.002122275999994372,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 12,
+      "client": {
+        "client": 4,
+        "round": 12,
+        "connect_s": 3.500500000086504e-05,
+        "handshake_s": 0.002909743000003573,
+        "send_s": 2.8514999996787083e-05,
+        "wait_s": 0.04202288599999804,
+        "latency_s": 0.04508096000000705,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04104167100000211,
+        "response_s": 0.00014634299999727318,
+        "handshake_s": 0.0029038809999946125,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 13,
+      "client": {
+        "client": 0,
+        "round": 13,
+        "connect_s": 2.133200000287161e-05,
+        "handshake_s": 0.0020771610000025476,
+        "send_s": 2.5212000011265445e-05,
+        "wait_s": 0.04413038399999891,
+        "latency_s": 0.046317846999997414,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.0426762950000068,
+        "response_s": 0.0004926729999965573,
+        "handshake_s": 0.0023105409999999438,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 13,
+      "client": {
+        "client": 1,
+        "round": 13,
+        "connect_s": 4.1010000003893765e-05,
+        "handshake_s": 0.001976873999993245,
+        "send_s": 2.6581000000192034e-05,
+        "wait_s": 0.04376290599999777,
+        "latency_s": 0.04587951499999576,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04278544599999634,
+        "response_s": 0.0001558059999950956,
+        "handshake_s": 0.0024448679999977685,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 13,
+      "client": {
+        "client": 2,
+        "round": 13,
+        "connect_s": 2.078400000016245e-05,
+        "handshake_s": 0.0021188649999999143,
+        "send_s": 2.649599998960639e-05,
+        "wait_s": 0.04361482699999897,
+        "latency_s": 0.045849400999998124,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04226635900000986,
+        "response_s": 0.0005504760000007991,
+        "handshake_s": 0.002497118999997383,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 13,
+      "client": {
+        "client": 3,
+        "round": 13,
+        "connect_s": 3.205199999456454e-05,
+        "handshake_s": 0.002173104999997122,
+        "send_s": 2.6879000003532383e-05,
+        "wait_s": 0.044935890000004974,
+        "latency_s": 0.047239282999996135,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.043288123000010614,
+        "response_s": 0.0006196340000030887,
+        "handshake_s": 0.0024132239999943295,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 13,
+      "client": {
+        "client": 4,
+        "round": 13,
+        "connect_s": 2.538300000765048e-05,
+        "handshake_s": 0.002089823999995133,
+        "send_s": 2.625100000841485e-05,
+        "wait_s": 0.044326018000006684,
+        "latency_s": 0.04654163700000424,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04289608700000258,
+        "response_s": 0.0004124860000018771,
+        "handshake_s": 0.002704510000000937,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 14,
+      "client": {
+        "client": 0,
+        "round": 14,
+        "connect_s": 2.377200000580615e-05,
+        "handshake_s": 0.0023560240000080057,
+        "send_s": 2.7359000000615197e-05,
+        "wait_s": 0.04398680100000263,
+        "latency_s": 0.0464671219999957,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04304990499998951,
+        "response_s": 0.0003429650000015272,
+        "handshake_s": 0.0017239600000067412,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 14,
+      "client": {
+        "client": 1,
+        "round": 14,
+        "connect_s": 2.4558999996315833e-05,
+        "handshake_s": 0.0021367450000013832,
+        "send_s": 2.737399999830359e-05,
+        "wait_s": 0.046275070999996615,
+        "latency_s": 0.048532667999992896,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.045378339999999184,
+        "response_s": 0.0004163320000003523,
+        "handshake_s": 0.002199915999995028,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 14,
+      "client": {
+        "client": 2,
+        "round": 14,
+        "connect_s": 4.168600000298284e-05,
+        "handshake_s": 0.0016273389999952315,
+        "send_s": 2.649099999985083e-05,
+        "wait_s": 0.04450106200000903,
+        "latency_s": 0.046271858000011434,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04384390999999255,
+        "response_s": 0.0004610899999875073,
+        "handshake_s": 0.001948800999997502,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 14,
+      "client": {
+        "client": 3,
+        "round": 14,
+        "connect_s": 3.213600000151473e-05,
+        "handshake_s": 0.00220482900000718,
+        "send_s": 4.106100000456081e-05,
+        "wait_s": 0.0432532789999982,
+        "latency_s": 0.04559592100000032,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.042378144000011275,
+        "response_s": 0.0004244410000069365,
+        "handshake_s": 0.0016785429999970347,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 14,
+      "client": {
+        "client": 4,
+        "round": 14,
+        "connect_s": 2.1498999998925683e-05,
+        "handshake_s": 0.0019838150000026644,
+        "send_s": 2.7185999996959254e-05,
+        "wait_s": 0.045483544999996184,
+        "latency_s": 0.04758457399999827,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.043924268000012034,
+        "response_s": 0.0011863960000084717,
+        "handshake_s": 0.0017770399999932351,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 15,
+      "client": {
+        "client": 0,
+        "round": 15,
+        "connect_s": 1.959200000101191e-05,
+        "handshake_s": 0.0016137080000078186,
+        "send_s": 2.5360999998724765e-05,
+        "wait_s": 0.04230912199999182,
+        "latency_s": 0.04403728599999113,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.0410084150000074,
+        "response_s": 0.0004907980000012913,
+        "handshake_s": 0.0019135499999975991,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 15,
+      "client": {
+        "client": 1,
+        "round": 15,
+        "connect_s": 4.089400000850674e-05,
+        "handshake_s": 0.001623805999997785,
+        "send_s": 2.597799999648487e-05,
+        "wait_s": 0.04294239300000413,
+        "latency_s": 0.044707997000003274,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04145215699999483,
+        "response_s": 0.0005894340000054399,
+        "handshake_s": 0.0021752699999950664,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 15,
+      "client": {
+        "client": 2,
+        "round": 15,
+        "connect_s": 2.859199999249995e-05,
+        "handshake_s": 0.002108416999988094,
+        "send_s": 2.576400000009471e-05,
+        "wait_s": 0.042241058000001885,
+        "latency_s": 0.044477978000003304,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04117824700000483,
+        "response_s": 0.0004857130000033294,
+        "handshake_s": 0.002549573999999666,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 15,
+      "client": {
+        "client": 3,
+        "round": 15,
+        "connect_s": 4.6595000000593245e-05,
+        "handshake_s": 0.0013683870000136267,
+        "send_s": 2.918500000248514e-05,
+        "wait_s": 0.043284943000003295,
+        "latency_s": 0.044805522000004316,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.042418634000000566,
+        "response_s": 0.0005280120000037414,
+        "handshake_s": 0.001825314000001299,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 15,
+      "client": {
+        "client": 4,
+        "round": 15,
+        "connect_s": 3.505899999822759e-05,
+        "handshake_s": 0.0021014109999981656,
+        "send_s": 2.5102000009269432e-05,
+        "wait_s": 0.04238681299999314,
+        "latency_s": 0.04461420399999838,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04132511299999919,
+        "response_s": 0.0005234650000005558,
+        "handshake_s": 0.002028776000003063,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 16,
+      "client": {
+        "client": 0,
+        "round": 16,
+        "connect_s": 3.914799999904517e-05,
+        "handshake_s": 0.0020197149999887642,
+        "send_s": 2.5698000001739274e-05,
+        "wait_s": 0.04419532000000004,
+        "latency_s": 0.04635292800000457,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04297539299999187,
+        "response_s": 0.0006843169999939391,
+        "handshake_s": 0.0021487909999962085,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 16,
+      "client": {
+        "client": 1,
+        "round": 16,
+        "connect_s": 2.342800000576517e-05,
+        "handshake_s": 0.002223222000012015,
+        "send_s": 2.623100000676004e-05,
+        "wait_s": 0.0434413950000021,
+        "latency_s": 0.04578420300001085,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04217291700000203,
+        "response_s": 0.000602341000004003,
+        "handshake_s": 0.002684236000007445,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 16,
+      "client": {
+        "client": 2,
+        "round": 16,
+        "connect_s": 1.7156999987832933e-05,
+        "handshake_s": 0.00224453199999175,
+        "send_s": 2.423700000520057e-05,
+        "wait_s": 0.04379732399999625,
+        "latency_s": 0.046144436999995264,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04300794499999938,
+        "response_s": 0.00012422500000752734,
+        "handshake_s": 0.0021498330000042642,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 16,
+      "client": {
+        "client": 3,
+        "round": 16,
+        "connect_s": 2.453999999829648e-05,
+        "handshake_s": 0.002037604999998166,
+        "send_s": 2.76239999976724e-05,
+        "wait_s": 0.04362457099999517,
+        "latency_s": 0.045786460000002194,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04292427599999371,
+        "response_s": 0.00033458800000119027,
+        "handshake_s": 0.001883148000004553,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 16,
+      "client": {
+        "client": 4,
+        "round": 16,
+        "connect_s": 2.217500001222561e-05,
+        "handshake_s": 0.002796507999988762,
+        "send_s": 2.5586000006683207e-05,
+        "wait_s": 0.04345150799998976,
+        "latency_s": 0.04636158899999998,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04249388400000953,
+        "response_s": 0.0005760370000018611,
+        "handshake_s": 0.0024989810000022317,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 17,
+      "client": {
+        "client": 0,
+        "round": 17,
+        "connect_s": 2.2111999996354825e-05,
+        "handshake_s": 0.0026847359999919718,
+        "send_s": 2.5262999997721636e-05,
+        "wait_s": 0.046961604000003376,
+        "latency_s": 0.04975709400000028,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04563183700000195,
+        "response_s": 0.0008190940000076807,
+        "handshake_s": 0.0024939729999999827,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 17,
+      "client": {
+        "client": 1,
+        "round": 17,
+        "connect_s": 2.309100000275066e-05,
+        "handshake_s": 0.0016808109999999488,
+        "send_s": 2.5269999994748105e-05,
+        "wait_s": 0.04558222300001091,
+        "latency_s": 0.04738020700000334,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.044641666000003966,
+        "response_s": 0.001691213999990282,
+        "handshake_s": 0.0017595910000096637,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 17,
+      "client": {
+        "client": 2,
+        "round": 17,
+        "connect_s": 2.223299999570827e-05,
+        "handshake_s": 0.001852193999994256,
+        "send_s": 2.5796999992167002e-05,
+        "wait_s": 0.04772927599999832,
+        "latency_s": 0.04970076399999357,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04573592299999518,
+        "response_s": 0.0010446929999972099,
+        "handshake_s": 0.001862201999998092,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 17,
+      "client": {
+        "client": 3,
+        "round": 17,
+        "connect_s": 4.151800000329331e-05,
+        "handshake_s": 0.0019019580000048109,
+        "send_s": 2.6890999990314413e-05,
+        "wait_s": 0.045749098999991133,
+        "latency_s": 0.04779112199999247,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.0442468869999999,
+        "response_s": 0.00038295400000265545,
+        "handshake_s": 0.0024592900000044438,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 17,
+      "client": {
+        "client": 4,
+        "round": 17,
+        "connect_s": 1.7420999995465536e-05,
+        "handshake_s": 0.0019701330000003736,
+        "send_s": 2.597799999648487e-05,
+        "wait_s": 0.04934688400000198,
+        "latency_s": 0.05142439200000126,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04828729899999473,
+        "response_s": 0.0011053010000097174,
+        "handshake_s": 0.001956368000008979,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 18,
+      "client": {
+        "client": 0,
+        "round": 18,
+        "connect_s": 8.38370000053601e-05,
+        "handshake_s": 0.0037207539999997152,
+        "send_s": 3.147299999284314e-05,
+        "wait_s": 0.045321653000002016,
+        "latency_s": 0.049256317000001104,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04380142799999476,
+        "response_s": 0.0019381430000038335,
+        "handshake_s": 0.0037648039999993443,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 18,
+      "client": {
+        "client": 1,
+        "round": 18,
+        "connect_s": 3.312500000163254e-05,
+        "handshake_s": 0.0038799469999872827,
+        "send_s": 3.370499999277854e-05,
+        "wait_s": 0.04461888299999828,
+        "latency_s": 0.048660540000000196,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04300185799999667,
+        "response_s": 0.00012787500000399632,
+        "handshake_s": 0.004905915999998456,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 18,
+      "client": {
+        "client": 2,
+        "round": 18,
+        "connect_s": 7.293000000174743e-05,
+        "handshake_s": 0.00361132099999395,
+        "send_s": 3.440300000079333e-05,
+        "wait_s": 0.04463434500000574,
+        "latency_s": 0.04845646400001158,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.043040722999990066,
+        "response_s": 0.001952270000003864,
+        "handshake_s": 0.004564193000007322,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 18,
+      "client": {
+        "client": 3,
+        "round": 18,
+        "connect_s": 3.65570000013804e-05,
+        "handshake_s": 0.0038504259999996293,
+        "send_s": 3.049699999735367e-05,
+        "wait_s": 0.04560805299999515,
+        "latency_s": 0.04961460300000908,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04400697500000206,
+        "response_s": 0.0006940550000109624,
+        "handshake_s": 0.003935909000006177,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 18,
+      "client": {
+        "client": 4,
+        "round": 18,
+        "connect_s": 5.559199999538578e-05,
+        "handshake_s": 0.0026867329999902267,
+        "send_s": 3.992999999979929e-05,
+        "wait_s": 0.04140501699998822,
+        "latency_s": 0.04430103299999644,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.0402760320000084,
+        "response_s": 7.782999999506046e-05,
+        "handshake_s": 0.003336457000003179,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 19,
+      "client": {
+        "client": 0,
+        "round": 19,
+        "connect_s": 6.215000000509008e-05,
+        "handshake_s": 0.0038882119999925635,
+        "send_s": 6.37910000023112e-05,
+        "wait_s": 0.04421182200000828,
+        "latency_s": 0.04834137500000679,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.042923778000002244,
+        "response_s": 0.0005107839999993757,
+        "handshake_s": 0.003260003999997707,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 19,
+      "client": {
+        "client": 1,
+        "round": 19,
+        "connect_s": 4.2393999990508746e-05,
+        "handshake_s": 0.004376788000001852,
+        "send_s": 2.9496999999878426e-05,
+        "wait_s": 0.04315952899999331,
+        "latency_s": 0.04769772899999225,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04196362400000453,
+        "response_s": 0.0009333980000008069,
+        "handshake_s": 0.0033923320000042168,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 19,
+      "client": {
+        "client": 2,
+        "round": 19,
+        "connect_s": 4.363800000817264e-05,
+        "handshake_s": 0.00276945699999942,
+        "send_s": 3.6678999990158445e-05,
+        "wait_s": 0.04769227799999953,
+        "latency_s": 0.05063645100000258,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.04651071000000684,
+        "response_s": 0.000592792999995595,
+        "handshake_s": 0.0029062079999988555,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 19,
+      "client": {
+        "client": 3,
+        "round": 19,
+        "connect_s": 2.7889999998365056e-05,
+        "handshake_s": 0.0036663079999925685,
+        "send_s": 0.00010764499999993404,
+        "wait_s": 0.0473310950000041,
+        "latency_s": 0.05124421799999368,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04612469499998895,
+        "response_s": 0.0007150339999952848,
+        "handshake_s": 0.003328961000008235,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 19,
+      "client": {
+        "client": 4,
+        "round": 19,
+        "connect_s": 6.663000000628472e-05,
+        "handshake_s": 0.0042750799999993205,
+        "send_s": 3.4085999999433625e-05,
+        "wait_s": 0.04576067500001102,
+        "latency_s": 0.05028885900000546,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.044378765000004705,
+        "response_s": 0.000691337999995767,
+        "handshake_s": 0.004272068000005902,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 20,
+      "client": {
+        "client": 0,
+        "round": 20,
+        "connect_s": 3.549400000224523e-05,
+        "handshake_s": 0.002787694999994983,
+        "send_s": 2.5448999991795063e-05,
+        "wait_s": 0.04318773299999634,
+        "latency_s": 0.04611978299999464,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04218532699999855,
+        "response_s": 0.0005055250000083333,
+        "handshake_s": 0.002107808000005207,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 20,
+      "client": {
+        "client": 1,
+        "round": 20,
+        "connect_s": 3.923699999575092e-05,
+        "handshake_s": 0.002543848000001958,
+        "send_s": 2.6613000002839726e-05,
+        "wait_s": 0.045124783000005664,
+        "latency_s": 0.0478217189999981,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04375652899999238,
+        "response_s": 0.0010040300000042635,
+        "handshake_s": 0.0025613279999987526,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 20,
+      "client": {
+        "client": 2,
+        "round": 20,
+        "connect_s": 6.121399999869936e-05,
+        "handshake_s": 0.0034562010000058763,
+        "send_s": 2.9599999990637116e-05,
+        "wait_s": 0.042189887000006365,
+        "latency_s": 0.04585892000000058,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.041222857999997586,
+        "response_s": 0.0017209699999938266,
+        "handshake_s": 0.002760078000008548,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 20,
+      "client": {
+        "client": 3,
+        "round": 20,
+        "connect_s": 4.674499999168802e-05,
+        "handshake_s": 0.002804803999993055,
+        "send_s": 2.6430000005461807e-05,
+        "wait_s": 0.04547598099999561,
+        "latency_s": 0.04843021399999259,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04270550900000103,
+        "response_s": 0.002831609000011781,
+        "handshake_s": 0.002182224000009114,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 20,
+      "client": {
+        "client": 4,
+        "round": 20,
+        "connect_s": 6.18960000053903e-05,
+        "handshake_s": 0.0028877879999953393,
+        "send_s": 2.5536999999076215e-05,
+        "wait_s": 0.04667575199999874,
+        "latency_s": 0.04974023900000191,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16899,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04573193400000264,
+        "response_s": 0.0002501849999987371,
+        "handshake_s": 0.0024470149999871182,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16899,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16899,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 21,
+      "client": {
+        "client": 0,
+        "round": 21,
+        "connect_s": 6.230200000345576e-05,
+        "handshake_s": 0.002965369999998302,
+        "send_s": 3.4138000003736124e-05,
+        "wait_s": 0.04941035999999599,
+        "latency_s": 0.052575731000004566,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04823249300000043,
+        "response_s": 0.0009299940000033757,
+        "handshake_s": 0.0035174129999973047,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 21,
+      "client": {
+        "client": 1,
+        "round": 21,
+        "connect_s": 4.016900000181067e-05,
+        "handshake_s": 0.002948661000004904,
+        "send_s": 3.183300000841882e-05,
+        "wait_s": 0.044578706000010015,
+        "latency_s": 0.04769513100001177,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1381,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04352891999999997,
+        "response_s": 0.0015957510000106367,
+        "handshake_s": 0.0029689109999964103,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1381,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1381,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 21,
+      "client": {
+        "client": 2,
+        "round": 21,
+        "connect_s": 6.183499999679043e-05,
+        "handshake_s": 0.003214245999998866,
+        "send_s": 2.994800000521991e-05,
+        "wait_s": 0.0483319039999941,
+        "latency_s": 0.05172697599999765,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16896,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.043851125999992746,
+        "response_s": 0.004655175999999983,
+        "handshake_s": 0.0030605839999964246,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16896,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16896,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 21,
+      "client": {
+        "client": 3,
+        "round": 21,
+        "connect_s": 3.859999999633601e-05,
+        "handshake_s": 0.0036028500000071517,
+        "send_s": 4.185100000597686e-05,
+        "wait_s": 0.043827139000001125,
+        "latency_s": 0.04759548199999131,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04295697799999232,
+        "response_s": 0.0005881350000009888,
+        "handshake_s": 0.0017409549999882756,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 21,
+      "client": {
+        "client": 4,
+        "round": 21,
+        "connect_s": 4.066799999691284e-05,
+        "handshake_s": 0.0032001960000087593,
+        "send_s": 3.0660999996712235e-05,
+        "wait_s": 0.04594218799999794,
+        "latency_s": 0.04930948099999455,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04473291899999765,
+        "response_s": 0.00042075400000385343,
+        "handshake_s": 0.002484221999992542,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 22,
+      "client": {
+        "client": 0,
+        "round": 22,
+        "connect_s": 7.43079999949714e-05,
+        "handshake_s": 0.0036846120000006977,
+        "send_s": 3.294799999764564e-05,
+        "wait_s": 0.04396994300000756,
+        "latency_s": 0.04786253000000329,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 0,
+        "receive_s": 0.04269863899999393,
+        "response_s": 0.000545135999999502,
+        "handshake_s": 0.003843638000006422,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 22,
+      "client": {
+        "client": 1,
+        "round": 22,
+        "connect_s": 5.346499999347998e-05,
+        "handshake_s": 0.0038270990000057736,
+        "send_s": 3.2679000000257474e-05,
+        "wait_s": 0.04754723900001068,
+        "latency_s": 0.05156605599999864,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 1,
+        "receive_s": 0.04622343900000203,
+        "response_s": 0.00010733899999593177,
+        "handshake_s": 0.004349967999999649,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 22,
+      "client": {
+        "client": 2,
+        "round": 22,
+        "connect_s": 5.122400000345806e-05,
+        "handshake_s": 0.0031505689999988817,
+        "send_s": 3.5977999999659005e-05,
+        "wait_s": 0.04072711999999967,
+        "latency_s": 0.04406534599999645,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 2,
+        "receive_s": 0.039486383000010505,
+        "response_s": 0.00011385400000563095,
+        "handshake_s": 0.0030089179999919224,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 22,
+      "client": {
+        "client": 3,
+        "round": 22,
+        "connect_s": 7.906300000115607e-05,
+        "handshake_s": 0.004065488999998479,
+        "send_s": 3.1835000001478875e-05,
+        "wait_s": 0.04523146399999689,
+        "latency_s": 0.04951421500000208,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16898,
+        "rx": 1380,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 3,
+        "receive_s": 0.04368029500000148,
+        "response_s": 0.0016615540000088913,
+        "handshake_s": 0.004754327000000558,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1380,
+        "rx": 16898,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1380,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16898,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    },
+    {
+      "round": 22,
+      "client": {
+        "client": 4,
+        "round": 22,
+        "connect_s": 4.884099999458158e-05,
+        "handshake_s": 0.0033929810000046245,
+        "send_s": 3.2935999996652754e-05,
+        "wait_s": 0.04633044299998801,
+        "latency_s": 0.049900218999994195,
+        "app_reads": 1,
+        "app_writes": 2,
+        "tx": 16897,
+        "rx": 1379,
+        "socket_write_calls": 5,
+        "socket_read_calls": 3,
+        "tls_tx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "tls_rx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      },
+      "server": {
+        "client": 4,
+        "receive_s": 0.04490321400000141,
+        "response_s": 0.0004816940000011982,
+        "handshake_s": 0.0031155149999904097,
+        "app_reads": 2,
+        "app_writes": 1,
+        "tx": 1379,
+        "rx": 16897,
+        "socket_write_calls": 3,
+        "socket_read_calls": 4,
+        "tls_tx": {
+          "count": 9,
+          "bytes": 1379,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 7
+          }
+        },
+        "tls_rx": {
+          "count": 8,
+          "bytes": 16897,
+          "outer_types": {
+            "20": 1,
+            "22": 1,
+            "23": 6
+          }
+        },
+        "send_buffer_bytes": 131072,
+        "receive_buffer_bytes": 131072,
+        "nodelay": 0
+      }
+    }
+  ],
+  "oracle_verified": true,
+  "timeout_s": 5.0,
+  "elapsed_s": 1.6605349679999932,
+  "processes": {
+    "server": 0,
+    "client-0": 0,
+    "client-1": 0,
+    "client-2": 0,
+    "client-3": 0,
+    "client-4": 0
+  }
+}

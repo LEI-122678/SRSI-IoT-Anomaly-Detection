@@ -1,0 +1,125 @@
+{
+  "protocol": "phase-4b1-flower-secaggplus-v1",
+  "flower": "1.44.0",
+  "shares": 5,
+  "threshold": 3,
+  "max_weight": 32,
+  "clipping_range": 1,
+  "quantization_range": 65536,
+  "modulus_range": 4294967296,
+  "seed": 4813,
+  "timeout_seconds": 12,
+  "weights": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "cases": [
+    {
+      "id": "small_all",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    },
+    {
+      "id": "small_limits",
+      "model": "small",
+      "profile": "limits",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    },
+    {
+      "id": "small_clipping",
+      "model": "small",
+      "profile": "clipping",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    },
+    {
+      "id": "collect_four",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "collect_masked_vectors",
+      "drop": [
+        5
+      ],
+      "accepted": true
+    },
+    {
+      "id": "collect_three",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ],
+      "accepted": true
+    },
+    {
+      "id": "collect_two",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "collect_masked_vectors",
+      "drop": [
+        3,
+        4,
+        5
+      ],
+      "accepted": false
+    },
+    {
+      "id": "unmask_three",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ],
+      "accepted": true
+    },
+    {
+      "id": "unmask_two",
+      "model": "small",
+      "profile": "ordinary",
+      "stage": "unmask",
+      "drop": [
+        3,
+        4,
+        5
+      ],
+      "accepted": false
+    },
+    {
+      "id": "gru_all",
+      "model": "gru",
+      "profile": "ordinary",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    },
+    {
+      "id": "lstm_all",
+      "model": "lstm",
+      "profile": "ordinary",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    },
+    {
+      "id": "transformer_all",
+      "model": "transformer",
+      "profile": "ordinary",
+      "stage": "none",
+      "drop": [],
+      "accepted": true
+    }
+  ]
+}

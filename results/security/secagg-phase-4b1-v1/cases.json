@@ -1,0 +1,1003 @@
+[
+  {
+    "case": "small_all",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 2.2293627262082172e-05,
+      "mae": 1.340080052612564e-05,
+      "rmse": 1.4177714626447443e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 2.2293627262082172e-05,
+      "mae": 1.340080052612564e-05,
+      "rmse": 1.4177714626447443e-05
+    },
+    "protobuf_bytes_to_workers": 27550,
+    "protobuf_bytes_from_workers": 19995,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 14095,
+        "protobuf_from_workers": 2710,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.0762492040000069,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.38817882900001166
+  },
+  {
+    "case": "small_limits",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 1.2217462062841244e-05,
+      "mae": 4.0731082359921995e-06,
+      "rmse": 6.6536048419234194e-06
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 1.2229382991793547e-05,
+      "mae": 4.07658517359577e-06,
+      "rmse": 6.65543983056682e-06
+    },
+    "protobuf_bytes_to_workers": 27550,
+    "protobuf_bytes_from_workers": 19995,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 14095,
+        "protobuf_from_workers": 2710,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.05459894099999474,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.35556302899999537
+  },
+  {
+    "case": "small_clipping",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 2.9802322831784522e-09,
+      "mae": 1.6142924728438739e-09,
+      "rmse": 1.850185857186912e-09
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 0.0500000044703483,
+      "mae": 0.01666666828095911,
+      "rmse": 0.02886751216900344
+    },
+    "protobuf_bytes_to_workers": 27550,
+    "protobuf_bytes_from_workers": 19995,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 14095,
+        "protobuf_from_workers": 2710,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.05640835099998753,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.3436604810000006
+  },
+  {
+    "case": "collect_four",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 4,
+    "unmask_survivors": 4,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 2.6212739092958126e-05,
+      "mae": 1.2268267926710217e-05,
+      "rmse": 1.5053930286359173e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 2.6212739092958126e-05,
+      "mae": 1.2268267926710217e-05,
+      "rmse": 1.5053930286359173e-05
+    },
+    "protobuf_bytes_to_workers": 24613,
+    "protobuf_bytes_from_workers": 20172,
+    "contributors": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "injected_unavailable_ids": [
+          5
+        ],
+        "protobuf_to_workers": 11276,
+        "protobuf_from_workers": 2168,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 4,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 512,
+        "protobuf_from_workers": 2584,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.06734428199999343,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.37157457099999647
+  },
+  {
+    "case": "collect_three",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 3,
+    "unmask_survivors": 3,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 4.101461834382647e-05,
+      "mae": 1.5164001120467526e-05,
+      "rmse": 2.064924243796453e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 4.101461834382647e-05,
+      "mae": 1.5164001120467526e-05,
+      "rmse": 2.064924243796453e-05
+    },
+    "protobuf_bytes_to_workers": 21666,
+    "protobuf_bytes_from_workers": 19803,
+    "contributors": [
+      1,
+      2,
+      3
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3
+        ],
+        "injected_unavailable_ids": [
+          4,
+          5
+        ],
+        "protobuf_to_workers": 8457,
+        "protobuf_from_workers": 1626,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 3,
+        "responded_ids": [
+          1,
+          2,
+          3
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 384,
+        "protobuf_from_workers": 2757,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.06883681899999772,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.38222692499999766
+  },
+  {
+    "case": "collect_two",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 2,
+    "unmask_survivors": null,
+    "accepted": false,
+    "abort_stage": "collect_masked_vectors",
+    "rounding_error_after_clipping": null,
+    "error_vs_weighted_fedavg": null,
+    "protobuf_bytes_to_workers": 18463,
+    "protobuf_bytes_from_workers": 16504,
+    "contributors": [],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2
+        ],
+        "injected_unavailable_ids": [
+          3,
+          4,
+          5
+        ],
+        "protobuf_to_workers": 5638,
+        "protobuf_from_workers": 1084,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.04928396400001134,
+    "server_state_unchanged": true,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.31990605599999355
+  },
+  {
+    "case": "unmask_three",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 3,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 1.433826982974451e-05,
+      "mae": 9.849232931927071e-06,
+      "rmse": 1.0691089692417449e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 1.433826982974451e-05,
+      "mae": 9.849232931927071e-06,
+      "rmse": 1.0691089692417449e-05
+    },
+    "protobuf_bytes_to_workers": 27298,
+    "protobuf_bytes_from_workers": 19249,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 14095,
+        "protobuf_from_workers": 2710,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3
+        ],
+        "injected_unavailable_ids": [
+          4,
+          5
+        ],
+        "protobuf_to_workers": 378,
+        "protobuf_from_workers": 1119,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.04818743200000597,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.3216471509999934
+  },
+  {
+    "case": "unmask_two",
+    "architecture": "small",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 2,
+    "accepted": false,
+    "abort_stage": "unmask",
+    "rounding_error_after_clipping": null,
+    "error_vs_weighted_fedavg": null,
+    "protobuf_bytes_to_workers": 27172,
+    "protobuf_bytes_from_workers": 18876,
+    "contributors": [],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 14095,
+        "protobuf_from_workers": 2710,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2
+        ],
+        "injected_unavailable_ids": [
+          3,
+          4,
+          5
+        ],
+        "protobuf_to_workers": 252,
+        "protobuf_from_workers": 746,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.0443450470000073,
+    "server_state_unchanged": true,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.31303452499999196
+  },
+  {
+    "case": "gru_all",
+    "architecture": "gru",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 4.102289676666173e-05,
+      "mae": 8.962611027545918e-06,
+      "rmse": 1.1116202770145985e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 4.102289676666173e-05,
+      "mae": 8.962611027545918e-06,
+      "rmse": 1.1116202770145985e-05
+    },
+    "protobuf_bytes_to_workers": 108780,
+    "protobuf_bytes_from_workers": 177985,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 95325,
+        "protobuf_from_workers": 160700,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.08119976300000076,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.35406880800000806
+  },
+  {
+    "case": "lstm_all",
+    "architecture": "lstm",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 3.8195401430130005e-05,
+      "mae": 8.85271787652055e-06,
+      "rmse": 1.1048270734616915e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 3.8195401430130005e-05,
+      "mae": 8.85271787652055e-06,
+      "rmse": 1.1048270734616915e-05
+    },
+    "protobuf_bytes_to_workers": 134395,
+    "protobuf_bytes_from_workers": 229185,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 120940,
+        "protobuf_from_workers": 211900,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.08707200499999601,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.36422731899999405
+  },
+  {
+    "case": "transformer_all",
+    "architecture": "transformer",
+    "available_at_start": 5,
+    "uploaded": 5,
+    "unmask_survivors": 5,
+    "accepted": true,
+    "abort_stage": null,
+    "rounding_error_after_clipping": {
+      "max_abs": 3.8154423236846924e-05,
+      "mae": 8.916754365774222e-06,
+      "rmse": 1.1100694867491033e-05
+    },
+    "error_vs_weighted_fedavg": {
+      "max_abs": 3.8154423236846924e-05,
+      "mae": 8.916754365774222e-06,
+      "rmse": 1.1100694867491033e-05
+    },
+    "protobuf_bytes_to_workers": 221940,
+    "protobuf_bytes_from_workers": 392590,
+    "contributors": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "stages": [
+      {
+        "stage": "setup",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 1160,
+        "protobuf_from_workers": 2615,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "share_keys",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 11665,
+        "protobuf_from_workers": 12805,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "collect_masked_vectors",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 208485,
+        "protobuf_from_workers": 375305,
+        "plaintext_array_records": 0
+      },
+      {
+        "stage": "unmask",
+        "requested": 5,
+        "responded_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "injected_unavailable_ids": [],
+        "protobuf_to_workers": 630,
+        "protobuf_from_workers": 1865,
+        "plaintext_array_records": 0
+      }
+    ],
+    "workflow_seconds": 0.061771430999996824,
+    "server_state_unchanged": false,
+    "independent_worker_processes": 6,
+    "closed_cleanly": true,
+    "elapsed_with_process_start_and_shutdown_seconds": 0.33753898999999876
+  }
+]

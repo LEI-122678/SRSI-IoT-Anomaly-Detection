@@ -1,0 +1,142 @@
+{
+  "pilot": [
+    {
+      "model": "gru",
+      "scenario": "D0",
+      "seed": 3079,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    }
+  ],
+  "matrix": [
+    {
+      "model": "transformer",
+      "scenario": "D1",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    {
+      "model": "lstm",
+      "scenario": "D0",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    },
+    {
+      "model": "gru",
+      "scenario": "D2",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    {
+      "model": "transformer",
+      "scenario": "D2",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    {
+      "model": "gru",
+      "scenario": "D0",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    },
+    {
+      "model": "transformer",
+      "scenario": "D0",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    },
+    {
+      "model": "lstm",
+      "scenario": "D1",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    {
+      "model": "lstm",
+      "scenario": "D2",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    {
+      "model": "gru",
+      "scenario": "D1",
+      "seed": 2026,
+      "profile": "ordinary",
+      "accepted": true,
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ]
+    }
+  ],
+  "conformance": [
+    {
+      "model": "gru",
+      "scenario": "below_upload",
+      "seed": 3907,
+      "profile": "ordinary",
+      "accepted": false,
+      "stage": "collect_masked_vectors",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "model": "gru",
+      "scenario": "below_final",
+      "seed": 3907,
+      "profile": "ordinary",
+      "accepted": false,
+      "stage": "unmask",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

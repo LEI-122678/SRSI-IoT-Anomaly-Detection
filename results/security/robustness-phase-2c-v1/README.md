@@ -1,0 +1,3 @@
+# Avaliação sintética da agregação federada
+
+A configuração contém os cenários fixados antes da execução. O ficheiro fixtures.json arquiva os tensores e referências exatas na ordem plana matriz–vetor. observations.jsonl contém um registo por ordem, caso e estratégia. cases.csv resume os casos e summary.csv resume as famílias. telemetry.csv contém os tempos em nanossegundos e o RSS amostrado em bytes. Os custos apresentam validação medida numa passagem separada e agregação medida pela implementação existente. O FedAvg inclui a serialização. O RSS é do processo. Nas recusas, o estado anterior constitui a referência de preservação. As células vazias indicam métricas sem denominador ou sem agregação.

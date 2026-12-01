@@ -1,0 +1,98 @@
+[
+  {
+    "source": "results/security/secagg-phase-4b2-v1/complement/01-small-refuse_upload-secaggplus-r1.json",
+    "case": {
+      "method": "secaggplus",
+      "model": "small",
+      "scenario": "refuse_upload",
+      "seed": 3907,
+      "repetition": 1,
+      "profile": "ordinary",
+      "accepted": false,
+      "stage": "collect_masked_vectors",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    },
+    "accepted": false,
+    "abort_stage": "collect_masked_vectors",
+    "server_state_unchanged": true,
+    "clipped_coordinates": 0,
+    "clipping_bias": 0.0,
+    "error_after_clipping": null
+  },
+  {
+    "source": "results/security/secagg-phase-4b2-v1/complement/02-small-refuse_final-secaggplus-r1.json",
+    "case": {
+      "method": "secaggplus",
+      "model": "small",
+      "scenario": "refuse_final",
+      "seed": 3907,
+      "repetition": 1,
+      "profile": "ordinary",
+      "accepted": false,
+      "stage": "unmask",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    },
+    "accepted": false,
+    "abort_stage": "unmask",
+    "server_state_unchanged": true,
+    "clipped_coordinates": 0,
+    "clipping_bias": 0.0,
+    "error_after_clipping": null
+  },
+  {
+    "source": "results/security/secagg-phase-4b2-v1/complement/03-small-clipping-fedavg-r1.json",
+    "case": {
+      "method": "fedavg",
+      "model": "small",
+      "scenario": "clipping",
+      "seed": 3907,
+      "repetition": 1,
+      "profile": "clipping",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    },
+    "accepted": true,
+    "abort_stage": null,
+    "server_state_unchanged": false,
+    "clipped_coordinates": 10,
+    "clipping_bias": 0.050000005960464444,
+    "error_after_clipping": {
+      "max_abs": 0.05000000894069673,
+      "mae": 0.016666671882073086,
+      "rmse": 0.02886751647059832
+    }
+  },
+  {
+    "source": "results/security/secagg-phase-4b2-v1/complement/04-small-clipping-secaggplus-r1.json",
+    "case": {
+      "method": "secaggplus",
+      "model": "small",
+      "scenario": "clipping",
+      "seed": 3907,
+      "repetition": 1,
+      "profile": "clipping",
+      "accepted": true,
+      "stage": "none",
+      "drop": []
+    },
+    "accepted": true,
+    "abort_stage": null,
+    "server_state_unchanged": false,
+    "clipped_coordinates": 10,
+    "clipping_bias": 0.050000005960464444,
+    "error_after_clipping": {
+      "max_abs": 2.9802322831784522e-09,
+      "mae": 1.6142924728438739e-09,
+      "rmse": 1.850185857186912e-09
+    }
+  }
+]

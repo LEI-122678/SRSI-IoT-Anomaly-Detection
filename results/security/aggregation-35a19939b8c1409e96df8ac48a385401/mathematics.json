@@ -1,0 +1,2219 @@
+[
+  {
+    "case": "identical",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "bias": -2.0,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          2.000000238418579,
+          0.0
+        ],
+        [
+          -1.0000001192092896,
+          4.000000476837158
+        ]
+      ],
+      "bias": -2.000000238418579,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 4.76837158203125e-07,
+    "max_relative_error": 1.1920928955078125e-07
+  },
+  {
+    "case": "identical",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "bias": -2.0,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "bias": -2.0,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "identical",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "bias": -2.0,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          -1.0,
+          4.0
+        ]
+      ],
+      "bias": -2.0,
+      "offset": [
+        0.0,
+        3.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 1,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "distinct_five",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          4.333333333333333,
+          0.7333333333333333
+        ],
+        [
+          2.6666666666666665,
+          -1.9333333333333333
+        ]
+      ],
+      "bias": -0.15333332965771357,
+      "offset": [
+        2.066666666666667,
+        1.4
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          4.333333492279053,
+          0.7333333492279053
+        ],
+        [
+          2.6666667461395264,
+          -1.933333396911621
+        ]
+      ],
+      "bias": -0.15333332121372223,
+      "offset": [
+        2.066666841506958,
+        1.4000000953674316
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 1.748402911339042e-07,
+    "max_relative_error": 8.460014087124396e-08
+  },
+  {
+    "case": "distinct_five",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        1.0,
+        2.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        1.0,
+        2.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "distinct_five",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.6666666666666665,
+          -0.3333333333333333
+        ]
+      ],
+      "bias": -2.483526865641276e-09,
+      "offset": [
+        1.0,
+        2.3333333333333335
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          2.0,
+          1.0
+        ],
+        [
+          2.6666667461395264,
+          -0.3333333432674408
+        ]
+      ],
+      "bias": -2.4835269396561444e-09,
+      "offset": [
+        1.0,
+        2.3333332538604736
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 2,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 7.947285984855057e-08,
+    "max_relative_error": 3.4059797077950245e-08
+  },
+  {
+    "case": "even_four",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          3.0,
+          1.6
+        ],
+        [
+          1.0,
+          1.1
+        ]
+      ],
+      "bias": 0.11999999955296517,
+      "offset": [
+        2.6,
+        -0.4
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          3.0,
+          1.600000023841858
+        ],
+        [
+          1.0,
+          1.100000023841858
+        ]
+      ],
+      "bias": 0.12000001221895218,
+      "offset": [
+        2.6000001430511475,
+        -0.40000009536743164
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 1.4305114737211966e-07,
+    "max_relative_error": 2.3841857904605135e-07
+  },
+  {
+    "case": "even_four",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000223517418,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000596046448,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 3.725290298461914e-09,
+    "max_relative_error": 2.4835268286338425e-08
+  },
+  {
+    "case": "even_four",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000223517418,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000596046448,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 3,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 3.725290298461914e-09,
+    "max_relative_error": 2.4835268286338425e-08
+  },
+  {
+    "case": "odd_three",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          -1.0,
+          5.333333333333333
+        ],
+        [
+          0.3333333333333333,
+          1.1666666666666667
+        ]
+      ],
+      "bias": -0.0666666713853677,
+      "offset": [
+        0.3333333333333333,
+        -0.6666666666666666
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -1.0,
+          5.333333492279053
+        ],
+        [
+          0.3333333730697632,
+          1.1666666269302368
+        ]
+      ],
+      "bias": -0.06666667014360428,
+      "offset": [
+        0.3333333134651184,
+        -0.6666667461395264
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 1.5894571969710114e-07,
+    "max_relative_error": 1.192092896062924e-07
+  },
+  {
+    "case": "odd_three",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        0.0,
+        2.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        0.0,
+        2.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "odd_three",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        0.0,
+        2.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -1.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.10000000149011612,
+      "offset": [
+        0.0,
+        2.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 4,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "conforming_outlier",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          33335.333333333336,
+          -33332.26666666667
+        ],
+        [
+          50000.666666666664,
+          -26665.933333333334
+        ]
+      ],
+      "bias": 16666.746666666368,
+      "offset": [
+        25001.733333333334,
+        -21666.933333333334
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          33335.3359375,
+          -33332.26953125
+        ],
+        [
+          50000.66796875,
+          -26665.935546875
+        ]
+      ],
+      "bias": 16666.748046875,
+      "offset": [
+        25001.732421875,
+        -21666.935546875
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0028645833299378864,
+    "max_relative_error": 1.0216220411271271e-07
+  },
+  {
+    "case": "conforming_outlier",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ],
+      "bias": 0.20000000298023224,
+      "offset": [
+        2.0,
+        0.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0
+        ]
+      ],
+      "bias": 0.20000000298023224,
+      "offset": [
+        2.0,
+        0.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": 0.0
+  },
+  {
+    "case": "conforming_outlier",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          2.6666666666666665,
+          0.0
+        ],
+        [
+          3.3333333333333335,
+          -0.3333333333333333
+        ]
+      ],
+      "bias": 0.23333333681027094,
+      "offset": [
+        2.6666666666666665,
+        -2.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          2.6666667461395264,
+          0.0
+        ],
+        [
+          3.3333332538604736,
+          -0.3333333432674408
+        ]
+      ],
+      "bias": 0.23333333432674408,
+      "offset": [
+        2.6666667461395264,
+        -2.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 5,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 7.947285984855057e-08,
+    "max_relative_error": 2.9802322443206464e-08
+  },
+  {
+    "case": "two_without_quorum",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": null
+  },
+  {
+    "case": "two_without_quorum",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": null
+  },
+  {
+    "case": "two_without_quorum",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 6,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": null
+  },
+  {
+    "case": "trim_two_requires_five",
+    "strategy": "trimmed_mean",
+    "trim_count": 2,
+    "expected": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "bias": 0.0,
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 7,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 7,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 7,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 7,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 0.0,
+    "max_relative_error": null
+  },
+  {
+    "case": "validator_filters",
+    "strategy": "fedavg",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          3.0,
+          1.6
+        ],
+        [
+          1.0,
+          1.1
+        ]
+      ],
+      "bias": 0.11999999955296517,
+      "offset": [
+        2.6,
+        -0.4
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          3.0,
+          1.600000023841858
+        ],
+        [
+          1.0,
+          1.100000023841858
+        ]
+      ],
+      "bias": 0.12000001221895218,
+      "offset": [
+        2.6000001430511475,
+        -0.40000009536743164
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 9,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [
+          {
+            "code": "wrong_round",
+            "tensor": null
+          }
+        ],
+        "accepted": false
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 1.4305114737211966e-07,
+    "max_relative_error": 2.3841857904605135e-07
+  },
+  {
+    "case": "validator_filters",
+    "strategy": "coordinate_median",
+    "trim_count": null,
+    "expected": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000223517418,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000596046448,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 9,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [
+          {
+            "code": "wrong_round",
+            "tensor": null
+          }
+        ],
+        "accepted": false
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 3.725290298461914e-09,
+    "max_relative_error": 2.4835268286338425e-08
+  },
+  {
+    "case": "validator_filters",
+    "strategy": "trimmed_mean",
+    "trim_count": 1,
+    "expected": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000223517418,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "observed": {
+      "weight": [
+        [
+          -0.5,
+          2.0
+        ],
+        [
+          1.0,
+          0.5
+        ]
+      ],
+      "bias": 0.15000000596046448,
+      "offset": [
+        1.0,
+        1.0
+      ]
+    },
+    "tensor_specs": [
+      {
+        "name": "weight",
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "bias",
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "offset",
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      }
+    ],
+    "decisions": [
+      {
+        "client_id": "c0",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 10,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c1",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 20,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c2",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 30,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c3",
+        "declared_round": 8,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 40,
+        "issues": [],
+        "accepted": true
+      },
+      {
+        "client_id": "c4",
+        "declared_round": 9,
+        "declared_architecture": "synthetic-federated",
+        "declared_examples": 50,
+        "issues": [
+          {
+            "code": "wrong_round",
+            "tensor": null
+          }
+        ],
+        "accepted": false
+      }
+    ],
+    "issues": [],
+    "error_type": null,
+    "max_absolute_error": 3.725290298461914e-09,
+    "max_relative_error": 2.4835268286338425e-08
+  }
+]

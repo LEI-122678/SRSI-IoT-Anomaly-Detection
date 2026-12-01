@@ -1,0 +1,9 @@
+case,expected_status,status,valid_presented,invalid_presented,valid_accepted,valid_rejected,invalid_accepted,invalid_rejected,reasons_match,numeric_match,previous_state_reused
+conforming,completed,completed,5,0,5,0,0,0,True,True,False
+metadata,insufficient_quorum,insufficient_quorum,1,4,1,0,0,4,True,True,True
+structure,insufficient_quorum,insufficient_quorum,1,4,1,0,0,4,True,True,True
+nonfinite,completed,completed,3,2,3,0,0,2,True,True,False
+duplicates,completed,completed,4,2,4,0,0,2,True,True,False
+conforming_outlier,completed,completed,5,0,5,0,0,0,True,True,False
+two_clients,insufficient_quorum,insufficient_quorum,2,0,2,0,0,0,True,True,True
+empty_round,insufficient_quorum,insufficient_quorum,0,0,0,0,0,0,True,True,True

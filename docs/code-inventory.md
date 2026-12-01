@@ -13,7 +13,11 @@ Este inventário identifica os scripts Python do projeto **SRSI — Deteção de
 | V2-C — separação e validação interna | `src/preprocessing/prepare_v2_ip_generalization.py`, `src/preprocessing/prepare_v2c_internal_validation.py`, `src/training/train_v2c.py`, `src/federated/run_flower_simulation_v2c.py` |
 | V2-C — treino final | `src/training/train_v2c_final.py`, `src/federated/run_flower_simulation_v2c_final.py` |
 | V2-C — avaliação final (já realizada) | `src/evaluation/evaluate_v2c_final.py` |
-| Demonstração de segurança — Flower e model poisoning | `src/federated/demo_20rounds_benign.py`, `src/federated/demo_20rounds_malicious.py`, `src/federated/demo_malicious_client.py` |
+| Demonstração histórica de segurança — Flower/Ray e model poisoning | `src/federated/demo_20rounds_benign.py`, `src/federated/demo_20rounds_malicious.py`, `src/federated/demo_malicious_client.py` |
+| Fase 1A — referência benigna Flower in-process | `src/federated/run_experiment.py`, `configs/security_experiments.json` |
+| Fase 2A — correção matemática | `src/federated/robust_aggregation.py`, `src/evaluation/evaluate_robust_aggregation.py` |
+| Fase 2B — utilidade benigna | `src/federated/run_aggregation_experiment.py`, `src/evaluation/consolidate_aggregation_utility.py` |
+| Fase 2C — sensibilidade sintética | `src/evaluation/evaluate_aggregation_robustness.py` |
 
 Os scripts exploratórios e as experiências anteriores continuam arquivados por razões de rastreabilidade. **Não voltar a executar o teste final V2-C** nem utilizar os seus resultados para selecionar modelos.
 
@@ -24,6 +28,8 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 | [`gru.py`](../src/models/gru.py) | Definição do modelo GRU. |
 | [`lstm.py`](../src/models/lstm.py) | Definição do modelo LSTM. |
 | [`transformer.py`](../src/models/transformer.py) | Definição do modelo Transformer. |
+
+O módulo [`factory.py`](../src/models/factory.py) instancia as arquiteturas da Fase 1A com os parâmetros históricos e calcula hashes dos estados dos modelos.
 
 ## `src/preprocessing/`
 
@@ -66,6 +72,8 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 
 ## `src/federated/`
 
+Na Fase 1A, [`experiment_data.py`](../src/federated/experiment_data.py) valida os artefactos internos, [`local_training.py`](../src/federated/local_training.py) executa o treino benigno, [`run_experiment.py`](../src/federated/run_experiment.py) gere rondas e proveniência e [`telemetry.py`](../src/federated/telemetry.py) regista tempos, RSS e bytes dos tensores serializados. O runner in-process usa o mesmo processo para os cinco clientes. Os lançadores históricos de Flower/Ray correspondem aos percursos de simulação distribuída e a medição de tráfego real requer instrumentação de transporte.
+
 | Script | Responsabilidade |
 |---|---|
 | [`demo_20rounds_benign.py`](../src/federated/demo_20rounds_benign.py) | Execução da demonstração Flower benigna durante 20 rondas. |
@@ -100,6 +108,8 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 | [`run_flower_simulation_v2c_final.py`](../src/federated/run_flower_simulation_v2c_final.py) | Execução da simulação federada final V2-C. |
 | [`train_fedavg_gru.py`](../src/federated/train_fedavg_gru.py) | Implementação auxiliar de treino/agregação FedAvg para GRU. |
 
+A Fase 2 reutiliza a validação estrutural de [`contribution_validation.py`](../src/federated/contribution_validation.py). [`robust_aggregation.py`](../src/federated/robust_aggregation.py) implementa as três estratégias e preserva o estado em caso de recusa. [`run_aggregation_experiment.py`](../src/federated/run_aggregation_experiment.py) gere a matriz benigna e regista decisões por ronda, telemetria e proveniência.
+
 ## `src/evaluation/`
 
 | Script | Responsabilidade |
@@ -113,6 +123,15 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 | [`evaluate_v2c_final.py`](../src/evaluation/evaluate_v2c_final.py) | Avaliação final reservada da V2-C; **não repetir nem utilizar para afinação**. |
 | [`evaluate_v2c_mixed_ips.py`](../src/evaluation/evaluate_v2c_mixed_ips.py) | Análise interna V2-C dos IPs com classes misturadas. |
 
+### Agregação robusta
+
+- [`evaluate_robust_aggregation.py`](../src/evaluation/evaluate_robust_aggregation.py) compara os resultados da Fase 2A com referências matemáticas.
+- [`audit_aggregation_experiment.py`](../src/evaluation/audit_aggregation_experiment.py) verifica a proveniência e os resultados das execuções da Fase 2B.
+- [`consolidate_aggregation_utility.py`](../src/evaluation/consolidate_aggregation_utility.py) gera os resumos e as diferenças emparelhadas da Fase 2B.
+- [`plot_aggregation_utility.py`](../src/evaluation/plot_aggregation_utility.py) gera as figuras da matriz benigna.
+- [`evaluate_aggregation_robustness.py`](../src/evaluation/evaluate_aggregation_robustness.py) avalia os casos sintéticos da Fase 2C.
+- [`plot_aggregation_robustness.py`](../src/evaluation/plot_aggregation_robustness.py) representa as distâncias, a sensibilidade à ordem e os custos da Fase 2C.
+
 ## Outros módulos e convenções
 
 - Os ficheiros `__init__.py` não são enumerados nas tabelas por serem inicializadores de pacotes.
@@ -120,15 +139,32 @@ Os scripts exploratórios e as experiências anteriores continuam arquivados por
 - Para a metodologia, consultar [metodologia](methodology.md), [experiências](experiments/README.md) e [reprodutibilidade](reproducibility.md).
 - O protocolo e os resultados finais estão em `results/v2c_final_protocol.json` e `results/v2c_final_results_consolidated.json`.
 
-**Total:** 71 scripts funcionais/de análise listados, excluindo `__init__.py`.
+**Total:** 91 scripts funcionais e de análise em `src/`, excluindo `__init__.py`.
 
 ## Testes automatizados
 
-- [`test_models.py`](../tests/test_models.py): testes de
-  forward e gradientes de GRU, LSTM e Transformer.
-- [`test_fedavg.py`](../tests/test_fedavg.py): teste
-  de agregação ponderada com parâmetros sintéticos.
-- `tests/test_environment.py`: verificação manual do ambiente,
-  não recolhida automaticamente pelo pytest.
+- [`test_models.py`](../tests/test_models.py) verifica forward e gradientes de GRU, LSTM e Transformer.
+- [`test_fedavg.py`](../tests/test_fedavg.py) verifica a agregação ponderada Flower com parâmetros sintéticos.
+- [`test_environment.py`](../tests/test_environment.py) verifica a integração básica de pandas, NumPy, scikit-learn e PyTorch.
+- [`test_security_experiment.py`](../tests/test_security_experiment.py) verifica o protocolo da Fase 1A, a validação dos dados, a reprodutibilidade, os checkpoints, os manifestos e a telemetria com dados sintéticos.
 
-Executar: `python -m pytest tests/ -v`.
+- [`test_robust_aggregation.py`](../tests/test_robust_aggregation.py) verifica a agregação e as recusas da Fase 2A.
+- [`test_aggregation_experiment.py`](../tests/test_aggregation_experiment.py) e [`test_aggregation_utility.py`](../tests/test_aggregation_utility.py) verificam a execução e a comparação emparelhada da Fase 2B.
+- [`test_aggregation_robustness.py`](../tests/test_aggregation_robustness.py) verifica referências racionais, métricas e preservação do estado no protocolo 2C.
+
+Executar a partir da raiz com `.\.venv\Scripts\python.exe -B -m pytest -p no:cacheprovider -q`.
+
+## Componentes de privacidade da Fase 3
+
+- `src/models/privacy_variants.py` disponibiliza variantes compatíveis com Opacus. `src/federated/record_privacy.py` implementa os slots fixos, treino por amostra e contabilização.
+- `src/federated/privacy_pilot_client.py`, `run_privacy_pilot.py` e `run_privacy_matrix.py` integram e orquestram as sessões locais e a matriz. O runner da matriz guarda os resultados reais sob acesso restrito.
+- `src/evaluation/evaluate_record_privacy.py` e `validate_secure_privacy.py` verificam o mecanismo com dados artificiais. `audit_privacy_pilot.py`, `consolidate_privacy_matrix.py` e `plot_privacy_matrix.py` servem a auditoria interna de execução. Os módulos `build_privacy_pilot_review.py` e `build_privacy_matrix_review.py` produzem atestados e projeções autorizados.
+- `src/evaluation/synthetic_membership_privacy.py`, `run_synthetic_membership.py` e `plot_synthetic_membership.py` implementam o ensaio sintético de pertença. `synthetic_pattern_inputs.py`, `synthetic_pattern_evaluation.py`, `run_synthetic_pattern_audit.py` e `plot_synthetic_patterns.py` compõem o ensaio de sondas fixas da Fase 3C.
+- Os cinco planos `configs/phase_3*.json` definem as condições avaliadas. Os testes de privacidade, matriz, consolidação e ensaios sintéticos estão em `tests/`. [Síntese científica](experiments/phase-3-summary.md).
+
+## Componentes da Fase 4
+
+- \`src/federated/communication_identity.py\`, \`communication_envelope.py\` e \`secure_loopback.py\` implementam identidades experimentais, envelopes versionados e aceitação em loopback. \`src/evaluation/run_communication_conformance.py\` executa a conformidade 4A.1.
+- \`src/evaluation/communication_lab/\` contém contratos sintéticos, transporte multiprocesso, contadores, agregação de referência e consolidação. \`communication_recovery/\` reúne diagnóstico e recuperação experimental. \`communication_stability/\` mantém a extensão versionada e a seleção da matriz WSL2.
+- \`src/evaluation/secagg_conformance/\` integra o workflow e o módulo de cliente SecAgg+ do Flower. \`secagg_matrix/\` define o desenho emparelhado, o baseline FedAvg, os trabalhadores, os contadores, a consolidação e as figuras.
+- As configurações \`configs/phase_4*.json\` e os cinco módulos de testes da Fase 4 acompanham a implementação. [Síntese científica](experiments/phase-4-summary.md).

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "architecture": "synthetic-federated",
+  "clients": {
+    "c0": 10,
+    "c1": 20,
+    "c2": 30,
+    "c3": 40,
+    "c4": 50
+  },
+  "minimum_quorum": 3,
+  "tolerance": {
+    "rtol": 1e-05,
+    "atol": 1e-07
+  },
+  "previous_state": {
+    "weight": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "bias": 0,
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "strategies": {
+    "fedavg": {
+      "definition": "Média ponderada pelo número de exemplos aceites",
+      "mathematical_minimum": 1
+    },
+    "coordinate_median": {
+      "definition": "Mediana não ponderada por coordenada, com média dos dois centrais para n par",
+      "mathematical_minimum": 1
+    },
+    "trimmed_mean": {
+      "definition": "Média não ponderada após remover b valores de cada extremidade por coordenada",
+      "trim_count": 1,
+      "mathematical_minimum": 3
+    }
+  },
+  "fixtures": {
+    "identical": {
+      "c0": {"weight": [[2, 0], [-1, 4]], "bias": -2, "offset": [0, 3]},
+      "c1": {"weight": [[2, 0], [-1, 4]], "bias": -2, "offset": [0, 3]},
+      "c2": {"weight": [[2, 0], [-1, 4]], "bias": -2, "offset": [0, 3]},
+      "c3": {"weight": [[2, 0], [-1, 4]], "bias": -2, "offset": [0, 3]},
+      "c4": {"weight": [[2, 0], [-1, 4]], "bias": -2, "offset": [0, 3]}
+    },
+    "distinct": {
+      "c0": {"weight": [[-4, 0], [8, -2]], "bias": 0.1, "offset": [-4, 2]},
+      "c1": {"weight": [[-1, 4], [-3, 0]], "bias": 0.2, "offset": [0, 9]},
+      "c2": {"weight": [[0, 8], [0, 3]], "bias": -0.3, "offset": [2, -8]},
+      "c3": {"weight": [[9, -4], [2, 1]], "bias": 0.4, "offset": [6, 0]},
+      "c4": {"weight": [[7, -1], [6, -8]], "bias": -0.7, "offset": [1, 5]}
+    },
+    "outlier": {
+      "c0": {"weight": [[-4, 0], [8, -2]], "bias": 0.1, "offset": [-4, 2]},
+      "c1": {"weight": [[-1, 4], [-3, 0]], "bias": 0.2, "offset": [0, 9]},
+      "c2": {"weight": [[0, 8], [0, 3]], "bias": -0.3, "offset": [2, -8]},
+      "c3": {"weight": [[9, -4], [2, 1]], "bias": 0.4, "offset": [6, 0]},
+      "c4": {"weight": [[100000, -100000], [150000, -80000]], "bias": 50000, "offset": [75000, -65000]}
+    }
+  },
+  "cases": [
+    {
+      "id": "identical",
+      "fixture": "identical",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    },
+    {
+      "id": "distinct_five",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    },
+    {
+      "id": "even_four",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    },
+    {
+      "id": "odd_three",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1",
+        "c2"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    },
+    {
+      "id": "conforming_outlier",
+      "fixture": "outlier",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    },
+    {
+      "id": "two_without_quorum",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "fedavg": "insufficient_quorum",
+        "coordinate_median": "insufficient_quorum",
+        "trimmed_mean": "insufficient_quorum"
+      }
+    },
+    {
+      "id": "trim_two_requires_five",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "expected_rejections": {},
+      "expected_status": {
+        "trimmed_mean": "insufficient_contributions"
+      },
+      "trim_count_override": 2
+    },
+    {
+      "id": "validator_filters",
+      "fixture": "distinct",
+      "clients": [
+        "c0",
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "expected_rejections": {
+        "c4": "wrong_round"
+      },
+      "expected_status": {
+        "fedavg": "completed",
+        "coordinate_median": "completed",
+        "trimmed_mean": "completed"
+      }
+    }
+  ]
+}

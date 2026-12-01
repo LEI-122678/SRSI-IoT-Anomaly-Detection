@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "run_id": "gru-s2026-ceb8aea129fe4fef93e22ff18ab2ee5b",
+  "status": "completed",
+  "started_at": "2026-11-30T22:42:11.236391+00:00",
+  "finished_at": "2026-11-30T22:42:30.814491+00:00",
+  "config": {
+    "schema_version": 1,
+    "dataset": "v2c_internal",
+    "model": "gru",
+    "seed": 2026,
+    "num_clients": 5,
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "threshold": 0.5,
+    "aggregation": "fedavg",
+    "backend": "flower_in_process",
+    "device": "cpu",
+    "model_arguments": {
+      "input_size": 6,
+      "hidden_size": 32,
+      "num_layers": 1,
+      "dropout": 0.2
+    },
+    "train_optimizer": "Adam",
+    "train_loss": "BCEWithLogitsLoss",
+    "gradient_max_norm": 1.0,
+    "torch_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "protocol_config_sha256": "ef06e8e155568af26cd897755b4481557043f2849006ec9cbca157a9bde60bd3",
+  "effective_config_sha256": "49c3928684a6de60996db8df860f3eb677cd5ad05463b6d7a76c539514178829",
+  "data": {
+    "source": "v2c_internal",
+    "hashes": {
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_train.npz": "1e3e5cb8dd06dc3da9755d96285e0fcd4ee73c598a713f95c71f028d4098366e",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_train_metadata.csv": "a8ee6433e5b9099fede710fd0f47e78c971d087141211de310a4669f2351c47d",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_validation.npz": "de84f8c68df0815dab6007ad277bb7ecf85f458193428d90f539b4a57fa4b1bb",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_validation_metadata.csv": "2bdca0876f29ea86dbee7c162a0ae58245a7cf448c736d4ff6c778b563236f6a",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_0_indices.npy": "f4cb6213c0d42c6d2d822dcd4e2fbd281d08fd38eb02dc375f404ecdfd9ef76f",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_1_indices.npy": "5f400bae0dba18f6c893d3a5e101db7c6313d1685011b8c0b96a42377f1c071e",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_2_indices.npy": "60a6ce75cd455830caf4851f085d9939c448db192079b218341d045741c4910e",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_3_indices.npy": "db91bcaf98865533de64b66294994df66f5eeccec4ea765e451ea930ffe3fbcc",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_4_indices.npy": "21b6e35a2563fcd14629e7175c5ddc6c1f1e668740fc58255420e4446650f53c",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/scaler.json": "5f02179af11eeeb560168f6101b4f9aaafecdf74c6efbefff6260559eea08f19"
+    },
+    "train_windows": 15951,
+    "validation_windows": 5060,
+    "train_ips": 30,
+    "validation_ips": 7,
+    "client_windows": [
+      3413,
+      3311,
+      3076,
+      3076,
+      3075
+    ]
+  },
+  "initial_state_sha256": "912465f2c563101c0a2b0d4ab155dbd8f89047c15cfbde838ea0c2244bf55bfa",
+  "best_state_sha256": "d606ca60813585583371e5730a74541b17898ce1cf7770351ea3e3afeda55106",
+  "last_state_sha256": "b5452eed4722efe1bcb3582d93ddb1ea18a5cf83086bb0b3457bc574282d52f9",
+  "source": {
+    "python_sha256": {
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/federated/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/federated/experiment_data.py": "04646d5a9c96ebbfc044c68bed66d82d3003da58ac33418c4c20cf2c05721dec",
+      "src/federated/local_training.py": "cb270292f5280396b11d0b2bc8d558a336099790c18797b0d7761b09d47f7599",
+      "src/federated/run_experiment.py": "2dd311f80e24920089f17c572e0c9e37ae5e54226c6bfb673b810b42e1bf57b5",
+      "src/federated/telemetry.py": "94083958bf7baee624635ab9c9e0386b485185f752c52c1931b39a5c174ba6b1",
+      "src/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/models/factory.py": "943afe1fdb551812499148e7b41520117d14a28771cb3ba0d16bbae95b33a175",
+      "src/models/gru.py": "42e55ffbb13556e462bb58091364d44aa2563259aeb6f736622a1f997030f890",
+      "src/models/lstm.py": "99903551a67931ff6be270ed69dac935d97dfb34453163df49c969b2ce3a92ec",
+      "src/models/transformer.py": "c312af7cc8d3fef4523fdea9cadc386deec00fac60e37ebbd3a0d516a9a40ca8",
+      "src/preprocessing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/preprocessing/prepare_v2_ip_generalization.py": "1a4a1333d7e0452a982ea8ded614b8967a8b37231fee362aba41664a1ad3dcd3"
+    },
+    "requirements_sha256": "fecf53884893067a6314e6492077f235edfeded85f98706b740ee49244eb35b6",
+    "protocol_document_sha256": "3f2fe9e966affcf59ef34eb321f2709e3d817b42e8c34a9704159fdc7c38de26",
+    "protocol_config": {
+      "path": "configs/security_experiments.json",
+      "sha256": "ef06e8e155568af26cd897755b4481557043f2849006ec9cbca157a9bde60bd3"
+    }
+  },
+  "git": {
+    "commit": "3e2db52816e431f4b3b204e90dfd764ce695b094",
+    "dirty": true,
+    "status": [
+      " M README.md",
+      " M docs/code-inventory.md",
+      " M docs/experiments/README.md",
+      " M docs/reproducibility.md",
+      " M tests/test_environment.py",
+      "?? configs/security_experiments.json",
+      "?? docs/experiments/phase-1a-validation.md",
+      "?? docs/experiments/security-protocol.md",
+      "?? results/security/.gitignore",
+      "?? src/federated/experiment_data.py",
+      "?? src/federated/local_training.py",
+      "?? src/federated/run_experiment.py",
+      "?? src/federated/telemetry.py",
+      "?? src/models/factory.py",
+      "?? tests/test_security_experiment.py"
+    ]
+  },
+  "runtime": {
+    "python": "3.14.3",
+    "platform": "Windows",
+    "architecture": "AMD64",
+    "packages": {
+      "torch": "2.15.0",
+      "flwr": "1.44.0",
+      "ray": "2.60.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "psutil": "7.2.2"
+    },
+    "randomness": {
+      "initialization": "PyTorch CPU generator seeded with the run seed",
+      "local_training": "Python, NumPy, PyTorch CPU and batch RNG use seed + 100 * round + client_id",
+      "client_order": "ascending partition ID; all five clients",
+      "flower": "ordered in-process ArrayRecord aggregation; no asynchronous Grid",
+      "ray": "inactive; scheduling, worker placement and reply arrival order not exercised"
+    }
+  },
+  "error": null
+}

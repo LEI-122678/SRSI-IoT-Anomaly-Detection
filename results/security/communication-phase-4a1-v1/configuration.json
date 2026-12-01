@@ -1,0 +1,176 @@
+{
+  "protocol": "phase-4a1-secure-communication-v1",
+  "host": "127.0.0.1",
+  "tls": "TLSv1.3",
+  "timeout_seconds": 2,
+  "max_header_bytes": 4096,
+  "max_payload_bytes": 32768,
+  "max_tensors": 16,
+  "max_rounds": 1024,
+  "architecture": "synthetic",
+  "examples_per_client": 8,
+  "tensors": [
+    {
+      "name": "weights",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "f32"
+    },
+    {
+      "name": "bias",
+      "shape": [
+        2
+      ],
+      "dtype": "f64"
+    }
+  ],
+  "cases": [
+    {
+      "id": "valid_0",
+      "expected": "accepted",
+      "registered_channel": true
+    },
+    {
+      "id": "repeated_message",
+      "expected": "repeated_message",
+      "registered_channel": true
+    },
+    {
+      "id": "duplicate_contribution",
+      "expected": "duplicate_contribution",
+      "registered_channel": true
+    },
+    {
+      "id": "missing_client_certificate",
+      "expected": "tls_rejected",
+      "registered_channel": false
+    },
+    {
+      "id": "untrusted_client_certificate",
+      "expected": "tls_rejected",
+      "registered_channel": false
+    },
+    {
+      "id": "expired_client_certificate",
+      "expected": "tls_rejected",
+      "registered_channel": false
+    },
+    {
+      "id": "unregistered_client_certificate",
+      "expected": "unregistered_certificate",
+      "registered_channel": false
+    },
+    {
+      "id": "wrong_server_san",
+      "expected": "server_identity_rejected",
+      "registered_channel": false
+    },
+    {
+      "id": "identity_mismatch",
+      "expected": "identity_mismatch",
+      "registered_channel": true
+    },
+    {
+      "id": "wrong_signing_key",
+      "expected": "signature",
+      "registered_channel": true
+    },
+    {
+      "id": "changed_payload",
+      "expected": "content_digest",
+      "registered_channel": true
+    },
+    {
+      "id": "changed_metadata",
+      "expected": "signature",
+      "registered_channel": true
+    },
+    {
+      "id": "wrong_session",
+      "expected": "wrong_session",
+      "registered_channel": true
+    },
+    {
+      "id": "wrong_recipient",
+      "expected": "wrong_recipient",
+      "registered_channel": true
+    },
+    {
+      "id": "future_round",
+      "expected": "wrong_round",
+      "registered_channel": true
+    },
+    {
+      "id": "invalid_shape",
+      "expected": "tensor_shape",
+      "registered_channel": true
+    },
+    {
+      "id": "nonfinite_tensor",
+      "expected": "nonfinite_tensor",
+      "registered_channel": true
+    },
+    {
+      "id": "wrong_architecture",
+      "expected": "wrong_architecture",
+      "registered_channel": true
+    },
+    {
+      "id": "wrong_examples",
+      "expected": "unexpected_examples",
+      "registered_channel": true
+    },
+    {
+      "id": "noncanonical_header",
+      "expected": "noncanonical_header",
+      "registered_channel": true
+    },
+    {
+      "id": "oversized_header",
+      "expected": "size_limit",
+      "registered_channel": true
+    },
+    {
+      "id": "interrupted_frame",
+      "expected": "interrupted_frame",
+      "registered_channel": true
+    },
+    {
+      "id": "valid_1",
+      "expected": "accepted",
+      "registered_channel": true
+    },
+    {
+      "id": "valid_2",
+      "expected": "accepted",
+      "registered_channel": true
+    },
+    {
+      "id": "valid_3",
+      "expected": "accepted",
+      "registered_channel": true
+    },
+    {
+      "id": "valid_4",
+      "expected": "accepted",
+      "registered_channel": true
+    },
+    {
+      "id": "old_round",
+      "expected": "wrong_round",
+      "registered_channel": true
+    },
+    {
+      "id": "reused_id_new_round",
+      "expected": "repeated_message",
+      "registered_channel": true
+    },
+    {
+      "id": "valid_new_round",
+      "expected": "accepted",
+      "registered_channel": true
+    }
+  ]
+}

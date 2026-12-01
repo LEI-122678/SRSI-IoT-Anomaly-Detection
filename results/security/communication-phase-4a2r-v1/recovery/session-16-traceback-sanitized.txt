@@ -1,0 +1,144 @@
+Process SpawnProcess-12:
+Process SpawnProcess-11:
+Process SpawnProcess-10:
+Process SpawnProcess-7:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/workers.py", line 208, in server_worker
+    raw, address = listener.accept()
+                   ~~~~~~~~~~~~~~~^^
+  File "<module>/socket.py", line 298, in accept
+    fd, addr = self._accept()
+               ~~~~~~~~~~~~^^
+TimeoutError: timed out
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/workers.py", line 242, in client_worker
+    measured = client_exchange(tls,pin,port,packet)
+  File "<module>/workers.py", line 125, in client_exchange
+    with connect(port) as raw:
+         ~~~~~~~^^^^^^
+  File "<module>/wire.py", line 211, in connect
+    return socket.create_connection((HOST,port),timeout=TIMEOUT)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "<module>/socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/workers.py", line 242, in client_worker
+    measured = client_exchange(tls,pin,port,packet)
+  File "<module>/workers.py", line 125, in client_exchange
+    with connect(port) as raw:
+         ~~~~~~~^^^^^^
+  File "<module>/wire.py", line 211, in connect
+    return socket.create_connection((HOST,port),timeout=TIMEOUT)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "<module>/socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/workers.py", line 242, in client_worker
+    measured = client_exchange(tls,pin,port,packet)
+  File "<module>/workers.py", line 125, in client_exchange
+    with connect(port) as raw:
+         ~~~~~~~^^^^^^
+  File "<module>/wire.py", line 211, in connect
+    return socket.create_connection((HOST,port),timeout=TIMEOUT)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/socket.py", line 870, in create_connection
+    raise exceptions[0]
+  File "<module>/socket.py", line 855, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+Process SpawnProcess-9:
+Process SpawnProcess-8:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/workers.py", line 241, in client_worker
+    barrier.wait(timeout=BARRIER_TIMEOUT)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/threading.py", line 740, in wait
+    self._wait(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "<module>/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/threading.py", line 780, in _wait
+    raise BrokenBarrierError
+  File "<module>/workers.py", line 241, in client_worker
+    barrier.wait(timeout=BARRIER_TIMEOUT)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/threading.py", line 740, in wait
+    self._wait(timeout)
+    ~~~~~~~~~~^^^^^^^^^
+  File "<module>/threading.py", line 780, in _wait
+    raise BrokenBarrierError
+threading.BrokenBarrierError
+threading.BrokenBarrierError
+Traceback (most recent call last):
+  File "<module>/connection.py", line 323, in _recv_bytes
+    ov, err = _winapi.ReadFile(self._handle, bsize,
+              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+                                overlapped=True)
+                                ^^^^^^^^^^^^^^^^
+BrokenPipeError: [WinError 109] O encaminhamento (pipe) foi terminado
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<module>/recover.py", line 96, in <module>
+    main()
+    ~~~~^^
+  File "<module>/recover.py", line 92, in main
+    resume(o.prior,o.diagnostic,o.output)
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<module>/recover.py", line 74, in resume
+    row = runner.run_session(architecture,contracts[architecture],mode,seed,p["rounds"],p["warmup"],p["workers"])
+  File "<module>/runner.py", line 129, in run_session
+    server_rows = fetch(control["server"],max(60,rounds*8))
+  File "<module>/runner.py", line 83, in fetch
+    return pipe.recv()
+           ~~~~~~~~~^^
+  File "<module>/connection.py", line 256, in recv
+    buf = self._recv_bytes()
+  File "<module>/connection.py", line 353, in _recv_bytes
+    raise EOFError
+EOFError

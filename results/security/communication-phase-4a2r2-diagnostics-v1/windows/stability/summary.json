@@ -1,0 +1,214 @@
+{
+  "planned": 18,
+  "observed": 3,
+  "passed": 2,
+  "trials": [
+    {
+      "session": "01-lstm-C0-b5",
+      "architecture": "lstm",
+      "mode": "C0",
+      "seed": 3079,
+      "requested_backlog": 5,
+      "actual_backlog_measured": false,
+      "requested_rounds": 20,
+      "completed": true,
+      "worker_joins": {
+        "server": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-0": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-1": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-2": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-3": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-4": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        }
+      },
+      "clock": "perf_counter_ns",
+      "first_worker_error": null,
+      "measured_rounds": 20,
+      "aggregate_max_abs_error": 1.1920928955078125e-07,
+      "byte_counts_reconciled": true,
+      "tcp_max_seconds": 0.028986499994061887,
+      "latency_median_ms": 7.8512500040233135
+    },
+    {
+      "session": "02-transformer-C1-b5",
+      "architecture": "transformer",
+      "mode": "C1",
+      "seed": 3079,
+      "requested_backlog": 5,
+      "actual_backlog_measured": false,
+      "requested_rounds": 20,
+      "completed": true,
+      "worker_joins": {
+        "server": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-0": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-1": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-2": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-3": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        },
+        "client-4": {
+          "exitcode": 0,
+          "forced": false,
+          "alive": false
+        }
+      },
+      "clock": "perf_counter_ns",
+      "first_worker_error": null,
+      "measured_rounds": 20,
+      "aggregate_max_abs_error": 1.1920928955078125e-07,
+      "byte_counts_reconciled": true,
+      "tcp_max_seconds": 0.03252730000531301,
+      "latency_median_ms": 17.332400020677596
+    },
+    {
+      "session": "03-lstm-C2-b5",
+      "architecture": "lstm",
+      "mode": "C2",
+      "seed": 3079,
+      "requested_backlog": 5,
+      "actual_backlog_measured": false,
+      "requested_rounds": 20,
+      "completed": false,
+      "worker_joins": {
+        "server": {
+          "exitcode": -15,
+          "forced": true,
+          "alive": false
+        },
+        "client-0": {
+          "exitcode": -15,
+          "forced": true,
+          "alive": false
+        },
+        "client-1": {
+          "exitcode": -15,
+          "forced": true,
+          "alive": false
+        },
+        "client-2": {
+          "exitcode": 1,
+          "forced": false,
+          "alive": false
+        },
+        "client-3": {
+          "exitcode": -15,
+          "forced": true,
+          "alive": false
+        },
+        "client-4": {
+          "exitcode": -15,
+          "forced": true,
+          "alive": false
+        }
+      },
+      "clock": "perf_counter_ns",
+      "first_worker_error": {
+        "tick_ns": 428287775794300,
+        "role": "server",
+        "pid": 13608,
+        "operation": "worker",
+        "status": "error",
+        "round": 0,
+        "exception": "TimeoutError",
+        "errno": null,
+        "winerror": null,
+        "traceback": "Traceback (most recent call last):\n  File \"<module>/extension.py\", line 104, in worker_entry\n    target(*args)\n    ~~~~~~^^^^^^^\n  File \"<module>/workers.py\", line 208, in server_worker\n    raw, address = listener.accept()\n                   ~~~~~~~~~~~~~~~^^\n  File \"<module>/socket.py\", line 298, in accept\n    fd, addr = self._accept()\n               ~~~~~~~~~~~~^^\nTimeoutError: timed out\n"
+      },
+      "last_by_worker_at_first_error": {
+        "server": {
+          "tick_ns": 428287775794300,
+          "role": "server",
+          "pid": 13608,
+          "operation": "worker",
+          "status": "error",
+          "round": 0,
+          "exception": "TimeoutError",
+          "errno": null,
+          "winerror": null,
+          "traceback": "Traceback (most recent call last):\n  File \"<module>/extension.py\", line 104, in worker_entry\n    target(*args)\n    ~~~~~~^^^^^^^\n  File \"<module>/workers.py\", line 208, in server_worker\n    raw, address = listener.accept()\n                   ~~~~~~~~~~~~~~~^^\n  File \"<module>/socket.py\", line 298, in accept\n    fd, addr = self._accept()\n               ~~~~~~~~~~~~^^\nTimeoutError: timed out\n"
+        },
+        "client-0": {
+          "tick_ns": 428281089169700,
+          "role": "client-0",
+          "pid": 26380,
+          "operation": "worker",
+          "status": "begin",
+          "round": 0
+        },
+        "client-1": {
+          "tick_ns": 428281118446700,
+          "role": "client-1",
+          "pid": 28772,
+          "operation": "worker",
+          "status": "begin",
+          "round": 0
+        },
+        "client-2": {
+          "tick_ns": 428281105403200,
+          "role": "client-2",
+          "pid": 17652,
+          "operation": "worker",
+          "status": "begin",
+          "round": 0
+        },
+        "client-3": {
+          "tick_ns": 428281123448300,
+          "role": "client-3",
+          "pid": 18684,
+          "operation": "worker",
+          "status": "begin",
+          "round": 0
+        },
+        "client-4": {
+          "tick_ns": 428281134546600,
+          "role": "client-4",
+          "pid": 28304,
+          "operation": "worker",
+          "status": "begin",
+          "round": 0
+        }
+      }
+    }
+  ]
+}

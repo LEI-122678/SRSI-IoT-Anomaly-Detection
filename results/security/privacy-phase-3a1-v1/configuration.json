@@ -1,0 +1,59 @@
+{
+  "protocol": "phase-3a1-record-dp-v1",
+  "privacy_unit": "one_processed_training_window_and_label",
+  "adjacency": "add_remove_in_public_fixed_capacity_slots",
+  "mechanism": "opacus_dp_sgd",
+  "accountant": "rdp",
+  "sampling": "independent_poisson_slots",
+  "clipping": "flat_per_example_l2",
+  "max_grad_norm": 1,
+  "noise_multipliers": [
+    0.8,
+    1.2,
+    2
+  ],
+  "synthetic_delta": 0.001,
+  "synthetic": {
+    "capacity": 12,
+    "expected_batch": 2,
+    "rounds": 3,
+    "seed": 42,
+    "learning_rate": 0.05
+  },
+  "randomness": {
+    "synthetic": "fixed_public_seed",
+    "privacy": "opacus_secure_mode_required"
+  },
+  "composition": {
+    "within_client": "cumulative_rdp_across_rounds",
+    "disjoint_fixed_clients": "max_epsilon_at_common_delta_under_record_locality",
+    "overlapping_releases": "compose_rdp_per_record_then_convert"
+  },
+  "validity": [
+    "fixed public capacity and schedule across neighbors",
+    "absent slots have zero per-example gradient",
+    "one accounted step per draw including empty draws",
+    "no private loss or individual gradients in outputs",
+    "privacy mode requires supported CSPRNG"
+  ],
+  "proposed_private_delta": 0.000001,
+  "proposed": {
+    "architectures": [
+      "gru",
+      "lstm",
+      "transformer"
+    ],
+    "non_private_seeds": [
+      42,
+      123,
+      2026
+    ],
+    "fixed_client_capacity": 3520,
+    "expected_batch": 32,
+    "rounds": 20,
+    "steps_per_round": 110,
+    "optimizer": "SGD",
+    "validation": "v2c_internal",
+    "aggregation": "fedavg_fixed_weights"
+  }
+}

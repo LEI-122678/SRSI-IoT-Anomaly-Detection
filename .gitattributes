@@ -1,0 +1,185 @@
+# Preserve archived hashes across checkouts.
+results/security/** -text
+
+# Match the line endings of the original Phase 1A source snapshot.
+/configs/security_experiments.json text eol=lf
+/docs/experiments/security-protocol.md text eol=lf
+/requirements.txt text eol=crlf
+/src/__init__.py text eol=lf
+/src/evaluation/consolidate_security_baselines.py text eol=lf
+/src/evaluation/plot_security_baselines.py text eol=lf
+/src/federated/__init__.py text eol=lf
+/src/federated/experiment_data.py text eol=lf
+/src/federated/local_training.py text eol=lf
+/src/federated/run_experiment.py text eol=lf
+/src/federated/telemetry.py text eol=lf
+/src/models/__init__.py text eol=lf
+/src/models/factory.py text eol=lf
+/src/models/gru.py text eol=crlf
+/src/models/lstm.py text eol=crlf
+/src/models/transformer.py text eol=crlf
+/src/preprocessing/__init__.py text eol=lf
+/src/preprocessing/prepare_v2_ip_generalization.py text eol=crlf
+
+# Preserve Phase 1B source and condition definition bytes.
+/configs/phase_1b_conditions.json text eol=lf
+/configs/phase_1b_integrity.json text eol=lf
+/src/evaluation/compare_security_robustness.py text eol=lf
+/src/evaluation/evaluate_contribution_integrity.py text eol=lf
+/src/federated/contribution_validation.py text eol=lf
+/src/federated/run_robustness_pilot.py text eol=lf
+/src/federated/startup_conditions.py text eol=lf
+
+# Match the audited Phase 2 code and plan bytes.
+/configs/phase_2_aggregation.json text eol=lf
+/configs/phase_2b_aggregation_utility.json text eol=lf
+/configs/phase_2c_aggregation_robustness.json text eol=lf
+/src/evaluation/audit_aggregation_experiment.py text eol=lf
+/src/evaluation/consolidate_aggregation_utility.py text eol=lf
+/src/evaluation/evaluate_aggregation_robustness.py text eol=lf
+/src/evaluation/evaluate_robust_aggregation.py text eol=lf
+/src/evaluation/plot_aggregation_robustness.py text eol=lf
+/src/evaluation/plot_aggregation_utility.py text eol=lf
+/src/federated/robust_aggregation.py text eol=lf
+/src/federated/run_aggregation_experiment.py text eol=lf
+
+# Keep the audited Phase 3 source and configuration bytes across checkouts.
+/configs/phase_3a2a_pilot.json -text
+/configs/phase_3a2b_matrix.json -text
+/configs/phase_3a_privacy.json -text
+/configs/phase_3b_membership.json -text
+/configs/phase_3c_reconstruction.json -text
+/docs/experiments/phase-3a-release-policy.md -text
+/requirements-privacy.txt -text
+/src/evaluation/audit_privacy_pilot.py -text
+/src/evaluation/build_privacy_matrix_review.py -text
+/src/evaluation/build_privacy_pilot_review.py -text
+/src/evaluation/consolidate_privacy_matrix.py -text
+/src/evaluation/evaluate_record_privacy.py -text
+/src/evaluation/plot_privacy_matrix.py -text
+/src/evaluation/plot_synthetic_membership.py -text
+/src/evaluation/plot_synthetic_patterns.py -text
+/src/evaluation/run_synthetic_membership.py -text
+/src/evaluation/run_synthetic_pattern_audit.py -text
+/src/evaluation/synthetic_membership_privacy.py -text
+/src/evaluation/synthetic_pattern_evaluation.py -text
+/src/evaluation/synthetic_pattern_inputs.py -text
+/src/evaluation/validate_secure_privacy.py -text
+/src/federated/privacy_pilot_client.py -text
+/src/federated/record_privacy.py -text
+/src/federated/run_privacy_matrix.py -text
+/src/federated/run_privacy_pilot.py -text
+/src/models/privacy_variants.py -text
+/tests/test_privacy_matrix.py -text
+/tests/test_privacy_matrix_consolidation.py -text
+/tests/test_privacy_pilot.py -text
+/tests/test_synthetic_membership.py -text
+/tests/test_synthetic_pattern_audit.py -text
+
+# Preserve the reviewed Phase 4 source bytes across checkouts.
+/configs/phase_4a1_communication.json -text
+/configs/phase_4a2_multiprocess.json -text
+/configs/phase_4a2r2_stability.json -text
+/configs/phase_4b1_secagg.json -text
+/configs/phase_4b2_secagg_matrix.json -text
+/docs/experiments/phase-4a2r-communication-recovery.md -text
+/docs/experiments/phase-4a2r2-communication-stability.md -text
+/src/evaluation/communication_lab/__init__.py -text
+/src/evaluation/communication_lab/analysis.py -text
+/src/evaluation/communication_lab/conformance.py -text
+/src/evaluation/communication_lab/consolidate.py -text
+/src/evaluation/communication_lab/contracts.py -text
+/src/evaluation/communication_lab/figures.py -text
+/src/evaluation/communication_lab/resume_matrix.py -text
+/src/evaluation/communication_lab/runner.py -text
+/src/evaluation/communication_lab/trust.py -text
+/src/evaluation/communication_lab/wire.py -text
+/src/evaluation/communication_lab/workers.py -text
+/src/evaluation/communication_recovery/__init__.py -text
+/src/evaluation/communication_recovery/diagnostic.py -text
+/src/evaluation/communication_recovery/recover.py -text
+/src/evaluation/communication_stability/__init__.py -text
+/src/evaluation/communication_stability/consolidation.py -text
+/src/evaluation/communication_stability/experiment.py -text
+/src/evaluation/communication_stability/extension.py -text
+/src/evaluation/run_communication_conformance.py -text
+/src/evaluation/secagg_conformance/__init__.py -text
+/src/evaluation/secagg_conformance/reference.py -text
+/src/evaluation/secagg_conformance/runner.py -text
+/src/evaluation/secagg_conformance/transport.py -text
+/src/evaluation/secagg_matrix/__init__.py -text
+/src/evaluation/secagg_matrix/analysis.py -text
+/src/evaluation/secagg_matrix/consolidate.py -text
+/src/evaluation/secagg_matrix/figures.py -text
+/src/evaluation/secagg_matrix/protocol.py -text
+/src/evaluation/secagg_matrix/runner.py -text
+/src/evaluation/secagg_matrix/workers.py -text
+/src/federated/communication_envelope.py -text
+/src/federated/communication_identity.py -text
+/src/federated/secure_loopback.py -text
+/tests/test_communication_stability.py -text
+/tests/test_multiprocess_communication.py -text
+/tests/test_secagg_conformance.py -text
+/tests/test_secagg_matrix.py -text
+/tests/test_secure_communication.py -text
+
+# Preserve CRLF in the archived Windows diagnostics and recovery module.
+/results/security/communication-phase-4a2r-v1/diagnostics/windows-events.json whitespace=cr-at-eol
+/results/security/communication-phase-4a2r2-diagnostics-v1/windows/local-events.json whitespace=cr-at-eol
+/src/evaluation/communication_recovery/__init__.py whitespace=cr-at-eol
+
+# Match archived Phase 5 source and configuration bytes.
+/configs/phase_5b_latency.json text eol=lf
+/configs/phase_5c_integrated.json text eol=lf
+/configs/phase_5d2_definitive.json text eol=lf
+/configs/phase_5d2_minimal_plan.json text eol=lf
+/src/evaluation/consolidate_phase_5a.py text eol=lf
+/src/evaluation/export_academic_results.py text eol=lf
+/src/evaluation/phase_5b_analysis.py text eol=lf
+/src/evaluation/phase_5b_latency.py text eol=lf
+/src/evaluation/phase_5c_integrated.py text eol=lf
+/src/evaluation/phase_5c_transport.py text eol=lf
+/src/evaluation/phase_5d2_analysis.py text eol=lf
+/src/evaluation/phase_5d2_design.py text eol=lf
+/src/evaluation/phase_5d2_inference.py text eol=lf
+/src/evaluation/phase_5d2_learning.py text eol=lf
+/src/evaluation/plot_academic_results.py text eol=lf
+/tests/test_phase_5a_consolidation.py text eol=lf
+/tests/test_phase_5b_latency.py text eol=lf
+/tests/test_phase_5c_integrated.py text eol=lf
+/tests/test_phase_5d1_review.py text eol=lf
+/tests/test_phase_5d2_evaluation.py text eol=lf
+
+# Preserve immutable archive formatting and mark the vector diagram as binary.
+/docs/experiments/figures/final-iot-architecture.pdf binary
+/results/security/phase-5a-evidence-v1/inventory-context.json whitespace=cr-at-eol
+/docs/experiments/phase-5a-comparability-matrix.md whitespace=-blank-at-eof
+/docs/experiments/phase-5a-global-evidence-consolidation.md whitespace=-blank-at-eof
+/docs/experiments/phase-5a-report-artifact-inventory.md whitespace=-blank-at-eof
+/docs/experiments/phase-5b-latency-diagnosis-plan.md whitespace=-blank-at-eof
+/docs/experiments/phase-5b-latency-diagnosis-results.md whitespace=-blank-at-eof
+/docs/experiments/phase-5c-academic-evidence-inventory.md whitespace=-blank-at-eof
+/docs/experiments/phase-5c-demonstration-README.md whitespace=-blank-at-eof
+/docs/experiments/phase-5c-integrated-demonstration-plan.md whitespace=-blank-at-eof
+/docs/experiments/phase-5c-integrated-demonstration-results.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d-academic-objective-audit.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d1-report-inventory.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d2-academic-closeout.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d2-inference-efficiency-evaluation.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d2-learning-strategies-evaluation.md whitespace=-blank-at-eof
+/docs/experiments/phase-5d2-minimal-evaluation-plan.md whitespace=-blank-at-eof
+/results/security/phase-5a-evidence-v1/README.md whitespace=-blank-at-eof
+/src/evaluation/consolidate_phase_5a.py whitespace=-blank-at-eof
+/src/evaluation/phase_5b_analysis.py whitespace=-blank-at-eof
+/src/evaluation/phase_5b_latency.py whitespace=-blank-at-eof
+/src/evaluation/phase_5c_integrated.py whitespace=-blank-at-eof
+/src/evaluation/phase_5c_transport.py whitespace=-blank-at-eof
+/src/evaluation/phase_5d2_analysis.py whitespace=-blank-at-eof
+/src/evaluation/phase_5d2_design.py whitespace=-blank-at-eof
+/src/evaluation/phase_5d2_inference.py whitespace=-blank-at-eof
+/src/evaluation/phase_5d2_learning.py whitespace=-blank-at-eof
+/tests/test_phase_5a_consolidation.py whitespace=-blank-at-eof
+/tests/test_phase_5b_latency.py whitespace=-blank-at-eof
+/tests/test_phase_5c_integrated.py whitespace=-blank-at-eof
+/tests/test_phase_5d1_review.py whitespace=-blank-at-eof
+/tests/test_phase_5d2_evaluation.py whitespace=-blank-at-eof

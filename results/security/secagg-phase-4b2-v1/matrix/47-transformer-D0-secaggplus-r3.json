@@ -1,0 +1,260 @@
+{
+  "case": {
+    "method": "secaggplus",
+    "model": "transformer",
+    "scenario": "D0",
+    "seed": 2026,
+    "repetition": 3,
+    "profile": "ordinary",
+    "accepted": true,
+    "stage": "none",
+    "drop": []
+  },
+  "accepted": true,
+  "uploaded": 5,
+  "unmask_survivors": 5,
+  "abort_stage": null,
+  "logical_contribution_bytes": 180500,
+  "error_vs_weighted_fedavg": {
+    "max_abs": 4.243999719619196e-05,
+    "mae": 8.965734832217244e-06,
+    "rmse": 1.119483744207783e-05
+  },
+  "error_vs_clipped_reference": {
+    "max_abs": 4.243999719619196e-05,
+    "mae": 8.965734832217244e-06,
+    "rmse": 1.119483744207783e-05
+  },
+  "oracle_seconds": 0.0016470459999951004,
+  "oracle": {
+    "uploaded_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "unmask_survivor_ids": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "weight_sum": 80,
+    "raw_sum_l2": 122.66911609662044,
+    "weighted_sum_l2": 2081.6050951121233,
+    "weighted_mean_l2": 26.020063688901544,
+    "weighted_vs_uniform_max_abs": 0.2711242288351059,
+    "clipping_max_abs_bias": 0.0,
+    "clipped_coordinates": 0,
+    "rounding_tolerance": 6.198883056640625e-05,
+    "ideal_reference_sha256": "6a012e7ff953208c073eccc27f58512e8b74bb7abef9ff7dc2c0ff6f52adbd53"
+  },
+  "protobuf_to_workers": 221940,
+  "protobuf_from_workers": 392590,
+  "protobuf_total": 614530,
+  "contributors": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "stages": [
+    {
+      "stage": "setup",
+      "requested": 5,
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "injected_unavailable_ids": [],
+      "protobuf_to_workers": 1160,
+      "protobuf_from_workers": 2615,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.0022317159999971636,
+      "participants": {
+        "1": {
+          "protobuf_to_worker": 232,
+          "protobuf_from_worker": 523
+        },
+        "2": {
+          "protobuf_to_worker": 232,
+          "protobuf_from_worker": 523
+        },
+        "3": {
+          "protobuf_to_worker": 232,
+          "protobuf_from_worker": 523
+        },
+        "4": {
+          "protobuf_to_worker": 232,
+          "protobuf_from_worker": 523
+        },
+        "5": {
+          "protobuf_to_worker": 232,
+          "protobuf_from_worker": 523
+        }
+      },
+      "stage_seconds": 0.0038268409999986375
+    },
+    {
+      "stage": "share_keys",
+      "requested": 5,
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "injected_unavailable_ids": [],
+      "protobuf_to_workers": 11665,
+      "protobuf_from_workers": 12805,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.010148991000001217,
+      "participants": {
+        "1": {
+          "protobuf_to_worker": 2333,
+          "protobuf_from_worker": 2561
+        },
+        "2": {
+          "protobuf_to_worker": 2333,
+          "protobuf_from_worker": 2561
+        },
+        "3": {
+          "protobuf_to_worker": 2333,
+          "protobuf_from_worker": 2561
+        },
+        "4": {
+          "protobuf_to_worker": 2333,
+          "protobuf_from_worker": 2561
+        },
+        "5": {
+          "protobuf_to_worker": 2333,
+          "protobuf_from_worker": 2561
+        }
+      },
+      "stage_seconds": 0.010401514999998085
+    },
+    {
+      "stage": "collect_masked_vectors",
+      "requested": 5,
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "injected_unavailable_ids": [],
+      "protobuf_to_workers": 208485,
+      "protobuf_from_workers": 375305,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.011315004000003626,
+      "participants": {
+        "1": {
+          "protobuf_to_worker": 41697,
+          "protobuf_from_worker": 75061
+        },
+        "2": {
+          "protobuf_to_worker": 41697,
+          "protobuf_from_worker": 75061
+        },
+        "3": {
+          "protobuf_to_worker": 41697,
+          "protobuf_from_worker": 75061
+        },
+        "4": {
+          "protobuf_to_worker": 41697,
+          "protobuf_from_worker": 75061
+        },
+        "5": {
+          "protobuf_to_worker": 41697,
+          "protobuf_from_worker": 75061
+        }
+      },
+      "stage_seconds": 0.014636244999998382
+    },
+    {
+      "stage": "unmask",
+      "requested": 5,
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "injected_unavailable_ids": [],
+      "protobuf_to_workers": 630,
+      "protobuf_from_workers": 1865,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.0009215449999970815,
+      "participants": {
+        "1": {
+          "protobuf_to_worker": 126,
+          "protobuf_from_worker": 373
+        },
+        "2": {
+          "protobuf_to_worker": 126,
+          "protobuf_from_worker": 373
+        },
+        "3": {
+          "protobuf_to_worker": 126,
+          "protobuf_from_worker": 373
+        },
+        "4": {
+          "protobuf_to_worker": 126,
+          "protobuf_from_worker": 373
+        },
+        "5": {
+          "protobuf_to_worker": 126,
+          "protobuf_from_worker": 373
+        }
+      },
+      "stage_seconds": 0.02462861200000077
+    }
+  ],
+  "workflow_seconds": 0.05365998900000335,
+  "server_state_unchanged": false,
+  "server_aggregation_seconds": 0.027028307999998447,
+  "process_count": 6,
+  "workers_joined": true,
+  "startup_seconds": 0.2131538640000059,
+  "shutdown_wait_seconds": 0.050681015999998635,
+  "total_seconds": 0.3395077720000046,
+  "local_generation_seconds": {
+    "1": 0.0039013849999989247,
+    "2": 0.004029238999997631,
+    "3": 0.003974976999998603,
+    "4": 0.0038704919999972276,
+    "5": 0.00381816499999843
+  },
+  "memory": {
+    "rss_ready_bytes": {
+      "client-1": 60272640,
+      "client-2": 60272640,
+      "client-3": 60272640,
+      "client-4": 60112896,
+      "client-5": 60104704,
+      "server": 60108800,
+      "auditor": 63741952
+    },
+    "rss_peak_worker_bytes": {
+      "client-1": 65843200,
+      "client-2": 66007040,
+      "client-3": 66007040,
+      "client-4": 66011136,
+      "client-5": 65675264,
+      "server": 63373312
+    },
+    "rss_peak_simultaneous_workers_bytes": 392916992,
+    "all_workers_samples": 31,
+    "interval_seconds": 0.01
+  },
+  "execution_index": 47
+}

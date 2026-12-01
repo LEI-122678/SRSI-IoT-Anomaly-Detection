@@ -1,0 +1,29 @@
+{
+  "protocol": "phase-5b-loopback-latency-v1",
+  "host": "127.0.0.1",
+  "order_seed": 517021,
+  "blocks": 5,
+  "payload_bytes": [
+    15492,
+    20612,
+    36100
+  ],
+  "transports": [
+    "tcp",
+    "mtls"
+  ],
+  "concurrency": [
+    1,
+    5
+  ],
+  "warmup_rounds": 2,
+  "measured_rounds": 20,
+  "stage1_nodelay": false,
+  "stage2_split_at": 8192,
+  "requested_send_buffer_bytes": 65536,
+  "requested_receive_buffer_bytes": 65536,
+  "timeout_seconds": 5,
+  "backlog": 5,
+  "minimum_gap_ms": 10,
+  "minimum_blocks": 4
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dataset": "v2c_internal",
+  "models": ["gru", "lstm", "transformer"],
+  "seeds": [42, 123, 2026],
+  "num_clients": 5,
+  "rounds": 20,
+  "local_epochs": 1,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "aggregation": "fedavg",
+  "backend": "flower_in_process",
+  "device": "cpu"
+}

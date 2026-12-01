@@ -1,0 +1,46 @@
+{
+  "protocol": "phase-3a1-record-dp-v1",
+  "run_id": "privacy-phase-3a1-v1",
+  "status": "completed",
+  "scope": "public_synthetic_only",
+  "secure_rng_probe_available": false,
+  "torch_threads": 1,
+  "architectures": 3,
+  "synthetic_rounds": 27,
+  "sources_sha256": {
+    "configs/phase_3a_privacy.json": "6c4942aa8e0c52148502565b71b2a68d51fbe16d8f37f074fecbdb24738c9ce1",
+    "requirements-privacy.txt": "0e73cd58b542a75d31c160ee6b91a9fba1659fd977a2173a2ed95c7e4a7478fb",
+    "src/evaluation/evaluate_record_privacy.py": "0e2243779f3ee6ac16e17aab4862cdd8ed2dd8f3f9abccb437b6d0610c8e798d",
+    "src/federated/record_privacy.py": "0d8aa5c71230428b36b502ac7c0e8d0a9eb4b3ee468ff8ae5c2c94e743178ba0",
+    "src/models/privacy_variants.py": "aac1e7eb8849c3e06b0dcecec880be331d27da6d78a3b00a7df50249a2a2ffc0",
+    "src/models/factory.py": "943afe1fdb551812499148e7b41520117d14a28771cb3ba0d16bbae95b33a175",
+    "src/models/gru.py": "42e55ffbb13556e462bb58091364d44aa2563259aeb6f736622a1f997030f890",
+    "src/models/lstm.py": "99903551a67931ff6be270ed69dac935d97dfb34453163df49c969b2ce3a92ec",
+    "src/models/transformer.py": "c312af7cc8d3fef4523fdea9cadc386deec00fac60e37ebbd3a0d516a9a40ca8"
+  },
+  "configuration_sha256": "6c4942aa8e0c52148502565b71b2a68d51fbe16d8f37f074fecbdb24738c9ce1",
+  "artifacts_sha256": {
+    "architectures.json": "aa35715bcf747871811ebe79184cd35e3780862623466f3ec66749533b5dd2c5",
+    "configuration.json": "6c4942aa8e0c52148502565b71b2a68d51fbe16d8f37f074fecbdb24738c9ce1",
+    "mechanism_checks.json": "dbfd81ac12b1960fe40e68db1654a62c714e5dc18b90f333b853f2616d62a60b",
+    "README.md": "56e512c7e2e7f0c0f1104e1b49acb8504125f831cdd0c1756e5d251df9cea3b0",
+    "rounds.json": "274397b0a2677ed0e08f635a35fad134706825aa710f71fcc0d1a256c0440ff5"
+  },
+  "environment": {
+    "python": "3.14.3",
+    "system": "Windows",
+    "system_release": "11",
+    "system_build": "10.0.26300",
+    "machine": "AMD64",
+    "device": "cpu",
+    "packages": {
+      "torch": "2.15.0",
+      "flwr": "1.44.0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "opacus": "1.6.0",
+      "opt-einsum": "3.4.0",
+      "psutil": "7.2.2"
+    }
+  }
+}

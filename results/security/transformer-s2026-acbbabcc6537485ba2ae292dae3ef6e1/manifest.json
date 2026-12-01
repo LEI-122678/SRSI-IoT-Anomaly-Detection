@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "run_id": "transformer-s2026-acbbabcc6537485ba2ae292dae3ef6e1",
+  "status": "completed",
+  "started_at": "2026-11-30T23:58:16.740016+00:00",
+  "finished_at": "2026-11-30T23:58:49.791343+00:00",
+  "config": {
+    "schema_version": 1,
+    "dataset": "v2c_internal",
+    "model": "transformer",
+    "seed": 2026,
+    "num_clients": 5,
+    "rounds": 20,
+    "local_epochs": 1,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "threshold": 0.5,
+    "aggregation": "fedavg",
+    "backend": "flower_in_process",
+    "device": "cpu",
+    "model_arguments": {
+      "input_size": 6,
+      "hidden_size": 32,
+      "num_layers": 1,
+      "dropout": 0.2,
+      "nhead": 4,
+      "max_seq_len": 5
+    },
+    "train_optimizer": "Adam",
+    "train_loss": "BCEWithLogitsLoss",
+    "gradient_max_norm": 1.0,
+    "torch_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "protocol_config_sha256": "ef06e8e155568af26cd897755b4481557043f2849006ec9cbca157a9bde60bd3",
+  "effective_config_sha256": "99ed07d9dca7ca675420dcb7b4bb8bb73b64acbf45621069e6078b701f40fa7e",
+  "data": {
+    "source": "v2c_internal",
+    "hashes": {
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_train.npz": "1e3e5cb8dd06dc3da9755d96285e0fcd4ee73c598a713f95c71f028d4098366e",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_train_metadata.csv": "a8ee6433e5b9099fede710fd0f47e78c971d087141211de310a4669f2351c47d",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_validation.npz": "de84f8c68df0815dab6007ad277bb7ecf85f458193428d90f539b4a57fa4b1bb",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/internal_validation_metadata.csv": "2bdca0876f29ea86dbee7c162a0ae58245a7cf448c736d4ff6c778b563236f6a",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_0_indices.npy": "f4cb6213c0d42c6d2d822dcd4e2fbd281d08fd38eb02dc375f404ecdfd9ef76f",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_1_indices.npy": "5f400bae0dba18f6c893d3a5e101db7c6313d1685011b8c0b96a42377f1c071e",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_2_indices.npy": "60a6ce75cd455830caf4851f085d9939c448db192079b218341d045741c4910e",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_3_indices.npy": "db91bcaf98865533de64b66294994df66f5eeccec4ea765e451ea930ffe3fbcc",
+      "data/processed/ton_iot_v2/ip_generalization/federated_internal/client_4_indices.npy": "21b6e35a2563fcd14629e7175c5ddc6c1f1e668740fc58255420e4446650f53c",
+      "data/processed/ton_iot_v2/ip_generalization/internal_validation/scaler.json": "5f02179af11eeeb560168f6101b4f9aaafecdf74c6efbefff6260559eea08f19"
+    },
+    "train_windows": 15951,
+    "validation_windows": 5060,
+    "train_ips": 30,
+    "validation_ips": 7,
+    "client_windows": [
+      3413,
+      3311,
+      3076,
+      3076,
+      3075
+    ]
+  },
+  "initial_state_sha256": "e405db231dbc9cb637327dc3c5a818de8d45121133bf292dd6b55294638379be",
+  "best_state_sha256": "0b08fd4f9d89773df3b2853bd93413ac9fa55954689099f8d3a6f38a7d54cfd8",
+  "last_state_sha256": "bcbffd18683a7699b6be43b86ace7f3dbaa35148df4fb3ca170e8c1d08479d11",
+  "source": {
+    "python_sha256": {
+      "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/federated/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/federated/experiment_data.py": "04646d5a9c96ebbfc044c68bed66d82d3003da58ac33418c4c20cf2c05721dec",
+      "src/federated/local_training.py": "cb270292f5280396b11d0b2bc8d558a336099790c18797b0d7761b09d47f7599",
+      "src/federated/run_experiment.py": "2dd311f80e24920089f17c572e0c9e37ae5e54226c6bfb673b810b42e1bf57b5",
+      "src/federated/telemetry.py": "94083958bf7baee624635ab9c9e0386b485185f752c52c1931b39a5c174ba6b1",
+      "src/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/models/factory.py": "943afe1fdb551812499148e7b41520117d14a28771cb3ba0d16bbae95b33a175",
+      "src/models/gru.py": "42e55ffbb13556e462bb58091364d44aa2563259aeb6f736622a1f997030f890",
+      "src/models/lstm.py": "99903551a67931ff6be270ed69dac935d97dfb34453163df49c969b2ce3a92ec",
+      "src/models/transformer.py": "c312af7cc8d3fef4523fdea9cadc386deec00fac60e37ebbd3a0d516a9a40ca8",
+      "src/preprocessing/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/preprocessing/prepare_v2_ip_generalization.py": "1a4a1333d7e0452a982ea8ded614b8967a8b37231fee362aba41664a1ad3dcd3",
+      "src/federated/run_aggregation_experiment.py": "8082ae44ed4757329fa944dfca056f6e18fc086c7aa1dd64513626dc3d9a85a1",
+      "src/federated/robust_aggregation.py": "7bc11787a09d92104ccffb5f8925461ee2113bf24cd76e61864cd14b6d9f25b0",
+      "src/federated/contribution_validation.py": "135b85a6b3a5d289a3dad3f8c19a9b6ae27240e401bc469925a74c178a09e8e5",
+      "src/evaluation/audit_aggregation_experiment.py": "e45c641650778c2ebd3cfc98163356d34d23619044f262e7f1f4d452a3fe08ac"
+    },
+    "requirements_sha256": "fecf53884893067a6314e6492077f235edfeded85f98706b740ee49244eb35b6",
+    "protocol_document_sha256": "3f2fe9e966affcf59ef34eb321f2709e3d817b42e8c34a9704159fdc7c38de26",
+    "protocol_config": {
+      "path": "configs/security_experiments.json",
+      "sha256": "ef06e8e155568af26cd897755b4481557043f2849006ec9cbca157a9bde60bd3"
+    }
+  },
+  "git": {
+    "commit": "65ff66e9b1a356e5e0aaa74262878e210110a4a3",
+    "dirty": true,
+    "status": [
+      " M docs/experiments/objective-traceability.md",
+      "?? configs/phase_2_aggregation.json",
+      "?? configs/phase_2b_aggregation_utility.json",
+      "?? docs/experiments/phase-2-aggregation-protocol.md",
+      "?? docs/experiments/phase-2a-aggregation-validation.md",
+      "?? src/evaluation/audit_aggregation_experiment.py",
+      "?? src/evaluation/evaluate_robust_aggregation.py",
+      "?? src/federated/robust_aggregation.py",
+      "?? src/federated/run_aggregation_experiment.py",
+      "?? tests/test_aggregation_experiment.py",
+      "?? tests/test_robust_aggregation.py"
+    ]
+  },
+  "runtime": {
+    "python": "3.14.3",
+    "platform": "Windows",
+    "architecture": "AMD64",
+    "packages": {
+      "torch": "2.15.0",
+      "flwr": "1.44.0",
+      "ray": "2.60.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "psutil": "7.2.2"
+    },
+    "randomness": {
+      "initialization": "PyTorch CPU generator seeded with the run seed",
+      "local_training": "Python, NumPy, PyTorch CPU and batch RNG use seed + 100 * round + client_id",
+      "client_order": "ascending partition ID; all five clients",
+      "flower": "ordered in-process ArrayRecord aggregation; no asynchronous Grid",
+      "ray": "inactive; scheduling, worker placement and reply arrival order not exercised"
+    }
+  },
+  "error": null,
+  "aggregation_experiment": {
+    "schema_version": 1,
+    "plan_sha256": "74fe3f068dfd72e73d8a062ae9ae4fb26ee136e9173fd704b6f2244ea8f0c638",
+    "configuration": {
+      "schema_version": 1,
+      "strategy": "trimmed_mean",
+      "trim_count": 1,
+      "weighting": "uniform"
+    },
+    "configuration_sha256": "84cea82c5e3db2db9bb6ffa3cd9ad1cb7b01b4c04a7435cf08e185a3626ec2e0",
+    "artifact_sha256": {
+      "strategy.json": "84cea82c5e3db2db9bb6ffa3cd9ad1cb7b01b4c04a7435cf08e185a3626ec2e0",
+      "round_audit.jsonl": "e80b71037bfda5f9e8f36e3d8a56b9a9009256089d29142a75b37680ccb9f2e0",
+      "round_telemetry.csv": "6c61bbe603d2163aef0b8c63030e6052ef44350ae9512deca83ec38dd6cf1304"
+    }
+  },
+  "comparison": {
+    "schema_version": 1,
+    "baseline_run_id": "transformer-s2026-ab5f2f59536e4aef820d45fe322d2851",
+    "baseline_manifest_sha256": "bc4f29201d8081a65f79bf8f8821950cabec062f8f4438452f07d56b7d52bcc5",
+    "condition_id": "trimmed_mean",
+    "condition_protocol_sha256": "84cea82c5e3db2db9bb6ffa3cd9ad1cb7b01b4c04a7435cf08e185a3626ec2e0"
+  }
+}

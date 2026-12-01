@@ -1,0 +1,63 @@
+{
+  "protocol": "phase-3b-synthetic-membership-v1",
+  "model": "gru",
+  "seeds": [
+    42,
+    123,
+    2026,
+    3089,
+    4813
+  ],
+  "regimes": [
+    "signal",
+    "random_labels"
+  ],
+  "sigma": [
+    0,
+    1.2,
+    2
+  ],
+  "delta": 0.0001,
+  "slots": 96,
+  "holdout": 96,
+  "expected_batch": 8,
+  "rounds": 3,
+  "clipping": 1,
+  "learning_rate": 0.05,
+  "signal_shift": 1,
+  "loss_bins": [
+    0,
+    0.4,
+    0.6,
+    0.7,
+    0.8,
+    1,
+    1.5,
+    2
+  ],
+  "null_replicates": 512,
+  "benchmark": {
+    "jobs": 4,
+    "repetitions": 2,
+    "settings": [
+      {
+        "processes": 1,
+        "threads": 1
+      },
+      {
+        "processes": 1,
+        "threads": 2
+      },
+      {
+        "processes": 1,
+        "threads": 4
+      },
+      {
+        "processes": 4,
+        "threads": 1
+      }
+    ],
+    "selection": "minimum_median_makespan",
+    "use_eight_when": "only_with_verified_thermal_stability_and_headroom"
+  }
+}
