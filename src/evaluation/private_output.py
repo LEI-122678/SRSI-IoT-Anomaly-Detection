@@ -12,23 +12,25 @@ $ErrorActionPreference = 'Stop'
 try {
     $sid = [Security.Principal.WindowsIdentity]::GetCurrent().User.Value
     $path = $env:SRSI_PRIVATE_ACL_TARGET
-    $acl = [IO.Directory]::GetAccessControl($path)
+    try { $acl = [IO.Directory]::GetAccessControl($path) } catch { exit 46 }
     $owner = $acl.GetOwner([Security.Principal.SecurityIdentifier]).Value
-    if ($owner -ne $sid -or -not $acl.AreAccessRulesProtected) { exit 1 }
+    if ($owner -eq 'S-1-5-32-544' -and $owner -ne $sid) { exit 40 }
+    if ($owner -ne $sid) { exit 41 }
+    if (-not $acl.AreAccessRulesProtected) { exit 42 }
     $rights = [Security.AccessControl.FileSystemRights]::FullControl
     $inherit = [Security.AccessControl.InheritanceFlags]'ContainerInherit, ObjectInherit'
     $usable = $false
     foreach ($rule in $acl.GetAccessRules($true, $true, [Security.Principal.SecurityIdentifier])) {
         $id = $rule.IdentityReference.Value
-        if ($rule.IsInherited -or $rule.AccessControlType -ne 'Allow' -or
-            ($id -ne $sid -and $id -ne 'S-1-5-18')) { exit 1 }
+        if ($rule.IsInherited -or $rule.AccessControlType -ne 'Allow') { exit 44 }
+        if ($id -ne $sid -and $id -ne 'S-1-5-18') { exit 43 }
         if ($id -eq $sid -and ($rule.FileSystemRights -band $rights) -eq $rights -and
             ($rule.InheritanceFlags -band $inherit) -eq $inherit -and
             $rule.PropagationFlags -eq 'None') { $usable = $true }
     }
-    if (-not $usable) { exit 1 }
+    if (-not $usable) { exit 45 }
     exit 0
-} catch { exit 1 }
+} catch { exit 47 }
 """
 
 
@@ -55,7 +57,17 @@ def _check_windows_acl(path: Path) -> None:
     except (KeyError, OSError, subprocess.SubprocessError) as error:
         raise ValueError("Não foi possível verificar a ACL do destino privado") from error
     if checked.returncode:
-        raise ValueError("ACL privada inválida: use uma ACL própria da conta, com herança desativada")
+        reason = {
+            40: "owner_administrators",
+            41: "owner_other",
+            42: "inheritance_enabled",
+            43: "unauthorized_identity",
+            44: "unexpected_ace",
+            45: "insufficient_owner_permissions",
+            46: "acl_unreadable",
+            47: "acl_check_exception",
+        }.get(checked.returncode, "powershell_failed")
+        raise ValueError(f"ACL privada inválida [{reason}]")
 
 
 def validate_private_directory(path: Path, repository: Path, *, empty: bool = False) -> Path:
