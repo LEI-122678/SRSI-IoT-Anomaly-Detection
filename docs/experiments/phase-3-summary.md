@@ -50,3 +50,7 @@ As células apresentam médias ± desvios-padrão amostrais. As referências sã
 ## Âmbito concluído e trabalho parcial
 
 A implementação e a contabilização DP são válidas sob as hipóteses declaradas. Os ensaios 3B e 3C dão evidência empírica agregada e sintética sobre pertença e resposta a padrões, respetivamente. A garantia matemática advém do mecanismo, da adjacência e da composição. A proteção por dispositivo ou cliente, a segurança de um protocolo distribuído de ponta a ponta, a pertença e reconstrução individuais e a generalização para IPs reservados permanecem fora da evidência. A revisão independente da Fase 3C conferiu integridade, sintaxe, contagens e médias. A execução dos testes WSL2 e a verificação do accountant foram feitas no ambiente local validado. Este encerramento preservou o protocolo, o arquivo e o orçamento original. A divulgação académica de resultados reais depende de aprovação prévia. [Rastreabilidade](objective-traceability.md) · [Plano académico](phase-3a-academic-release-plan.md).
+
+## Atualização editorial · divulgação v1
+
+A avaliação da Fase 3 foi concluída nas condições acima. A divulgação posterior autorizou os agregados A01–A05 e A07. A06 e os arquivos originais permanecem restritos. Os dados de validação, controlos e custos têm dependências além da contabilização dos candidatos DP. [Grupo A publicado](../../results/security/phase-3a-academic-v1/README.md) · [Registo por saída](final-release-register.md).

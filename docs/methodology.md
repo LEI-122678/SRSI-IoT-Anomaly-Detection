@@ -167,3 +167,9 @@ ver [Demonstração federada e segurança](federated-security-demo.md).
 ---
 
 Ver também [Limitações](results/limitations.md) e [Reprodutibilidade](reproducibility.md).
+
+## Metodologia após a V2-C histórica
+
+Os protocolos posteriores que usaram dados ToN_IoT trabalharam com treino e validação internos por IP, sem repetir a avaliação reservada V2-C. As referências benignas 1A usam as seeds 42, 123 e 2026 para cada arquitetura. Quando o desenho permite, emparelha-se por arquitetura e seed antes de agregar diferenças. A época/ronda final é o resultado primário nos protocolos comparativos indicados. A análise secundária escolhe o primeiro menor valor de entropia cruzada binária (BCE) no intervalo de treino definido.
+
+Na 5D.2, o braço exclusivamente local usa uma macro dos clientes com métrica definida em cada seed. A seed é a unidade do contraste com centralizado e FedAvg; clientes estão aninhados. Vinte exposições por janela não igualam trajetórias do otimizador Adam. Casos matemáticos, conformidade criptográfica, sessões artificiais, pilotos e medições de processo têm unidades próprias. Os custos devem ser apresentados com a fronteira medida, como tempo de treino, validação, sessão, volume TCP ou volume IPC. Três seeds permitem descrição da dispersão observada. [Referências 1A](experiments/phase-1a-baselines.md) · [Comparação 5D.2](experiments/phase-5d2-learning-strategies-evaluation.md) · [Matriz de comparabilidade](experiments/phase-5a-comparability-matrix.md) · [Inventário](experiments/final-evidence-index.md).

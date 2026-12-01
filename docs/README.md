@@ -1,28 +1,11 @@
 # Documentação do projeto SRSI
 
-[← Página principal](../README.md)
+[Projeto](../README.md) · [Síntese experimental final](experiments/final-experimental-summary.md) · [Matriz dos 24 objetivos](experiments/final-academic-objective-matrix.md)
 
-Este espaço documenta a implementação experimental de deteção binária de anomalias de tráfego IoT com **GRU, LSTM e Transformer**, em treino centralizado e federado com **Flower/FedAvg**.
+A avaliação compara GRU, LSTM e Transformer em aprendizagem exclusivamente local, centralizada e federada. O inventário inclui 149 ficheiros Python funcionais, 11 inicializadores em `src/` e 29 ficheiros Python de testes.
 
-## Guia de leitura
-
-| Tema | Documento |
-|---|---|
-| Componentes de software, responsabilidades e fluxo de dados | [Arquitetura](architecture.md) |
-| Inventário dos 91 scripts Python e respetivas funções | [Inventário do código](code-inventory.md) |
-| Dados ToN_IoT, características e construção de sequências | [Dataset](dataset.md) |
-| Protocolo, validação, hiperparâmetros e métricas | [Metodologia](methodology.md) |
-| Comparação dos cenários V2-B e V2-C | [Experiências](experiments/README.md) |
-| Métricas finais e respetiva interpretação | [Resultados](results/README.md) |
-| Pressupostos e ameaças à validade | [Limitações](results/limitations.md) |
-| Preparação do ambiente e referência aos scripts | [Reprodutibilidade](reproducibility.md) |
-| Demonstração Flower de 20 rondas e ataque de model poisoning | [Demonstração federada e segurança](federated-security-demo.md) |
-| Correção e utilidade da agregação robusta, com sensibilidade sintética | [Síntese da Fase 2](experiments/phase-2-summary.md) |
-| Privacidade diferencial, pertença e padrões sintéticos | [Síntese da Fase 3](experiments/phase-3-summary.md) |
-| Comunicação segura e agregação segura | [Síntese da Fase 4](experiments/phase-4-summary.md) · [Compatibilidade](experiments/security-mechanism-compatibility.md) · [Proposta da Fase 5](experiments/phase-5-evaluation-plan.md) |
-
-## Resultados de referência
-
-Os resultados finais V2-C (18 modelos, três IPs de origem reservados e 4 256 janelas) encontram-se em [`results/v2c_final_results_consolidated.json`](../results/v2c_final_results_consolidated.json). As versões originais das tabelas estão em [`results/tables/`](../results/tables/).
-
-**A avaliação final já foi executada.** Não se devem escolher novos hiperparâmetros com base nos resultados reservados.
+- **Dados e métodos.** [ToN_IoT](dataset.md) · [Metodologia](methodology.md) · [Reprodutibilidade](reproducibility.md) · [Inventário do código](code-inventory.md).
+- **Aprendizagem e integridade.** [V2-C](experiments/v2c.md) · [Referências 1A](experiments/phase-1a-baselines.md) · [Integridade 1B](experiments/phase-1b-summary.md) · [Agregação robusta 2](experiments/phase-2-summary.md).
+- **Privacidade e segurança.** [Fase 3](experiments/phase-3-summary.md) · [Fase 4](experiments/phase-4-summary.md) · [Compatibilidade](experiments/security-mechanism-compatibility.md) · [Demonstração 5C](experiments/phase-5c-demonstration-README.md).
+- **Consolidação e resultados públicos.** [Índice das experiências](experiments/README.md) · [Encerramento da Fase 5](experiments/phase-5-summary.md) · [Resultados publicados](results/README.md) · [Registo de divulgação](experiments/final-release-register.md).
+- **Arquitetura e entrega.** [Arquitetura implementada](architecture.md) · [Proposta IoT final](experiments/final-iot-architecture-proposal.md) · [Limitações](results/limitations.md) · [Índice do relatório](experiments/final-report-outline.md) · [Auditoria documental](documentation-audit.md).

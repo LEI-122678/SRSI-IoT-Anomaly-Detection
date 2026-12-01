@@ -2,9 +2,9 @@
 
 1. **Problema e objetivos.** Definição da anomalia, perguntas experimentais, resumo de evidência e ligação curta à revisão teórica.
 2. **Metodologia.** Origem e processamento ToN_IoT, unidade janela, partições por IP, denominadores, treinos e arquiteturas, seed como unidade descritiva, estados finais e seleção por BCE. Figura do fluxo de dados e tabela dos protocolos.
-3. **Implementação e utilidade.** Contratos comuns, estratégias local, centralizada e federada. Tabela V2-C global e IPs mistos, figura das trajetórias benignas e, mediante autorização B, tabela final e figura emparelhada da 5D.2. Colocar estados selecionados em quadro separado.
+3. **Implementação e utilidade.** Contratos comuns, estratégias local, centralizada e federada. Tabela V2-C global e IPs mistos, figura das trajetórias benignas e tabela final e figura emparelhada autorizadas da 5D.2. Colocar estados selecionados em quadro separado.
 4. **Integridade e robustez.** Demonstração histórica, conformidade, resultados benignos e casos artificiais. Tabela de conformidade e um exemplo de oráculo. Evitar extrapolação para novas ameaças.
-5. **Privacidade.** Unidade e pressupostos do DP-SGD, riscos de composição e distinção dos indicadores sintéticos. Mediante autorização A, tabela utilidade/orçamento por sigma, diferenças emparelhadas e uma figura de privacidade-utilidade.
+5. **Privacidade.** Unidade e pressupostos do DP-SGD, riscos de composição e distinção dos indicadores sintéticos. Usar a tabela autorizada de utilidade e orçamento por sigma, diferenças emparelhadas e uma figura de privacidade-utilidade.
 6. **Comunicações e validação integrada.** Autenticação, TLS, SecAgg+, quórum, fronteiras e oráculo. Uma figura de latência por bloco e uma tabela integrada com cenários válidos e recusas. Usar vídeo técnico curto da configuração D0 e resultados arquivados para os outros cenários.
 7. **Eficiência e arquitetura IoT.** Tabela de parâmetros, p95 por lote, throughput e RSS, com CPU em nota. Diagrama vetorial Edge/Gateway/Cloud e requisitos de admissão.
 8. **Discussão crítica e conclusões.** Validade por IP, incerteza com três seeds, custos locais, segurança sob hipóteses, acesso restrito, limites da integração e generalização, objetivos cumpridos e implantação futura.

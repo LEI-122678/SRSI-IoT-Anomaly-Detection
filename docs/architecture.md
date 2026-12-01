@@ -238,3 +238,10 @@ Os resultados finais estão congelados e não devem ser utilizados para reajusta
 ---
 
 [← Voltar à documentação](README.md)
+## Evolução após a V2-C
+
+As secções anteriores descrevem a arquitetura histórica de treino. A Fase 1 acrescentou o runner FedAvg com clientes sequenciais, telemetria e validação estrutural das contribuições. A Fase 2 comparou mediana coordenada e média aparada em bancadas próprias. A 3A ligou o treino federado à descida de gradiente estocástica com privacidade diferencial (DP-SGD), contabilização de Rényi (RDP) e um ambiente com aleatoriedade criptograficamente segura. [Fase 1](experiments/phase-1a-baselines.md) · [Fase 2](experiments/phase-2-summary.md) · [Runtime DP](experiments/phase-3a-secure-runtime.md)
+
+A Fase 4 separou a bancada TCP/TLS multiprocesso do benchmark SecAgg+ sobre comunicação entre processos (IPC). Na Fase 5C, um adaptador mTLS 1.3 e Ed25519 transporta mensagens protobuf do mecanismo oficial SecAgg+ do Flower. O servidor valida o envelope público e calcula FedAvg ponderado. Um auditor separado verifica o agregado artificial. A demonstração corre em WSL2 sobre loopback, com vetores sintéticos e faltas programadas. DP-SGD e agregação robusta foram avaliadas em protocolos separados. [Comunicações e SecAgg+](experiments/phase-4-summary.md) · [Protótipo integrado](experiments/phase-5c-integrated-demonstration-results.md)
+
+A Fase 5D.2 compara aprendizagem exclusivamente local, centralizada e federada sobre a mesma validação interna. O benchmark de inferência usa modelos inicializados, vetores artificiais e um computador Windows. A proposta Edge/Gateway/Cloud aplica estes resultados a uma topologia lógica cuja implantação física distribuída ficou por avaliar. [Aprendizagem](experiments/phase-5d2-learning-strategies-evaluation.md) · [Inferência](experiments/phase-5d2-inference-efficiency-evaluation.md) · [Proposta](experiments/final-iot-architecture-proposal.md) · [Diagrama vetorial](experiments/figures/final-iot-architecture.pdf).

@@ -67,3 +67,9 @@ A [matriz final](final-academic-objective-matrix.md) atualiza os objetivos da pr
 ## Divulgação científica · versão 1
 
 A [decisão por saída](final-release-register.md) liga os objetivos da [matriz final](final-academic-objective-matrix.md) aos agregados verificáveis da 3A e 5D.2, com limites de dependência e de audiência.
+
+## Atualização final das fontes académicas
+
+A revisão inicial acima registou as fontes que ainda faltavam nessa data. A auditoria académica posterior teve acesso à proposta institucional original preenchida, à revisão sistemática de 21 estudos, ao relatório teórico de 71 páginas, ao relatório prático anterior e aos critérios oficiais. Estas fontes foram disponibilizadas para a revisão; esta página apenas regista o seu âmbito.
+
+A entrega é a 7 de dezembro de 2026, sem limite formal de páginas. O vídeo dura até 15 minutos e inclui os cinco elementos. Não foi comunicado feedback adicional do professor. A [matriz final dos 24 objetivos](final-academic-objective-matrix.md) incorpora a evidência 5D.2, e o [registo de divulgação](final-release-register.md) fixa as saídas autorizadas.

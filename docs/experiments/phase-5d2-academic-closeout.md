@@ -36,3 +36,7 @@ Este complemento atualiza a interpretação da [matriz académica 5D.1](phase-5d
 
 As duas lacunas experimentais prioritárias ficaram cobertas no âmbito interno e artificial autorizado. A parte prática pode encerrar experimentalmente nesse âmbito, mantendo explícitos os limites de avaliação prospetiva e implantação distribuída. As decisões remanescentes são a aprovação de saídas reais minimizadas e sua audiência, as dependências e retenção, a gestão da visibilidade do GitHub e a seleção editorial para relatório e vídeo. Não está prevista repetição da V2-C reservada nem nova campanha experimental.
 
+
+## Atualização editorial · divulgação v1
+
+As decisões posteriores permitem apresentar os agregados publicados 3A e 5D.2. A06 e B07 ficam sob acesso local e B03 só circula no recorte aprovado. A visibilidade pública foi confirmada como decisão do responsável. [Registo de divulgação](final-release-register.md) · [Matriz final](final-academic-objective-matrix.md).

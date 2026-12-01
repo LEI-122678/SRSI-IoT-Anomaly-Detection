@@ -19,3 +19,7 @@ O responsável pode manter a vertente pública com uma entrega académica autent
 ## Execução autorizada · 1 de dezembro de 2026
 
 O responsável decidiu manter a visibilidade pública e autorizou publicação em `goncalo` dos caminhos revistos e dos agregados v1. O inventário inclui as novas saídas e o registo da decisão. As condições, granularidade e exclusões constam do [registo por saída](final-release-register.md). A edição de `main` e das tags anteriores fica fora desta publicação.
+
+## Estado após o PR #11
+
+O plano acima regista a situação antes da publicação. A tag científica anotada `phase-5-final-evaluation-v1` aponta para `31baff64f2768252343e1869b5c5b2bec86328ae`. O merge de `main` em `goncalo` produziu `81947a7ba67b418d9e9764911ccbf3e210d628c4`. O PR #11 integrou a avaliação em `main` a 1 de dezembro de 2026, no commit `e78023e384f3b7fd721b281f900a88900e4c819f`. O repositório continua público e `main` é a branch predefinida. A revisão documental parte da árvore publicada, mantendo a tag experimental congelada. [PR integrado](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/pull/11).

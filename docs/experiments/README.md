@@ -1,79 +1,22 @@
 # Experiências SRSI
 
-[← Documentação](../README.md) · [Metodologia](../methodology.md) · [Resultados](../results/README.md)
+[Documentação](../README.md) · [Metodologia](../methodology.md) · [Resultados](../results/README.md)
 
-O projeto contém vários estudos exploratórios, além de dois protocolos relevantes para a comparação centralizada/federada.
+| Fase | Objetivo | Tipo de evidência | Documento principal | Resultado publicado |
+| --- | --- | --- | --- | --- |
+| V2-B | Explorar separação temporal | Real | [Protocolo](v2b.md) | [Resumo](../../results/tables/v2b_test_summary.csv) |
+| V2-C | Avaliar separação por IP | Real, avaliação reservada histórica | [Protocolo](v2c.md) | [Global](../../results/tables/v2c_final_evaluation_summary.csv) · [IPs mistos](../../results/tables/v2c_final_mixed_ips_summary.csv) |
+| 1A | Fixar referências FedAvg | Real, validação interna | [Referências](phase-1a-baselines.md) | [Matriz benigna](../../results/security/baseline-matrix-v1/README.md) |
+| 1B | Rever robustez e validar contribuições | Comparação histórica e conformidade sintética | [Síntese](phase-1b-summary.md) | [Leitura da bateria 1B.2](../results/integrity-1b2-readme-utf8.md) |
+| 2A–2C | Comparar agregadores | Matemática, real benigna e sintética | [Síntese](phase-2-summary.md) | [Utilidade](../../results/security/utility-phase-2b-v1/README.md) · [Sensibilidade](../../results/security/robustness-phase-2c-v1/README.md) |
+| 3A–3C | Medir privacidade e exposição | Matriz DP real e indicadores artificiais | [Síntese](phase-3-summary.md) | [Grupo A](../../results/security/phase-3a-academic-v1/README.md) · [3B](phase-3b-membership-privacy-evaluation.md) · [3C](phase-3c-reconstruction-privacy-evaluation.md) |
+| 4A–4B | Validar comunicações e SecAgg+ | Conformidade e benchmarks artificiais | [Síntese](phase-4-summary.md) | [Matriz WSL2](../../results/security/communication-phase-4a2r2-wsl-v1/README.md) · [SecAgg+](../../results/security/secagg-phase-4b2-v1/README.md) |
+| 5A | Consolidar a evidência | Inventário e comparabilidade | [Consolidação](phase-5a-global-evidence-consolidation.md) | [Inventário](../../results/security/phase-5a-evidence-v1/README.md) |
+| 5B | Diagnosticar latência | Benchmark sintético | [Relatório](phase-5b-latency-diagnosis-results.md) | [Contrastes TLS](../../results/security/phase-5b-latency-v1/size-pair-summary-2.csv) |
+| 5C | Validar a integração experimental | Protótipo multiprocesso e oráculo sintético | [Relatório](phase-5c-integrated-demonstration-results.md) | [Resumo de sessões](../../results/security/phase-5c-secagg-v1/summary.csv) |
+| 5D.1 | Auditar objetivos e lacunas | Rastreabilidade académica | [Auditoria original](phase-5d-academic-objective-audit.md) | [Matriz final](final-academic-objective-matrix.md) |
+| 5D.2 | Comparar três estratégias e medir inferência | Validação interna real e benchmark artificial | [Aprendizagem](phase-5d2-learning-strategies-evaluation.md) · [Inferência](phase-5d2-inference-efficiency-evaluation.md) | [Grupo B](../../results/security/phase-5d2-learning-academic-v1/README.md) · [Benchmark](../../results/security/phase-5d2-inference-v1/summary.csv) |
 
-## V2-B — Divisão temporal
+## Encerramento
 
-[Documentação da experiência V2-B](v2b.md)
-
-As janelas são separadas por datas de treino, validação e teste. O desenho permite observar comportamento em dias distintos, mas **não isola IPs de origem**: parte dos IPs da validação também ocorre no treino. Por isso, valores elevados de F1 nessa validação não demonstram generalização para dispositivos/IPs novos.
-
-## V2-C — Separação por IP de origem
-
-[Documentação da experiência V2-C](v2c.md)
-
-A validação interna utiliza IPs diferentes dos do treino interno. Depois de congeladas as durações, os modelos finais são treinados com 37 IPs e avaliados uma única vez em três IPs reservados.
-
-**Nota:** os três IPs reservados foram escolhidos deliberadamente após análise das distribuições; não são uma amostra aleatória. IP de origem não é necessariamente um dispositivo físico.
-
-## Experiência complementar — Segurança do treino federado
-
-[Documentação da demonstração Flower e do ataque de model poisoning](../federated-security-demo.md)
-
-Foi executada uma experiência complementar com uma
-arquitetura GRU, cinco clientes lógicos e 20 rondas
-federadas através de Flower/FedAvg.
-
-Foram comparados dois cenários:
-
-- **Benigno:** cinco clientes enviam atualizações legítimas.
-- **Adversarial:** o cliente 4 adultera as atualizações
-  dos parâmetros, aplicando um fator de -10.
-
-A experiência permite analisar o impacto de um cliente
-malicioso na aprendizagem federada, sem implementar
-mecanismos de defesa.
-
-Foram utilizadas 15 951 janelas de treino interno e
-5 060 janelas de validação interna.
-
-Os três IPs reservados para a avaliação final V2-C
-não foram utilizados. Por isso, esta experiência
-não altera os 18 resultados finais V2-C.
-
-## Infraestrutura experimental de segurança — Fase 1A
-
-O [protocolo da Fase 1A](security-protocol.md) usa exclusivamente o treino e a validação internos da V2-C. O runner benigno executa os cinco clientes em sequência com agregação Flower in-process. Esta execução tem resultados próprios em `results/security/`, separados da V2-C Final e da demonstração histórica Flower/Ray. A telemetria mede bytes dos tensores serializados. O tráfego real de rede exige uma medição no transporte.
-
-## Fase 1B — Comparação emparelhada e integridade
-
-O [encerramento científico](phase-1b-summary.md) reúne a reprodução GRU seed 42, o controlo de atrasos programados e a bateria sintética de validação das contribuições. Os resultados da Fase 1A continuam a ser as referências benignas.
-
-## Fase 2 — Agregação robusta
-
-- [Síntese científica](phase-2-summary.md)
-- [Fase 2A · Correção matemática](phase-2a-aggregation-validation.md)
-- [Fase 2B · Utilidade benigna](phase-2b-aggregation-utility.md)
-- [Fase 2C · Sensibilidade sintética](phase-2c-aggregation-robustness.md)
-
-## Leitura recomendada
-
-Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C](v2c.md) e termina em [comparação centralizada/federada](../results/centralized-vs-federated.md) e [limitações](../results/limitations.md).
-
-## Fase 3 · Privacidade
-
-- [Síntese científica](phase-3-summary.md)
-- [Fase 3A · Protocolo DP](phase-3a-privacy-protocol.md) · [Ambiente seguro](phase-3a-secure-runtime.md) · [Matriz e composição](phase-3a2b-privacy-utility.md)
-- [Fase 3B · Indicadores de pertença](phase-3b-membership-privacy-evaluation.md)
-- [Fase 3C · Padrões artificiais conhecidos](phase-3c-reconstruction-privacy-evaluation.md)
-- [Proposta de divulgação académica](phase-3a-academic-release-plan.md)
-
-## Fase 4 · Comunicações e agregação segura
-
-- [Síntese científica](phase-4-summary.md) · [Compatibilidade das defesas](security-mechanism-compatibility.md)
-- [Conformidade 4A.1](phase-4a1-communication-validation.md) · [Comunicação multiprocesso e matriz Windows parcial](phase-4a2-multiprocess-communication-evaluation.md)
-- [Diagnóstico e recuperação](phase-4a2r-communication-recovery.md) · [Estabilidade e matriz WSL2 definitiva](phase-4a2r2-communication-stability.md)
-- [Conformidade SecAgg+](phase-4b1-secure-aggregation-validation.md) · [Comparação FedAvg e SecAgg+](phase-4b2-secure-aggregation-evaluation.md)
-- [Proposta da Fase 5](phase-5-evaluation-plan.md)
+A [síntese da Fase 5](phase-5-summary.md), a [síntese experimental final](final-experimental-summary.md) e o [inventário definitivo](final-evidence-index.md) orientam a leitura dos resultados. A [divulgação v1](final-release-register.md) indica as saídas publicadas e as que permanecem restritas. Os [planos da Fase 5](phase-5-evaluation-plan.md), [5B](phase-5b-latency-diagnosis-plan.md), [5C](phase-5c-integrated-demonstration-plan.md) e [5D.2](phase-5d2-minimal-evaluation-plan.md) registam as decisões antes da execução.
