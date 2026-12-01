@@ -18,12 +18,12 @@ OUTPUT_DIR = (
     / "ton_iot_v2" / "ip_generalization" / "federated_internal"
 )
 
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 NUM_CLIENTS = 5
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     metadata = pd.read_csv(
         DATA_DIR / "internal_train_metadata.csv"
     )

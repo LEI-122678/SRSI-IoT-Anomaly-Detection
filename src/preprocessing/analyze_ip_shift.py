@@ -10,12 +10,12 @@ INPUT_FILE = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 CUTOFF = pd.Timestamp("2019-04-23T14:00:00Z")
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     df["datetime"] = pd.to_datetime(

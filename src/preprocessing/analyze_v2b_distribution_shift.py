@@ -1,7 +1,6 @@
 
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 
@@ -13,7 +12,6 @@ INPUT_FILE = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 FEATURES = [
     "connections",
@@ -34,6 +32,7 @@ def get_split(date):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     required = [

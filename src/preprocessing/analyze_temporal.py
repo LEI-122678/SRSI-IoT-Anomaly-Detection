@@ -12,10 +12,10 @@ DATA_PATH = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "figures"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     print("A analisar distribuição temporal...")
 
     chunks = []

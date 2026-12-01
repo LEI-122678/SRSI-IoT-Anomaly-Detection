@@ -18,7 +18,6 @@ OUTPUT_DIR = (
     ROOT / "data" / "processed"
     / "ton_iot_v2" / "temporal_generalization"
 )
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 WINDOW_SIZE = 5
 
@@ -116,6 +115,7 @@ def create_windows(df, scaler):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     required = (

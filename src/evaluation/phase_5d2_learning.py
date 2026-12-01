@@ -16,6 +16,7 @@ from torch import nn
 from torch.utils.data import DataLoader, TensorDataset
 
 from src.evaluation import phase_5d2_design as d
+from src.evaluation.private_output import validate_empty_private_output
 from src.federated.experiment_data import load_development_data
 from src.federated.local_training import seeded_local_randomness
 from src.federated.run_experiment import evaluate
@@ -186,8 +187,12 @@ def train_case(data,c,case,target,expected_initial):
     return report
 
 def run(root):
-    if os.name!="nt" or not root.is_dir() or any(root.iterdir()):
-        raise ValueError("An existing empty restricted Windows directory is required")
+    if os.name != "nt":
+        raise ValueError("O protocolo histórico requer Windows")
+    root = validate_empty_private_output(root, d.ROOT)
+    reservation = root / ".phase-5d2-in-progress"
+    # Exclusive creation prevents two valid callers from reusing the same directory.
+    reservation.touch(exist_ok=False)
     c = d.protocol()
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
@@ -217,6 +222,7 @@ def run(root):
         print(f"Aprendizagem autorizada: {index}/54" + (" (piloto válido)" if index<=2 else ""),flush=True)
     reconcile_data(load_development_data(d.ROOT),d.read(MATRIX/"baseline_manifest.json"),c)
     d.write(root/"complete.json",dict(local=45,central=9,reused_fedavg=9,pilots_included=2,reserved_ip_count_used=0))
+    reservation.unlink()
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

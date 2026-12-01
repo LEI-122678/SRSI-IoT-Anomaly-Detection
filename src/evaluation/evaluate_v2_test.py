@@ -29,7 +29,6 @@ DATA_DIR = (
 
 MODEL_DIR = ROOT / "results" / "models" / "v2b"
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 SEEDS = [42, 123, 2026]
 BATCH_SIZE = 128
@@ -133,6 +132,7 @@ def load_network(name, seed):
 
 def main():
     torch.set_num_threads(1)
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     X_train, y_train = load_split("train")
     X_test, y_test = load_split("test")

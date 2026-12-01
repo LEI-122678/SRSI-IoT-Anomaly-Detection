@@ -8,6 +8,7 @@ import pytest
 
 from src.evaluation import phase_5b_latency as lab
 from src.evaluation import phase_5b_analysis as analysis
+from src.evaluation.historical_integrity import PHASE_5A_POLICY, phase_5a_artifact
 
 C = json.loads(lab.CONFIG.read_bytes())
 OUT = lab.ROOT / "results/security/phase-5b-latency-v1"
@@ -19,7 +20,9 @@ def verify_artifacts(read, path):
         assert lab.sha256(read(f"{path}/{name}")).hexdigest() == value, name
 
 def test_full_byte_hashes_of_phase5a_local_artifacts_and_raw_zip(tmp_path):
-    verify_artifacts(lambda name: (lab.ROOT / name).read_bytes(), PHASE5A)
+    aliases = json.loads((lab.ROOT / PHASE_5A_POLICY).read_bytes())["canonical_artifacts"]
+    read = lambda name: phase_5a_artifact(lab.ROOT, name.removeprefix(PHASE5A + "/"), aliases)
+    verify_artifacts(read, PHASE5A)
     review = os.environ.get("SRSI_PHASE5A_REVIEW_ZIP")
     if review:
         with zipfile.ZipFile(review) as archive:
@@ -27,9 +30,9 @@ def test_full_byte_hashes_of_phase5a_local_artifacts_and_raw_zip(tmp_path):
     stored = lab.ROOT / PHASE5A
     buffer = io.BytesIO()
     with zipfile.ZipFile(buffer, "w") as archive:
-        for path in stored.iterdir():
-            if path.is_file():
-                archive.write(path, f"{PHASE5A}/{path.name}")
+        manifest = json.loads((stored / "manifest.json").read_bytes())
+        for name in sorted(set(manifest["artifacts_sha256"]) | {"manifest.json"}):
+            archive.writestr(f"{PHASE5A}/{name}", read(f"{PHASE5A}/{name}"))
     with zipfile.ZipFile(buffer) as archive:
         verify_artifacts(archive.read, PHASE5A)
         name = f"{PHASE5A}/README.md"

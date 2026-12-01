@@ -100,7 +100,10 @@ def test_rejects_invalid_plan_and_unprotected_output(tmp_path):
     plan, slots, validation=fixture()
     with pytest.raises(ValueError):
         replace(plan,steps_per_round=plan.steps_per_round+1)
-    target=tmp_path/"not-allowed"
+    insecure = tmp_path / "insecure"
+    insecure.mkdir()
+    insecure.chmod(0o755)
+    target = insecure / "not-allowed"
     with pytest.raises(ValueError,match="owner-only"):
         pilot.run(plan,slots,validation,target,private=True,scope="v2c_internal")
     assert not target.exists()

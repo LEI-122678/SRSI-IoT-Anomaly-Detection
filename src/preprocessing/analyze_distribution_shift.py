@@ -11,7 +11,6 @@ INPUT_FILE = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 FEATURES = [
     "connections",
@@ -28,6 +27,7 @@ CUTOFF = pd.Timestamp(
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     df["datetime"] = pd.to_datetime(

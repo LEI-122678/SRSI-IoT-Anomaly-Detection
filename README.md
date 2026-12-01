@@ -13,6 +13,8 @@ A demonstração integrada usa mTLS, Ed25519, validação pública de envelopes,
 
 ## Documentação e artefactos
 
+A [versão científica congelada](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/tree/phase-5-final-evaluation-v1) identifica o código das experiências originais. A manutenção 5E verifica a proveniência sem atribuir resultados anteriores ao código revisto. [Guia de manutenção e evidência](docs/maintenance-5e.md).
+
 [Documentação geral](docs/README.md) · [Síntese experimental](docs/experiments/final-experimental-summary.md) · [24 objetivos](docs/experiments/final-academic-objective-matrix.md) · [Inventário experimental](docs/experiments/final-evidence-index.md) · [Limitações](docs/results/limitations.md)
 
 [Grupo A · DP](results/security/phase-3a-academic-v1/README.md) · [Grupo B · Aprendizagem](results/security/phase-5d2-learning-academic-v1/README.md) · [Demonstração](docs/experiments/phase-5c-demonstration-README.md) · [Proposta IoT](docs/experiments/final-iot-architecture-proposal.md) · [Registo de divulgação](docs/experiments/final-release-register.md)
@@ -25,12 +27,12 @@ A versão experimental foi Python 3.14.3. Executar na raiz do repositório.
 
 ```powershell
 py -3.14 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt cryptography==50.0.2
+.\.venv\Scripts\python.exe -m pip install -r requirements-windows.txt
 .\.venv\Scripts\python.exe -m pip check
-.\.venv\Scripts\python.exe -B -m pytest -q -p no:cacheprovider tests/test_phase_5a_consolidation.py tests/test_phase_5d1_review.py tests/test_phase_5d2_evaluation.py
+.\.venv\Scripts\python.exe -B -m pytest -q -p no:cacheprovider -m "public and fast"
 ```
 
-A seleção verifica artefactos públicos e inclui testes que ignoram condicionalmente arquivos privados ou uma extração de revisão. A suite 5B também pode verificar o ZIP histórico da Fase 5A quando fornecido. A reprodução sobre dados originais e a verificação de checkpoints excluídos requerem acesso local autorizado. [Matriz de execução](docs/reproducibility.md)
+A seleção rápida usa fixtures e artefactos públicos. Os testes privados e os dos ZIP históricos têm seleções próprias. A suite 5B também pode verificar o ZIP histórico da Fase 5A quando fornecido. A reprodução sobre dados originais e a verificação de checkpoints excluídos requerem acesso local autorizado. [Matriz de execução](docs/reproducibility.md)
 
 ## WSL2 · demonstração sintética
 
@@ -39,7 +41,7 @@ Criar um ambiente nativo com Python 3.12. O runtime seguro de DP é separado.
 ```bash
 python3.12 -m venv ~/.venvs/srsi-comm
 source ~/.venvs/srsi-comm/bin/activate
-python -m pip install flwr==1.44.0 numpy==2.5.5 cryptography==50.0.2 pytest==9.2.0
+python -m pip install -r requirements-communication.txt
 python -m pip check
 python -B -m pytest -q -p no:cacheprovider tests/test_phase_5c_integrated.py
 unset SSLKEYLOGFILE

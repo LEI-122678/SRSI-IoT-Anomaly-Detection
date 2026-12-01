@@ -29,7 +29,7 @@ A matriz atualiza os 24 objetivos da [auditoria da proposta original](phase-5d-a
 | Divulgar métricas reais restritas para avaliação académica | Dependente de autorização de divulgação | Dois grupos de saídas com proveniência e riscos próprios. |
 | Repositório privado previsto na proposta | Parcialmente cumprido | O repositório está público. A decisão de acesso cabe ao responsável. |
 
-A fase reservada histórica sustenta a discussão de generalização, com a composição por IP explicitada. O benchmark de recursos, o protótipo local e a proposta IoT correspondem a três fronteiras de evidência. [Síntese e fontes](final-experimental-summary.md) · [Divulgação](final-academic-release-decision.md) · [Visibilidade](final-github-publication-plan.md).
+A fase reservada histórica sustenta a discussão de generalização, com a composição por IP explicitada. O benchmark de recursos, o protótipo local e a proposta IoT correspondem a três fronteiras de evidência. [Síntese e fontes](final-experimental-summary.md) · [Divulgação](final-academic-release-decision.md) · [Visibilidade](https://github.com/LEI-122678/SRSI-IoT-Anomaly-Detection/blob/3376ff8cf45665b7b25160c476416df2aa978bf1/docs/experiments/final-github-publication-plan.md).
 
 ## Atualização de divulgação
 

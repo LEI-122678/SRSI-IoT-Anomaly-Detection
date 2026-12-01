@@ -1,6 +1,5 @@
 
 from pathlib import Path
-import shutil
 
 import numpy as np
 import pandas as pd
@@ -9,7 +8,6 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT / "data" / "raw" / "ton_iot"
 OUTPUT_DIR = ROOT / "data" / "processed" / "ton_iot_v2"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 PARTIAL_FILE = OUTPUT_DIR / "_minute_partials.csv"
 OUTPUT_FILE = OUTPUT_DIR / "minute_features.csv"
@@ -151,6 +149,7 @@ def process_chunk(chunk):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     if PARTIAL_FILE.exists():
         PARTIAL_FILE.unlink()
 

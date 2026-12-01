@@ -34,7 +34,6 @@ PARTITION_DIR = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "federated" / "v2b"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 NUM_CLIENTS = 5
 ROUNDS = 20
@@ -220,6 +219,7 @@ def evaluate(model, X, y):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     set_seed(SEED)
 
     X_train, y_train = load_data("train")

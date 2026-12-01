@@ -1,4 +1,5 @@
 
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -6,6 +7,7 @@ import pandas as pd
 import torch
 
 from src.models.gru import GRUClassifier
+from src.evaluation.checkpoints import load_model_checkpoint
 from src.federated.train_fedavg_gru import evaluate
 
 
@@ -59,23 +61,7 @@ def build_model():
 
 
 def load_checkpoint(path):
-    if not path.exists():
-        raise FileNotFoundError(
-            f"Checkpoint não encontrado: {path}"
-        )
-
-    checkpoint = torch.load(
-        path,
-        map_location="cpu",
-        weights_only=False
-    )
-
-    if "model_state_dict" not in checkpoint:
-        raise KeyError(
-            f"Checkpoint sem model_state_dict: {path}"
-        )
-
-    return checkpoint
+    return load_model_checkpoint(path, build_model())
 
 
 def evaluate_checkpoint(path, X_val, y_val):
@@ -101,6 +87,14 @@ def evaluate_checkpoint(path, X_val, y_val):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Compara checkpoints históricos V2-B")
+    parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR)
+    args = parser.parse_args()
+    detail_path = args.output_dir / "v2b_gru_centralized_vs_federated.csv"
+    summary_path = args.output_dir / "v2b_gru_centralized_vs_federated_summary.csv"
+    if detail_path.exists() or summary_path.exists():
+        raise FileExistsError("Use --output-dir para guardar a comparação sem substituir tabelas existentes")
+
     torch.set_num_threads(1)
 
     X_val, y_val = load_validation()
@@ -170,30 +164,9 @@ def main():
 
     summary = summary.reset_index()
 
-    OUTPUT_DIR.mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    detail_path = (
-        OUTPUT_DIR
-        / "v2b_gru_centralized_vs_federated.csv"
-    )
-
-    summary_path = (
-        OUTPUT_DIR
-        / "v2b_gru_centralized_vs_federated_summary.csv"
-    )
-
-    df.to_csv(
-        detail_path,
-        index=False
-    )
-
-    summary.to_csv(
-        summary_path,
-        index=False
-    )
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    df.to_csv(detail_path, index=False, mode="x")
+    summary.to_csv(summary_path, index=False, mode="x")
 
     print("\n=== MÉDIA ± DESVIO-PADRÃO ===")
 

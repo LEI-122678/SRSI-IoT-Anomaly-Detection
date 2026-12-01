@@ -2,6 +2,8 @@
 
 [← Índice da documentação](README.md) · [Metodologia](methodology.md)
 
+Os comandos de instalação e as suites da manutenção estão no [guia 5E](maintenance-5e.md). Os passos históricos abaixo referem-se ao código e aos artefactos congelados.
+
 ## Ambiente histórico
 
 Os módulos Python devem ser executados a partir da raiz do repositório com um ambiente virtual e as dependências de `requirements.txt` instaladas.

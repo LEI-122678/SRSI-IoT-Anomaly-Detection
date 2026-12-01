@@ -156,7 +156,6 @@ activemq-data/
 .venv
 venv/
 env/
-venv/
 ENV/
 env.bak/
 venv.bak/
@@ -224,11 +223,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Datasets
-data/raw/*
-data/processed/*
-!data/raw/.gitkeep
-!data/processed/.gitkeep
 
 # Modelos treinados
 *.pt
@@ -242,3 +236,32 @@ data/processed/*
 # Datasets
 data/raw/
 data/processed/
+# Local restricted inputs, artefacts and credentials.
+*.npy
+*.npz
+*.pt2
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
+*.pem
+*.key
+*.pfx
+*.p12
+*.keylog
+.env.*
+!.env.example
+credentials.local.*
+secrets.local.*
+*.local.json
+*.local.toml
+/restricted/
+/private-runs/
+/artifacts-private/
+.venv-*/
+*.tmp
+*.pending
+*SRSI*Review.zip
+*SRSI*Evidence.zip
+*SRSI*Candidate.zip
+SRSI_Auditoria_*.zip

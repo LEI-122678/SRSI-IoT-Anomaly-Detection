@@ -6,7 +6,6 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT / "data" / "raw" / "ton_iot"
 OUT_DIR = ROOT / "data" / "processed" / "temporal_scanning"
 
-OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 CHUNK_SIZE = 100_000
 
@@ -55,6 +54,7 @@ def aggregate(df):
 
 
 def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     files = sorted(
         RAW_DIR.glob("Network_dataset_*.csv"),
         key=lambda p: int(p.stem.split("_")[-1])

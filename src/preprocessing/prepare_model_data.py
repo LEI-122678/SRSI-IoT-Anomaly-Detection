@@ -18,7 +18,6 @@ OUTPUT_DIR = (
     / "temporal_scanning" / "model_data"
 )
 
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 WINDOW_SIZE = 5
 STRIDE = 1
@@ -87,6 +86,7 @@ def create_windows(df):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     required = {"src_ip", "minute", "label", *FEATURES}

@@ -10,7 +10,6 @@ INPUT_FILE = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 ATTACK_TYPES = [
     "scanning", "dos", "ddos", "injection",
@@ -22,6 +21,7 @@ WINDOW_SIZE = 5
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(INPUT_FILE)
 
     df = df.sort_values(

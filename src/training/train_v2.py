@@ -30,7 +30,6 @@ DATA_DIR = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "models" / "v2b"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 MODEL_CLASSES = {
     "lstm": LSTMClassifier,
@@ -330,6 +329,7 @@ def train_model(name, seed, device):
 
 
 def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     parser = argparse.ArgumentParser()
 
     parser.add_argument(

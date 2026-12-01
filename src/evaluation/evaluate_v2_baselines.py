@@ -21,7 +21,6 @@ DATA_DIR = (
 )
 
 OUTPUT_DIR = ROOT / "results" / "tables"
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def load_split(name):
@@ -71,6 +70,7 @@ def train_baseline(name, X_train, y_train, X_val, y_val):
 
 def main():
     X_train, y_train = load_split("train")
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     X_val, y_val = load_split("validation")
 
     print("=== BASELINES V2-B ===")
