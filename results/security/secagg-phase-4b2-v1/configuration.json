@@ -1,0 +1,70 @@
+{
+  "protocol": "phase-4b2-secagg-matrix-v1",
+  "flower": "1.44.0",
+  "models": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "methods": [
+    "fedavg",
+    "secaggplus"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "order_seed": 6029,
+  "pilot": {
+    "architecture": "gru",
+    "seed": 3079
+  },
+  "availability": {
+    "D0": {
+      "stage": "none",
+      "drop": []
+    },
+    "D1": {
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    "D2": {
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ]
+    }
+  },
+  "numeric": {
+    "shares": 5,
+    "threshold": 3,
+    "max_weight": 32,
+    "clipping_range": 1,
+    "quantization_range": 65536,
+    "modulus_range": 4294967296,
+    "timeout_seconds": 12,
+    "weights": [
+      8,
+      12,
+      16,
+      20,
+      24
+    ]
+  },
+  "threads": 1,
+  "rss_sample_seconds": 0.01,
+  "complement": {
+    "seed": 3907,
+    "refusal_unavailable": [
+      3,
+      4,
+      5
+    ],
+    "clipping_profile": "clipping"
+  }
+}

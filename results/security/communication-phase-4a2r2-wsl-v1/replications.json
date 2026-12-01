@@ -1,0 +1,2162 @@
+[
+  {
+    "architecture": "gru",
+    "mode": "C0",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 1,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.943751499991265,
+    "latency_p95_ms": 3.5469000999917455,
+    "stage_median_us": {
+      "tensor_preparation": 146.79899999237023,
+      "serialization": 52.921999994737234,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 63.14000000173792,
+      "tls_handshake": 0.0,
+      "sending": 10.546000005717815,
+      "awaiting_response": 2858.5720000009474,
+      "latency": 2943.751499991265,
+      "receiving": 1108.1179999976598,
+      "verification": 0.0,
+      "deserialization": 166.96950000039124,
+      "structural_validation": 199.0844999966157,
+      "acceptance": 654.2854999906922,
+      "response": 34.70699999752469,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 16048.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1604845,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.9821533419999895,
+      "total": 1.619919551999999,
+      "active": 0.06985856999999385,
+      "measured_rounds": 0.14758868199999142
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1431.4635985249743,
+        "rounds": 286.29271970499485,
+        "logical_bytes": 22176234.0683489,
+        "flow_bytes": 22974203.451346647
+      },
+      "measured_rounds": {
+        "contributions": 677.5587304181347,
+        "rounds": 135.51174608362695,
+        "logical_bytes": 10496739.851637743,
+        "flow_bytes": 10874444.965909332
+      },
+      "session_total": {
+        "contributions": 61.73146060033484,
+        "rounds": 12.346292120066968,
+        "logical_bytes": 956343.7876203874,
+        "flow_bytes": 990755.990332044
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 248.95703125,
+      "client-0": 48.2578125,
+      "client-1": 48.1015625,
+      "client-2": 48.26171875,
+      "client-3": 48.2578125,
+      "client-4": 48.42578125
+    },
+    "peak_simultaneous_rss_mib": 490.125
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C0",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 2,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.843153000000598,
+    "latency_p95_ms": 3.648091350012095,
+    "stage_median_us": {
+      "tensor_preparation": 134.9495000084744,
+      "serialization": 49.502999999617714,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 58.60000000268428,
+      "tls_handshake": 0.0,
+      "sending": 10.498999998276304,
+      "awaiting_response": 2769.74349999648,
+      "latency": 2843.153000000598,
+      "receiving": 1070.3120000030708,
+      "verification": 0.0,
+      "deserialization": 138.92449999275414,
+      "structural_validation": 190.5079999957593,
+      "acceptance": 620.2409999929159,
+      "response": 34.43000000658003,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 21177.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2117745,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8877741350000008,
+      "total": 1.4353419299999928,
+      "active": 0.06811531299999274,
+      "measured_rounds": 0.1384655019999883
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1468.0986638057534,
+        "rounds": 293.61973276115066,
+        "logical_bytes": 30260449.658364188,
+        "flow_bytes": 31092054.146476958
+      },
+      "measured_rounds": {
+        "contributions": 722.2015488017257,
+        "rounds": 144.44030976034514,
+        "logical_bytes": 14886018.323901169,
+        "flow_bytes": 15295109.391219907
+      },
+      "session_total": {
+        "contributions": 69.66981031481502,
+        "rounds": 13.933962062963005,
+        "logical_bytes": 1436034.1302089673,
+        "flow_bytes": 1475498.5942617944
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 249.609375,
+      "client-0": 48.26171875,
+      "client-1": 48.26171875,
+      "client-2": 48.41796875,
+      "client-3": 48.26171875,
+      "client-4": 48.26171875
+    },
+    "peak_simultaneous_rss_mib": 490.97265625
+  },
+  {
+    "architecture": "gru",
+    "mode": "C1",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 3,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 50.46914399999736,
+    "latency_p95_ms": 53.61569124999761,
+    "stage_median_us": {
+      "tensor_preparation": 265.81499999878133,
+      "serialization": 90.88250000388598,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 80.63250000134303,
+      "tls_handshake": 2341.3459999943598,
+      "sending": 18.46100000335582,
+      "awaiting_response": 47541.83099998954,
+      "latency": 50469.14399999736,
+      "receiving": 43076.969499999504,
+      "verification": 0.0,
+      "deserialization": 102.16949999630742,
+      "structural_validation": 801.7539999940482,
+      "acceptance": 1804.574499992384,
+      "response": 124.55899999253006,
+      "server_handshake": 2439.9680000044555
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 17424.11,
+      "client_rx": 1380.91
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1742411,
+      "client_rx": 138091
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.9219207689999962,
+      "total": 2.588691796000006,
+      "active": 1.0596584320000204,
+      "measured_rounds": 1.159080160000002
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 94.37003187079634,
+        "rounds": 18.87400637415927,
+        "logical_bytes": 1461980.5337423768,
+        "flow_bytes": 1774630.3367309626
+      },
+      "measured_rounds": {
+        "contributions": 86.275309897462,
+        "rounds": 17.255061979492396,
+        "logical_bytes": 1336577.1009314812,
+        "flow_bytes": 1622408.9281279705
+      },
+      "session_total": {
+        "contributions": 38.6295503213314,
+        "rounds": 7.72591006426628,
+        "logical_bytes": 598448.993578066,
+        "flow_bytes": 726429.4663836434
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.17578125,
+      "client-0": 51.703125,
+      "client-1": 51.703125,
+      "client-2": 51.546875,
+      "client-3": 51.859375,
+      "client-4": 51.69921875
+    },
+    "peak_simultaneous_rss_mib": 511.47265625
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C1",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 4,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 6.113507000002016,
+    "latency_p95_ms": 7.492299949995385,
+    "stage_median_us": {
+      "tensor_preparation": 215.95099999416334,
+      "serialization": 69.48349999902348,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 69.30649999503657,
+      "tls_handshake": 1955.3174999984435,
+      "sending": 43.12800000150219,
+      "awaiting_response": 3931.4199999935795,
+      "latency": 6113.507000002017,
+      "receiving": 722.812999995881,
+      "verification": 0.0,
+      "deserialization": 222.58850000156372,
+      "structural_validation": 452.8119999989144,
+      "acceptance": 1233.237500002815,
+      "response": 85.43399999894064,
+      "server_handshake": 2468.7360000044123
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 39083.15,
+      "client_rx": 1379.96
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3908315,
+      "client_rx": 137996
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.9045714040000092,
+      "total": 1.6475468530000086,
+      "active": 0.14756462399996906,
+      "measured_rounds": 0.3201316939999259
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 677.6691952945373,
+        "rounds": 135.53383905890746,
+        "logical_bytes": 24463857.9501328,
+        "flow_bytes": 27420603.192814346
+      },
+      "measured_rounds": {
+        "contributions": 312.37144548400494,
+        "rounds": 62.47428909680098,
+        "logical_bytes": 11276609.181972578,
+        "flow_bytes": 12639520.159478294
+      },
+      "session_total": {
+        "contributions": 60.696301181305145,
+        "rounds": 12.13926023626103,
+        "logical_bytes": 2191136.472645116,
+        "flow_bytes": 2455961.1112922803
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.609375,
+      "client-0": 52.01171875,
+      "client-1": 51.8515625,
+      "client-2": 51.85546875,
+      "client-3": 52.01171875,
+      "client-4": 51.859375
+    },
+    "peak_simultaneous_rss_mib": 513.953125
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C1",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 5,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 51.14416549999845,
+    "latency_p95_ms": 56.24608475000912,
+    "stage_median_us": {
+      "tensor_preparation": 259.599999992588,
+      "serialization": 90.92699999513343,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 79.45499999806316,
+      "tls_handshake": 2054.409999999507,
+      "sending": 21.678500012001223,
+      "awaiting_response": 48831.763500004396,
+      "latency": 51144.16549999845,
+      "receiving": 44141.73899999696,
+      "verification": 0.0,
+      "deserialization": 132.73749999598294,
+      "structural_validation": 760.723999995605,
+      "acceptance": 2009.893000000318,
+      "response": 114.07099999871662,
+      "server_handshake": 2439.9900000062757
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 22573.31,
+      "client_rx": 1378.94
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2257331,
+      "client_rx": 137894
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.932816822999996,
+      "total": 2.6382176540000017,
+      "active": 1.069061885000039,
+      "measured_rounds": 1.171676667000014
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 93.53995442461813,
+        "rounds": 18.707990884923625,
+        "logical_bytes": 1928045.5406002288,
+        "flow_bytes": 2240492.3733670595
+      },
+      "measured_rounds": {
+        "contributions": 85.3477779463187,
+        "rounds": 17.06955558926374,
+        "logical_bytes": 1759188.399029521,
+        "flow_bytes": 2044271.314314712
+      },
+      "session_total": {
+        "contributions": 37.90437830191244,
+        "rounds": 7.580875660382487,
+        "logical_bytes": 781285.0455590192,
+        "flow_bytes": 907895.1451819822
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.53125,
+      "client-0": 51.54296875,
+      "client-1": 51.703125,
+      "client-2": 51.85546875,
+      "client-3": 51.859375,
+      "client-4": 51.69921875
+    },
+    "peak_simultaneous_rss_mib": 512.05078125
+  },
+  {
+    "architecture": "gru",
+    "mode": "C2",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 6,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 51.63662900000077,
+    "latency_p95_ms": 54.393137400003866,
+    "stage_median_us": {
+      "tensor_preparation": 237.28750000628906,
+      "serialization": 114.40100000470466,
+      "signature": 73.45299999172994,
+      "digest_generation": 22.02849999832779,
+      "tcp": 73.81149999474701,
+      "tls_handshake": 1994.708499999831,
+      "sending": 18.346500006316546,
+      "awaiting_response": 49102.58049999783,
+      "latency": 51636.629000000765,
+      "receiving": 43459.77349999686,
+      "verification": 1002.5544999976432,
+      "deserialization": 157.48600000620172,
+      "structural_validation": 679.4479999996383,
+      "acceptance": 1899.4010000028538,
+      "response": 127.29049999649078,
+      "server_handshake": 2410.782499993047
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16267.45,
+      "client_tx": 17642.46,
+      "client_rx": 1380.12
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1626745,
+      "client_tx": 1764246,
+      "client_rx": 138012
+    },
+    "crypto_added_us": 1114.9569999986397,
+    "duration_seconds": {
+      "startup": 0.880568045000004,
+      "total": 2.5465107819999986,
+      "active": 1.0681771080000004,
+      "measured_rounds": 1.1593938310000027
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 93.6174340856591,
+        "rounds": 18.72348681713182,
+        "logical_bytes": 1450321.2888550307,
+        "flow_bytes": 1780845.129289177
+      },
+      "measured_rounds": {
+        "contributions": 86.25196833568434,
+        "rounds": 17.25039366713687,
+        "logical_bytes": 1336215.493456422,
+        "flow_bytes": 1640734.9678230223
+      },
+      "session_total": {
+        "contributions": 39.269419437313836,
+        "rounds": 7.853883887462767,
+        "logical_bytes": 608361.8459228659,
+        "flow_bytes": 747005.6727998574
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.4453125,
+      "client-0": 51.8515625,
+      "client-1": 51.8515625,
+      "client-2": 51.8515625,
+      "client-3": 51.8515625,
+      "client-4": 52.0078125
+    },
+    "peak_simultaneous_rss_mib": 512.5625
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C0",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 7,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 3.4013994999995134,
+    "latency_p95_ms": 4.194274900002171,
+    "stage_median_us": {
+      "tensor_preparation": 198.6844999990467,
+      "serialization": 63.04149999891706,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 57.31500000649703,
+      "tls_handshake": 0.0,
+      "sending": 15.274500000828084,
+      "awaiting_response": 3337.9805000066654,
+      "latency": 3401.3994999995134,
+      "receiving": 1056.01300000302,
+      "verification": 0.0,
+      "deserialization": 169.14100000775534,
+      "structural_validation": 292.20049999878484,
+      "acceptance": 1030.0344999976119,
+      "response": 46.83050001119682,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 37664.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3766445,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8325275199999993,
+      "total": 1.4654284100000012,
+      "active": 0.08440859499997089,
+      "measured_rounds": 0.24440790299996706
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1184.713476157665,
+        "rounds": 236.94269523153298,
+        "logical_bytes": 42768156.489291705,
+        "flow_bytes": 44622766.20054272
+      },
+      "measured_rounds": {
+        "contributions": 409.1520723043619,
+        "rounds": 81.83041446087239,
+        "logical_bytes": 14770389.810187465,
+        "flow_bytes": 15410896.921776328
+      },
+      "session_total": {
+        "contributions": 68.23943040656617,
+        "rounds": 13.647886081313233,
+        "logical_bytes": 2463443.437677039,
+        "flow_bytes": 2570268.854006998
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 250.34375,
+      "client-0": 48.421875,
+      "client-1": 48.2578125,
+      "client-2": 48.41796875,
+      "client-3": 47.9609375,
+      "client-4": 48.2578125
+    },
+    "peak_simultaneous_rss_mib": 491.26953125
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C2",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 8,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 50.454055999999525,
+    "latency_p95_ms": 54.384768600002076,
+    "stage_median_us": {
+      "tensor_preparation": 211.73950000275,
+      "serialization": 99.5704999908753,
+      "signature": 64.21949998980381,
+      "digest_generation": 22.599999994099562,
+      "tcp": 67.8310000026272,
+      "tls_handshake": 1984.6760000064023,
+      "sending": 20.075999998425686,
+      "awaiting_response": 48474.4134999957,
+      "latency": 50454.055999999524,
+      "receiving": 43540.29450000496,
+      "verification": 1149.5600000017703,
+      "deserialization": 123.64699998812512,
+      "structural_validation": 584.672499996941,
+      "acceptance": 1387.8425000015682,
+      "response": 80.4365000064422,
+      "server_handshake": 2292.246500005035
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21396.45,
+      "client_tx": 22794.02,
+      "client_rx": 1378.9
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2139645,
+      "client_tx": 2279402,
+      "client_rx": 137890
+    },
+    "crypto_added_us": 1255.4745000130652,
+    "duration_seconds": {
+      "startup": 0.8515292219999964,
+      "total": 2.477232400999995,
+      "active": 1.0530460800000014,
+      "measured_rounds": 1.1326387859999727
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 94.9626060048577,
+        "rounds": 18.99252120097154,
+        "logical_bytes": 1957369.234972127,
+        "flow_bytes": 2295523.477946945
+      },
+      "measured_rounds": {
+        "contributions": 88.2894010306322,
+        "rounds": 17.657880206126443,
+        "logical_bytes": 1819821.134043391,
+        "flow_bytes": 2134212.6279613897
+      },
+      "session_total": {
+        "contributions": 40.3676296013376,
+        "rounds": 8.07352592026752,
+        "logical_bytes": 832057.5813427705,
+        "flow_bytes": 975803.4809427656
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.04296875,
+      "client-0": 51.85546875,
+      "client-1": 51.859375,
+      "client-2": 51.69921875,
+      "client-3": 52.01171875,
+      "client-4": 52.015625
+    },
+    "peak_simultaneous_rss_mib": 513.25390625
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C2",
+    "repetition": 1,
+    "workers": 5,
+    "seed": 42,
+    "execution_index": 9,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 6.310617000004015,
+    "latency_p95_ms": 7.632862299993093,
+    "stage_median_us": {
+      "tensor_preparation": 203.21550000090838,
+      "serialization": 89.08700000631598,
+      "signature": 45.05200000437526,
+      "digest_generation": 21.852999999794065,
+      "tcp": 63.664500004279034,
+      "tls_handshake": 1869.749499995521,
+      "sending": 39.31400000567464,
+      "awaiting_response": 4221.654499993121,
+      "latency": 6310.617000004015,
+      "receiving": 689.4409999986806,
+      "verification": 400.43599999961543,
+      "deserialization": 212.4535000049832,
+      "structural_validation": 422.81950000244706,
+      "acceptance": 1075.8894999938207,
+      "response": 80.96250000733107,
+      "server_handshake": 2581.647499994233
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37883.45,
+      "client_tx": 39303.75,
+      "client_rx": 1379.06
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3788345,
+      "client_tx": 3930375,
+      "client_rx": 137906
+    },
+    "crypto_added_us": 468.3669999963058,
+    "duration_seconds": {
+      "startup": 0.9038451389999977,
+      "total": 1.619001854000004,
+      "active": 0.15091125300003227,
+      "measured_rounds": 0.3143153280000206
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 662.6411086784801,
+        "rounds": 132.52822173569604,
+        "logical_bytes": 23921344.023293134,
+        "flow_bytes": 26958102.32255596
+      },
+      "measured_rounds": {
+        "contributions": 318.1518401800419,
+        "rounds": 63.63036803600838,
+        "logical_bytes": 11485281.430499513,
+        "flow_bytes": 12943310.86519501
+      },
+      "session_total": {
+        "contributions": 61.76645181284626,
+        "rounds": 12.353290362569252,
+        "logical_bytes": 2229768.9104437497,
+        "flow_bytes": 2512832.82347618
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.578125,
+      "client-0": 52.171875,
+      "client-1": 51.85546875,
+      "client-2": 51.84765625,
+      "client-3": 51.859375,
+      "client-4": 52.01171875
+    },
+    "peak_simultaneous_rss_mib": 514.0
+  },
+  {
+    "architecture": "gru",
+    "mode": "C1",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 10,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 48.919493500001465,
+    "latency_p95_ms": 52.63993925000818,
+    "stage_median_us": {
+      "tensor_preparation": 174.92150000464335,
+      "serialization": 62.53749999984848,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 72.30650000877858,
+      "tls_handshake": 2021.3020000028337,
+      "sending": 17.414999994969094,
+      "awaiting_response": 46736.26649999818,
+      "latency": 48919.49350000147,
+      "receiving": 42969.29499999891,
+      "verification": 0.0,
+      "deserialization": 119.01149999715699,
+      "structural_validation": 584.9729999951592,
+      "acceptance": 1412.2964999998544,
+      "response": 102.48549999403167,
+      "server_handshake": 2299.0109999980746
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 17423.26,
+      "client_rx": 1378.94
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1742326,
+      "client_rx": 137894
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.843246322000013,
+      "total": 2.435293052000006,
+      "active": 1.0203473020000047,
+      "measured_rounds": 1.0986849430000376
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 98.00584546456668,
+        "rounds": 19.601169092913334,
+        "logical_bytes": 1518306.557937067,
+        "flow_bytes": 1842725.5075938755
+      },
+      "measured_rounds": {
+        "contributions": 91.01790339179753,
+        "rounds": 18.203580678359508,
+        "logical_bytes": 1410049.3593457274,
+        "flow_bytes": 1711336.8231532555
+      },
+      "session_total": {
+        "contributions": 41.062819900822255,
+        "rounds": 8.21256398016445,
+        "logical_bytes": 636145.2059035384,
+        "flow_bytes": 772071.3523392401
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.33984375,
+      "client-0": 51.859375,
+      "client-1": 51.69921875,
+      "client-2": 51.5390625,
+      "client-3": 51.69921875,
+      "client-4": 51.71875
+    },
+    "peak_simultaneous_rss_mib": 511.62109375
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C2",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 11,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 51.86439599999204,
+    "latency_p95_ms": 55.130219399997316,
+    "stage_median_us": {
+      "tensor_preparation": 206.55399999469637,
+      "serialization": 96.58549999613797,
+      "signature": 62.464000002648845,
+      "digest_generation": 22.439999995071958,
+      "tcp": 72.39949999870987,
+      "tls_handshake": 2003.9479999951482,
+      "sending": 20.16650000058462,
+      "awaiting_response": 49547.60000000391,
+      "latency": 51864.39599999204,
+      "receiving": 43577.09649999464,
+      "verification": 1216.7794999982107,
+      "deserialization": 119.29100000429571,
+      "structural_validation": 560.2575000054344,
+      "acceptance": 1708.9725000047906,
+      "response": 86.26049999804764,
+      "server_handshake": 2214.9979999994684
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21396.45,
+      "client_tx": 22793.47,
+      "client_rx": 1379.04
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2139645,
+      "client_tx": 2279347,
+      "client_rx": 137904
+    },
+    "crypto_added_us": 1308.1069999998363,
+    "duration_seconds": {
+      "startup": 0.8059906199999887,
+      "total": 2.4502939690000005,
+      "active": 1.0744564270000154,
+      "measured_rounds": 1.1560584989999967
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 93.07031675468639,
+        "rounds": 18.614063350937275,
+        "logical_bytes": 1918365.3689475956,
+        "flow_bytes": 2249743.162455824
+      },
+      "measured_rounds": {
+        "contributions": 86.5008129662133,
+        "rounds": 17.30016259324266,
+        "logical_bytes": 1782954.7568595887,
+        "flow_bytes": 2090941.7664339207
+      },
+      "session_total": {
+        "contributions": 40.8114296754407,
+        "rounds": 8.162285935088141,
+        "logical_bytes": 841205.1884701838,
+        "flow_bytes": 986514.6919438872
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.88671875,
+      "client-0": 52.01171875,
+      "client-1": 51.6953125,
+      "client-2": 52.015625,
+      "client-3": 51.8515625,
+      "client-4": 52.0078125
+    },
+    "peak_simultaneous_rss_mib": 513.2578125
+  },
+  {
+    "architecture": "gru",
+    "mode": "C0",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 12,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.4917694999970763,
+    "latency_p95_ms": 2.963371249999369,
+    "stage_median_us": {
+      "tensor_preparation": 112.1230000009632,
+      "serialization": 42.32950000471192,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 50.84900000440484,
+      "tls_handshake": 0.0,
+      "sending": 9.103000003563011,
+      "awaiting_response": 2429.9104999983,
+      "latency": 2491.7694999970763,
+      "receiving": 982.341000003828,
+      "verification": 0.0,
+      "deserialization": 115.5060000002095,
+      "structural_validation": 169.65999999030146,
+      "acceptance": 558.3365000063623,
+      "response": 28.56799999761961,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 16048.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1604845,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8201148240000009,
+      "total": 1.3288914120000044,
+      "active": 0.06521799500004022,
+      "measured_rounds": 0.13108368700000028
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1533.319139908216,
+        "rounds": 306.6638279816432,
+        "logical_bytes": 23754180.115458082,
+        "flow_bytes": 24608928.86999992
+      },
+      "measured_rounds": {
+        "contributions": 762.8714318967835,
+        "rounds": 152.5742863793567,
+        "logical_bytes": 11818404.22294497,
+        "flow_bytes": 12243666.902655832
+      },
+      "session_total": {
+        "contributions": 75.25069324475375,
+        "rounds": 15.05013864895075,
+        "logical_bytes": 1165783.739747725,
+        "flow_bytes": 1207732.2386970131
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 249.359375,
+      "client-0": 48.265625,
+      "client-1": 47.94921875,
+      "client-2": 48.26171875,
+      "client-3": 48.10546875,
+      "client-4": 48.125
+    },
+    "peak_simultaneous_rss_mib": 489.92578125
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C2",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 13,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 6.833720000003041,
+    "latency_p95_ms": 8.59656239999893,
+    "stage_median_us": {
+      "tensor_preparation": 227.65250000134074,
+      "serialization": 98.86199999442624,
+      "signature": 49.81000000015001,
+      "digest_generation": 24.18349999544489,
+      "tcp": 76.24900000280377,
+      "tls_handshake": 2042.5135000010641,
+      "sending": 45.22750000290898,
+      "awaiting_response": 4539.556000004552,
+      "latency": 6833.720000003041,
+      "receiving": 747.0855000022425,
+      "verification": 445.024500002944,
+      "deserialization": 213.5554999966871,
+      "structural_validation": 477.4095000001921,
+      "acceptance": 1355.976500001077,
+      "response": 85.91350000131115,
+      "server_handshake": 2544.034999999667
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37883.45,
+      "client_tx": 39301.99,
+      "client_rx": 1378.98
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3788345,
+      "client_tx": 3930199,
+      "client_rx": 137898
+    },
+    "crypto_added_us": 517.4205000031407,
+    "duration_seconds": {
+      "startup": 0.8908093120000018,
+      "total": 1.6926735779999973,
+      "active": 0.1660002780000127,
+      "measured_rounds": 0.34336227599999347
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 602.4086297011644,
+        "rounds": 120.48172594023288,
+        "logical_bytes": 21746951.532212034,
+        "flow_bytes": 24506567.392614175
+      },
+      "measured_rounds": {
+        "contributions": 291.23758487668545,
+        "rounds": 58.24751697533709,
+        "logical_bytes": 10513676.814048346,
+        "flow_bytes": 11847827.453240896
+      },
+      "session_total": {
+        "contributions": 59.07813609175399,
+        "rounds": 11.815627218350798,
+        "logical_bytes": 2132720.7129123188,
+        "flow_bytes": 2403355.8820045614
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.8515625,
+      "client-0": 52.0078125,
+      "client-1": 51.8515625,
+      "client-2": 51.99609375,
+      "client-3": 51.85546875,
+      "client-4": 52.0078125
+    },
+    "peak_simultaneous_rss_mib": 514.3515625
+  },
+  {
+    "architecture": "gru",
+    "mode": "C2",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 14,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 51.234645500002785,
+    "latency_p95_ms": 56.37588225000698,
+    "stage_median_us": {
+      "tensor_preparation": 221.72149999732937,
+      "serialization": 104.74399999793604,
+      "signature": 68.45049999526509,
+      "digest_generation": 20.689999992384855,
+      "tcp": 76.87899999808678,
+      "tls_handshake": 2324.305000001914,
+      "sending": 19.211999990886852,
+      "awaiting_response": 48473.585000003535,
+      "latency": 51234.645500002785,
+      "receiving": 43615.37700000184,
+      "verification": 726.815500001976,
+      "deserialization": 132.81250000574119,
+      "structural_validation": 630.0879999940889,
+      "acceptance": 1497.4824999995917,
+      "response": 106.31650000192394,
+      "server_handshake": 2486.5725000040584
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16267.45,
+      "client_tx": 17641.34,
+      "client_rx": 1378.04
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1626745,
+      "client_tx": 1764134,
+      "client_rx": 137804
+    },
+    "crypto_added_us": 811.9559999926196,
+    "duration_seconds": {
+      "startup": 0.9249743919999958,
+      "total": 2.610686298999994,
+      "active": 1.0681747029999968,
+      "measured_rounds": 1.1624182100000127
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 93.61764486572034,
+        "rounds": 18.723528973144067,
+        "logical_bytes": 1450324.5542597394,
+        "flow_bytes": 1780549.5624061842
+      },
+      "measured_rounds": {
+        "contributions": 86.02755801631747,
+        "rounds": 17.205511603263496,
+        "logical_bytes": 1332738.9287887902,
+        "flow_bytes": 1636190.8163843884
+      },
+      "session_total": {
+        "contributions": 38.30410418835244,
+        "rounds": 7.660820837670488,
+        "logical_bytes": 593407.182085956,
+        "flow_bytes": 728520.3131178666
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.859375,
+      "client-0": 52.01171875,
+      "client-1": 52.01171875,
+      "client-2": 52.01171875,
+      "client-3": 51.71875,
+      "client-4": 51.85546875
+    },
+    "peak_simultaneous_rss_mib": 513.1875
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C0",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 15,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.6602539999984742,
+    "latency_p95_ms": 3.1384105999933354,
+    "stage_median_us": {
+      "tensor_preparation": 122.28099999589404,
+      "serialization": 44.55850000084638,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 54.734999999084266,
+      "tls_handshake": 0.0,
+      "sending": 10.022999994419024,
+      "awaiting_response": 2579.5344999934855,
+      "latency": 2660.2539999984742,
+      "receiving": 1085.6120000042324,
+      "verification": 0.0,
+      "deserialization": 124.9935000018354,
+      "structural_validation": 192.86949999752778,
+      "acceptance": 628.0989999964959,
+      "response": 33.54750000283957,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 21177.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2117745,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8709524989999977,
+      "total": 1.4138426469999956,
+      "active": 0.06343544800002121,
+      "measured_rounds": 0.1313549310000468
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1576.4056714782967,
+        "rounds": 315.2811342956593,
+        "logical_bytes": 32492873.700510647,
+        "flow_bytes": 33385828.69311953
+      },
+      "measured_rounds": {
+        "contributions": 761.2961252285563,
+        "rounds": 152.25922504571125,
+        "logical_bytes": 15691835.733211001,
+        "flow_bytes": 16123071.923346717
+      },
+      "session_total": {
+        "contributions": 70.72922875271021,
+        "rounds": 14.145845750542042,
+        "logical_bytes": 1457870.863050863,
+        "flow_bytes": 1497935.4346778356
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 249.36328125,
+      "client-0": 47.96875,
+      "client-1": 47.94921875,
+      "client-2": 48.078125,
+      "client-3": 48.1171875,
+      "client-4": 48.26171875
+    },
+    "peak_simultaneous_rss_mib": 489.6171875
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C0",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 16,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 3.824363500001482,
+    "latency_p95_ms": 4.642316050010464,
+    "stage_median_us": {
+      "tensor_preparation": 215.16399999654823,
+      "serialization": 70.3779999966514,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 65.60149999046416,
+      "tls_handshake": 0.0,
+      "sending": 17.483999997125466,
+      "awaiting_response": 3719.7844999994345,
+      "latency": 3824.363500001482,
+      "receiving": 1220.729500005291,
+      "verification": 0.0,
+      "deserialization": 185.893500002976,
+      "structural_validation": 310.6770000016468,
+      "acceptance": 1016.8230000076051,
+      "response": 50.58499999677224,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 37664.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3766445,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8976107139999954,
+      "total": 1.595441656999995,
+      "active": 0.09373937200000171,
+      "measured_rounds": 0.2652475109999983
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1066.7876033989023,
+        "rounds": 213.3575206797805,
+        "logical_bytes": 38511032.48270038,
+        "flow_bytes": 40181035.136441186
+      },
+      "measured_rounds": {
+        "contributions": 377.0063651982794,
+        "rounds": 75.40127303965588,
+        "logical_bytes": 13609929.783657886,
+        "flow_bytes": 14200114.398057533
+      },
+      "session_total": {
+        "contributions": 62.678569010186195,
+        "rounds": 12.53571380203724,
+        "logical_bytes": 2262696.3412677217,
+        "flow_bytes": 2360816.507124718
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 250.41015625,
+      "client-0": 48.10546875,
+      "client-1": 48.26171875,
+      "client-2": 48.10546875,
+      "client-3": 48.4140625,
+      "client-4": 47.953125
+    },
+    "peak_simultaneous_rss_mib": 490.99609375
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C1",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 17,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 6.161806499996203,
+    "latency_p95_ms": 7.429014400008072,
+    "stage_median_us": {
+      "tensor_preparation": 215.96300000226165,
+      "serialization": 68.69599999959064,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 67.39300000191406,
+      "tls_handshake": 2045.25750000073,
+      "sending": 42.5619999973037,
+      "awaiting_response": 3842.279499998824,
+      "latency": 6161.806499996203,
+      "receiving": 698.8279999973201,
+      "verification": 0.0,
+      "deserialization": 238.16450000424538,
+      "structural_validation": 441.8859999972824,
+      "acceptance": 1036.4730000063105,
+      "response": 86.40800000137006,
+      "server_handshake": 2576.9540000055713
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 39082.98,
+      "client_rx": 1378.04
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3908298,
+      "client_rx": 137804
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8767605430000032,
+      "total": 1.6043969060000052,
+      "active": 0.1466985120000004,
+      "measured_rounds": 0.31687438200003726
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 681.6701726326967,
+        "rounds": 136.33403452653934,
+        "logical_bytes": 24608293.232040353,
+        "flow_bytes": 27581070.488294996
+      },
+      "measured_rounds": {
+        "contributions": 315.5824695225386,
+        "rounds": 63.11649390450771,
+        "logical_bytes": 11392527.149763642,
+        "flow_bytes": 12768788.611000823
+      },
+      "session_total": {
+        "contributions": 62.32871655762198,
+        "rounds": 12.465743311524395,
+        "logical_bytes": 2250066.6677301535,
+        "flow_bytes": 2521883.447212274
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.89453125,
+      "client-0": 51.703125,
+      "client-1": 51.8515625,
+      "client-2": 51.703125,
+      "client-3": 51.85546875,
+      "client-4": 51.3828125
+    },
+    "peak_simultaneous_rss_mib": 513.015625
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C1",
+    "repetition": 2,
+    "workers": 5,
+    "seed": 123,
+    "execution_index": 18,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 49.755505999996785,
+    "latency_p95_ms": 53.74995374999756,
+    "stage_median_us": {
+      "tensor_preparation": 227.06400000060967,
+      "serialization": 75.83850000258963,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 73.72949999506773,
+      "tls_handshake": 2008.7495000069566,
+      "sending": 21.20350000467397,
+      "awaiting_response": 47338.98050000107,
+      "latency": 49755.505999996785,
+      "receiving": 43415.017000000946,
+      "verification": 0.0,
+      "deserialization": 116.06550000209381,
+      "structural_validation": 625.3179999973213,
+      "acceptance": 1657.1835000007695,
+      "response": 86.59950000833305,
+      "server_handshake": 2355.2870000003168
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 22575.09,
+      "client_rx": 1378.97
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2257509,
+      "client_rx": 137897
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8827675579999976,
+      "total": 2.5087740089999926,
+      "active": 1.0379864869999693,
+      "measured_rounds": 1.1318455859999972
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 96.34036786839495,
+        "rounds": 19.26807357367899,
+        "logical_bytes": 1985767.6625033568,
+        "flow_bytes": 2307742.952341605
+      },
+      "measured_rounds": {
+        "contributions": 88.35127444672497,
+        "rounds": 17.670254889344992,
+        "logical_bytes": 1821096.4688958952,
+        "flow_bytes": 2116371.7291733166
+      },
+      "session_total": {
+        "contributions": 39.860106825588645,
+        "rounds": 7.97202136511773,
+        "logical_bytes": 821596.5218890333,
+        "flow_bytes": 954811.39050656
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 253.4765625,
+      "client-0": 51.8515625,
+      "client-1": 51.6953125,
+      "client-2": 51.859375,
+      "client-3": 51.6953125,
+      "client-4": 51.5390625
+    },
+    "peak_simultaneous_rss_mib": 511.90234375
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C2",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 19,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 51.526577999993606,
+    "latency_p95_ms": 55.20050679999571,
+    "stage_median_us": {
+      "tensor_preparation": 228.12350000833703,
+      "serialization": 103.76699999881112,
+      "signature": 68.76349999629383,
+      "digest_generation": 24.16350000089551,
+      "tcp": 75.5550000093308,
+      "tls_handshake": 2067.8070000030857,
+      "sending": 21.72049998705461,
+      "awaiting_response": 49124.86550000495,
+      "latency": 51526.577999993606,
+      "receiving": 43425.58650000683,
+      "verification": 1194.9009999909777,
+      "deserialization": 167.8745000077697,
+      "structural_validation": 570.2195000196753,
+      "acceptance": 1799.4510000107766,
+      "response": 88.13649999694917,
+      "server_handshake": 2226.9050000005564
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21396.45,
+      "client_tx": 22794.59,
+      "client_rx": 1379.96
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2139645,
+      "client_tx": 2279459,
+      "client_rx": 137996
+    },
+    "crypto_added_us": 1297.9024999992816,
+    "duration_seconds": {
+      "startup": 0.8749388639999864,
+      "total": 2.5675121579999853,
+      "active": 1.069424496000039,
+      "measured_rounds": 1.1559493180000402
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 93.50823772414911,
+        "rounds": 18.70164754482982,
+        "logical_bytes": 1927391.7959701617,
+        "flow_bytes": 2260519.568274329
+      },
+      "measured_rounds": {
+        "contributions": 86.50898308674509,
+        "rounds": 17.30179661734902,
+        "logical_bytes": 1783123.1593839899,
+        "flow_bytes": 2091315.7370796734
+      },
+      "session_total": {
+        "contributions": 38.948208945540884,
+        "rounds": 7.789641789108176,
+        "logical_bytes": 802800.4827854886,
+        "flow_bytes": 941555.4245644253
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 253.625,
+      "client-0": 51.85546875,
+      "client-1": 51.859375,
+      "client-2": 51.5546875,
+      "client-3": 52.0078125,
+      "client-4": 51.69921875
+    },
+    "peak_simultaneous_rss_mib": 512.453125
+  },
+  {
+    "architecture": "gru",
+    "mode": "C1",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 20,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 50.42756499999257,
+    "latency_p95_ms": 54.3636993499959,
+    "stage_median_us": {
+      "tensor_preparation": 247.4734999964312,
+      "serialization": 86.37899999541787,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 76.73150001608064,
+      "tls_handshake": 2199.94300000792,
+      "sending": 18.391499992276295,
+      "awaiting_response": 47949.5424999925,
+      "latency": 50427.564999992566,
+      "receiving": 43512.40149999569,
+      "verification": 0.0,
+      "deserialization": 119.44800000662781,
+      "structural_validation": 691.5875000004235,
+      "acceptance": 1998.9389999892637,
+      "response": 112.62650001242491,
+      "server_handshake": 2382.11849999459
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 17423.08,
+      "client_rx": 1378.05
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1742308,
+      "client_rx": 137805
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8894521619999978,
+      "total": 2.5662593200000003,
+      "active": 1.0521132079999234,
+      "measured_rounds": 1.153873966999896
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 95.04680602774762,
+        "rounds": 19.009361205549524,
+        "logical_bytes": 1472465.1189818662,
+        "flow_bytes": 1786987.3562124665
+      },
+      "measured_rounds": {
+        "contributions": 86.664577640141,
+        "rounds": 17.332915528028202,
+        "logical_bytes": 1342607.6368010645,
+        "flow_bytes": 1629391.9906073844
+      },
+      "session_total": {
+        "contributions": 38.96722331241255,
+        "rounds": 7.793444662482511,
+        "logical_bytes": 603680.2235558953,
+        "flow_bytes": 732627.831235699
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 253.31640625,
+      "client-0": 51.71875,
+      "client-1": 51.69921875,
+      "client-2": 51.69921875,
+      "client-3": 51.6953125,
+      "client-4": 51.85546875
+    },
+    "peak_simultaneous_rss_mib": 511.92578125
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C0",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 21,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.6969365000013568,
+    "latency_p95_ms": 3.313911299984795,
+    "stage_median_us": {
+      "tensor_preparation": 126.7939999962664,
+      "serialization": 46.24249999096719,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 55.947999982208785,
+      "tls_handshake": 0.0,
+      "sending": 10.194000012120341,
+      "awaiting_response": 2627.0439999933615,
+      "latency": 2696.9365000013568,
+      "receiving": 1136.3549999998668,
+      "verification": 0.0,
+      "deserialization": 161.86999999945328,
+      "structural_validation": 178.1974999914837,
+      "acceptance": 601.3765000005833,
+      "response": 34.34599999252441,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 21177.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2117745,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8915707809999844,
+      "total": 1.4372280999999987,
+      "active": 0.06656841899999222,
+      "measured_rounds": 0.14707317600002057
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1502.213835062114,
+        "rounds": 300.4427670124228,
+        "logical_bytes": 30963631.568300292,
+        "flow_bytes": 31814560.595171228
+      },
+      "measured_rounds": {
+        "contributions": 679.9336406523649,
+        "rounds": 135.98672813047298,
+        "logical_bytes": 14014792.201126546,
+        "flow_bytes": 14399940.611874077
+      },
+      "session_total": {
+        "contributions": 69.57837799024392,
+        "rounds": 13.915675598048784,
+        "logical_bytes": 1434149.5271349077,
+        "flow_bytes": 1473562.1993474814
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 249.90234375,
+      "client-0": 47.95703125,
+      "client-1": 48.1015625,
+      "client-2": 48.10546875,
+      "client-3": 48.421875,
+      "client-4": 48.265625
+    },
+    "peak_simultaneous_rss_mib": 490.67578125
+  },
+  {
+    "architecture": "gru",
+    "mode": "C0",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 22,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 2.7695965000020806,
+    "latency_p95_ms": 3.2179876500109117,
+    "stage_median_us": {
+      "tensor_preparation": 126.88700000751396,
+      "serialization": 47.32550002017888,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 54.73500000618969,
+      "tls_handshake": 0.0,
+      "sending": 9.804499995880178,
+      "awaiting_response": 2704.5759999992924,
+      "latency": 2769.5965000020806,
+      "receiving": 1037.3999999870875,
+      "verification": 0.0,
+      "deserialization": 126.38849999291324,
+      "structural_validation": 196.0605000022042,
+      "acceptance": 642.4219999985326,
+      "response": 32.60749998901247,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16048.45,
+      "client_tx": 16048.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1604845,
+      "client_tx": 1604845,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.9081410109999979,
+      "total": 1.4604118160000041,
+      "active": 0.06585448300000962,
+      "measured_rounds": 0.1422196869999368
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1518.4995074668705,
+        "rounds": 303.69990149337406,
+        "logical_bytes": 23524594.369676758,
+        "flow_bytes": 24371081.920114163
+      },
+      "measured_rounds": {
+        "contributions": 703.1375339761818,
+        "rounds": 140.62750679523634,
+        "logical_bytes": 10893006.676359007,
+        "flow_bytes": 11284970.69467403
+      },
+      "session_total": {
+        "contributions": 68.47383656063197,
+        "rounds": 13.694767312126393,
+        "logical_bytes": 1060796.6759973103,
+        "flow_bytes": 1098967.4161880347
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 249.03515625,
+      "client-0": 48.125,
+      "client-1": 48.09765625,
+      "client-2": 48.23828125,
+      "client-3": 48.265625,
+      "client-4": 48.09765625
+    },
+    "peak_simultaneous_rss_mib": 489.5546875
+  },
+  {
+    "architecture": "gru",
+    "mode": "C2",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 23,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 50.430889999987016,
+    "latency_p95_ms": 54.303071999993335,
+    "stage_median_us": {
+      "tensor_preparation": 198.16600000410745,
+      "serialization": 97.40650001788254,
+      "signature": 62.502499986294424,
+      "digest_generation": 18.66399999528312,
+      "tcp": 71.06599998962793,
+      "tls_handshake": 2137.9464999995434,
+      "sending": 17.14350000270315,
+      "awaiting_response": 48144.74649998601,
+      "latency": 50430.88999998702,
+      "receiving": 43249.81149999019,
+      "verification": 909.2544999873553,
+      "deserialization": 120.43399999583926,
+      "structural_validation": 610.3444999894236,
+      "acceptance": 1379.9529999971583,
+      "response": 96.77850000855415,
+      "server_handshake": 2301.056500002119
+    },
+    "mean_bytes": {
+      "logical_bytes": 15492,
+      "frame_bytes": 16267.45,
+      "client_tx": 17642.6,
+      "client_rx": 1378.86
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 1549200,
+      "frame_bytes": 1626745,
+      "client_tx": 1764260,
+      "client_rx": 137886
+    },
+    "crypto_added_us": 992.8624999986368,
+    "duration_seconds": {
+      "startup": 0.8554994830000169,
+      "total": 2.4501836190000006,
+      "active": 1.0451937290000046,
+      "measured_rounds": 1.1260962119999647
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 95.67604284774613,
+        "rounds": 19.135208569549228,
+        "logical_bytes": 1482213.255797283,
+        "flow_bytes": 1819898.0219866892
+      },
+      "measured_rounds": {
+        "contributions": 88.80235892313182,
+        "rounds": 17.760471784626365,
+        "logical_bytes": 1375726.144437158,
+        "flow_bytes": 1689150.5181619949
+      },
+      "session_total": {
+        "contributions": 40.813267717793835,
+        "rounds": 8.162653543558768,
+        "logical_bytes": 632279.1434840622,
+        "flow_bytes": 776327.9393633067
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 253.80078125,
+      "client-0": 51.85546875,
+      "client-1": 51.8515625,
+      "client-2": 51.859375,
+      "client-3": 51.85546875,
+      "client-4": 51.71875
+    },
+    "peak_simultaneous_rss_mib": 512.80078125
+  },
+  {
+    "architecture": "lstm",
+    "mode": "C1",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 24,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 49.48581899999738,
+    "latency_p95_ms": 53.651836999988234,
+    "stage_median_us": {
+      "tensor_preparation": 236.69950000737572,
+      "serialization": 79.81849998373036,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 69.33950000131972,
+      "tls_handshake": 1838.731499987034,
+      "sending": 19.69099999143964,
+      "awaiting_response": 47512.09149999625,
+      "latency": 49485.81899999738,
+      "receiving": 43400.49399999657,
+      "verification": 0.0,
+      "deserialization": 116.01600000687995,
+      "structural_validation": 685.3929999834918,
+      "acceptance": 1555.7309999678637,
+      "response": 104.98449999829518,
+      "server_handshake": 2129.7760000180688
+    },
+    "mean_bytes": {
+      "logical_bytes": 20612,
+      "frame_bytes": 21177.45,
+      "client_tx": 22575.07,
+      "client_rx": 1381.02
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 2061200,
+      "frame_bytes": 2117745,
+      "client_tx": 2257507,
+      "client_rx": 138102
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8379651060000128,
+      "total": 2.44647963700001,
+      "active": 1.0370947110000373,
+      "measured_rounds": 1.1269451690000096
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 96.42320893100805,
+        "rounds": 19.284641786201608,
+        "logical_bytes": 1987475.1824859378,
+        "flow_bytes": 2309923.0712400326
+      },
+      "measured_rounds": {
+        "contributions": 88.73546180488498,
+        "rounds": 17.747092360976996,
+        "logical_bytes": 1829015.338722289,
+        "flow_bytes": 2125754.709189387
+      },
+      "session_total": {
+        "contributions": 40.8750592024648,
+        "rounds": 8.17501184049296,
+        "logical_bytes": 842516.7202812044,
+        "flow_bytes": 979206.5970095749
+      }
+    },
+    "max_aggregate_error": 5.960464477539063e-08,
+    "peak_rss_mib": {
+      "server": 253.265625,
+      "client-0": 51.54296875,
+      "client-1": 51.85546875,
+      "client-2": 51.703125,
+      "client-3": 51.36328125,
+      "client-4": 51.69921875
+    },
+    "peak_simultaneous_rss_mib": 511.26171875
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C2",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 25,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 6.445561000006705,
+    "latency_p95_ms": 7.83651260002074,
+    "stage_median_us": {
+      "tensor_preparation": 206.85450000712535,
+      "serialization": 90.17750001305558,
+      "signature": 45.55000001005283,
+      "digest_generation": 22.25000000066757,
+      "tcp": 64.40999999313135,
+      "tls_handshake": 1849.5774999962578,
+      "sending": 40.15349999519913,
+      "awaiting_response": 4422.55299999772,
+      "latency": 6445.561000006705,
+      "receiving": 752.9389999945124,
+      "verification": 494.68599999613616,
+      "deserialization": 200.3140000113035,
+      "structural_validation": 433.2624999960899,
+      "acceptance": 1136.824999974806,
+      "response": 81.63899998692159,
+      "server_handshake": 2286.582500005352
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37883.45,
+      "client_tx": 39302.92,
+      "client_rx": 1379.01
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3788345,
+      "client_tx": 3930292,
+      "client_rx": 137901
+    },
+    "crypto_added_us": 563.3929999788734,
+    "duration_seconds": {
+      "startup": 0.8293106249999767,
+      "total": 1.565177585999976,
+      "active": 0.153650190000036,
+      "measured_rounds": 0.31855046999999104
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 650.8290032051153,
+        "rounds": 130.16580064102305,
+        "logical_bytes": 23494927.01570466,
+        "flow_bytes": 26476979.950360276
+      },
+      "measured_rounds": {
+        "contributions": 313.92199798042304,
+        "rounds": 62.78439959608461,
+        "logical_bytes": 11332584.127093272,
+        "flow_bytes": 12770952.747299712
+      },
+      "session_total": {
+        "contributions": 63.89051369919218,
+        "rounds": 12.778102739838435,
+        "logical_bytes": 2306447.5445408374,
+        "flow_bytes": 2599189.405974577
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.66796875,
+      "client-0": 52.015625,
+      "client-1": 52.01171875,
+      "client-2": 52.171875,
+      "client-3": 51.85546875,
+      "client-4": 51.85546875
+    },
+    "peak_simultaneous_rss_mib": 514.390625
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C0",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 26,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 3.4766994999984036,
+    "latency_p95_ms": 4.433754150005598,
+    "stage_median_us": {
+      "tensor_preparation": 201.02599999916038,
+      "serialization": 64.07749999937096,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 60.10799999955907,
+      "tls_handshake": 0.0,
+      "sending": 15.897500006190057,
+      "awaiting_response": 3413.8534999925696,
+      "latency": 3476.6994999984036,
+      "receiving": 987.1150000009266,
+      "verification": 0.0,
+      "deserialization": 195.50049999850216,
+      "structural_validation": 305.8499999895048,
+      "acceptance": 1029.5175000152312,
+      "response": 48.525500005780486,
+      "server_handshake": 0.0
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 37664.45,
+      "client_rx": 1
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3766445,
+      "client_rx": 100
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8466338310000197,
+      "total": 1.5104583210000158,
+      "active": 0.09056870700004538,
+      "measured_rounds": 0.2555594069999927
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 1104.1341243830486,
+        "rounds": 220.82682487660975,
+        "logical_bytes": 39859241.890228055,
+        "flow_bytes": 41587708.6552435
+      },
+      "measured_rounds": {
+        "contributions": 391.2984506181878,
+        "rounds": 78.25969012363757,
+        "logical_bytes": 14125874.06731658,
+        "flow_bytes": 14738432.226836823
+      },
+      "session_total": {
+        "contributions": 66.20507074554291,
+        "rounds": 13.241014149108581,
+        "logical_bytes": 2390003.053914099,
+        "flow_bytes": 2493643.781912709
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 250.35546875,
+      "client-0": 48.26171875,
+      "client-1": 48.41796875,
+      "client-2": 48.41796875,
+      "client-3": 48.2578125,
+      "client-4": 48.25390625
+    },
+    "peak_simultaneous_rss_mib": 491.91796875
+  },
+  {
+    "architecture": "transformer",
+    "mode": "C1",
+    "repetition": 3,
+    "workers": 5,
+    "seed": 2026,
+    "execution_index": 27,
+    "contributions": 100,
+    "rounds": 20,
+    "warmup_rounds": 2,
+    "latency_median_ms": 5.878616499998657,
+    "latency_p95_ms": 7.158852449995834,
+    "stage_median_us": {
+      "tensor_preparation": 205.36899999967773,
+      "serialization": 65.60700001045916,
+      "signature": 0.0,
+      "digest_generation": 0.0,
+      "tcp": 67.21349998883852,
+      "tls_handshake": 1897.5389999980052,
+      "sending": 41.00350001579045,
+      "awaiting_response": 3760.4560000090714,
+      "latency": 5878.616499998657,
+      "receiving": 773.6394999966478,
+      "verification": 0.0,
+      "deserialization": 134.96100001475497,
+      "structural_validation": 415.87350000327206,
+      "acceptance": 1178.0819999955838,
+      "response": 76.70950000715493,
+      "server_handshake": 2385.9885000092618
+    },
+    "mean_bytes": {
+      "logical_bytes": 36100,
+      "frame_bytes": 37664.45,
+      "client_tx": 39084.55,
+      "client_rx": 1378.88
+    },
+    "transmitted_bytes": {
+      "logical_bytes": 3610000,
+      "frame_bytes": 3766445,
+      "client_tx": 3908455,
+      "client_rx": 137888
+    },
+    "crypto_added_us": 0.0,
+    "duration_seconds": {
+      "startup": 0.8136231719999785,
+      "total": 1.5192665289999923,
+      "active": 0.14044662399999197,
+      "measured_rounds": 0.3048706839999511
+    },
+    "rates": {
+      "active_transport": {
+        "contributions": 712.0142667153445,
+        "rounds": 142.40285334306893,
+        "logical_bytes": 25703715.02842394,
+        "flow_bytes": 28810539.440237675
+      },
+      "measured_rounds": {
+        "contributions": 328.0079235168969,
+        "rounds": 65.60158470337937,
+        "logical_bytes": 11841086.038959978,
+        "flow_bytes": 13272325.652671311
+      },
+      "session_total": {
+        "contributions": 65.82123550488652,
+        "rounds": 13.164247100977304,
+        "logical_bytes": 2376146.6017264035,
+        "flow_bytes": 2663352.9553654906
+      }
+    },
+    "max_aggregate_error": 1.1920928955078125e-07,
+    "peak_rss_mib": {
+      "server": 254.5234375,
+      "client-0": 51.859375,
+      "client-1": 51.85546875,
+      "client-2": 51.859375,
+      "client-3": 51.8515625,
+      "client-4": 51.859375
+    },
+    "peak_simultaneous_rss_mib": 513.48828125
+  }
+]

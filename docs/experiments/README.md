@@ -69,3 +69,11 @@ Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C]
 - [Fase 3B · Indicadores de pertença](phase-3b-membership-privacy-evaluation.md)
 - [Fase 3C · Padrões artificiais conhecidos](phase-3c-reconstruction-privacy-evaluation.md)
 - [Proposta de divulgação académica](phase-3a-academic-release-plan.md)
+
+## Fase 4 · Comunicações e agregação segura
+
+- [Síntese científica](phase-4-summary.md) · [Compatibilidade das defesas](security-mechanism-compatibility.md)
+- [Conformidade 4A.1](phase-4a1-communication-validation.md) · [Comunicação multiprocesso e matriz Windows parcial](phase-4a2-multiprocess-communication-evaluation.md)
+- [Diagnóstico e recuperação](phase-4a2r-communication-recovery.md) · [Estabilidade e matriz WSL2 definitiva](phase-4a2r2-communication-stability.md)
+- [Conformidade SecAgg+](phase-4b1-secure-aggregation-validation.md) · [Comparação FedAvg e SecAgg+](phase-4b2-secure-aggregation-evaluation.md)
+- [Proposta da Fase 5](phase-5-evaluation-plan.md)

@@ -1,0 +1,38 @@
+{
+  "protocol": "phase-4a2-multiprocess-v2",
+  "host": "127.0.0.1",
+  "modes": [
+    "C0",
+    "C1",
+    "C2"
+  ],
+  "architectures": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "order_seed": 4813,
+  "rounds": 20,
+  "warmup": 2,
+  "client_weights": [
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "workers": 5,
+  "thread_limit": 1,
+  "pilot_rounds": 2,
+  "comparison_rounds": 5,
+  "max_header": 8192,
+  "max_payload": 65536,
+  "max_tensors": 32,
+  "memory_sample_seconds": 0.02,
+  "aggregate_atol": 5e-7
+}

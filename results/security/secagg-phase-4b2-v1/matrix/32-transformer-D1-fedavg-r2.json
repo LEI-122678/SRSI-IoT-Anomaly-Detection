@@ -1,0 +1,141 @@
+{
+  "case": {
+    "method": "fedavg",
+    "model": "transformer",
+    "scenario": "D1",
+    "seed": 123,
+    "repetition": 2,
+    "profile": "ordinary",
+    "accepted": true,
+    "stage": "collect_masked_vectors",
+    "drop": [
+      4,
+      5
+    ]
+  },
+  "accepted": true,
+  "uploaded": 3,
+  "unmask_survivors": null,
+  "abort_stage": null,
+  "logical_contribution_bytes": 108300,
+  "error_vs_weighted_fedavg": {
+    "max_abs": 8.609559798422595e-08,
+    "mae": 1.1138014337715345e-08,
+    "rmse": 1.5630033070704086e-08
+  },
+  "error_vs_clipped_reference": {
+    "max_abs": 8.609559798422595e-08,
+    "mae": 1.1138014337715345e-08,
+    "rmse": 1.5630033070704086e-08
+  },
+  "oracle_seconds": 0.0011814000000001101,
+  "oracle": {
+    "uploaded_ids": [
+      1,
+      2,
+      3
+    ],
+    "unmask_survivor_ids": [
+      1,
+      2,
+      3
+    ],
+    "weight_sum": 36,
+    "raw_sum_l2": 94.93265083160115,
+    "weighted_sum_l2": 1178.353698774712,
+    "weighted_mean_l2": 32.73204718818645,
+    "weighted_vs_uniform_max_abs": 0.21960368421342638,
+    "clipping_max_abs_bias": 0.0,
+    "clipped_coordinates": 0,
+    "rounding_tolerance": 8.265177166322246e-05,
+    "ideal_reference_sha256": "e9a75e4196046d884b62e58966f70dd31e18c3cf88e6e4bbaf8e197f262b7ee2"
+  },
+  "protobuf_to_workers": 117420,
+  "protobuf_from_workers": 117696,
+  "protobuf_total": 235116,
+  "contributors": [
+    1,
+    2,
+    3
+  ],
+  "workflow_seconds": 0.008882456999998567,
+  "server_state_unchanged": false,
+  "server_aggregation_seconds": 0.00017075699999935523,
+  "stages": [
+    {
+      "stage": "fit",
+      "requested": 3,
+      "responded_ids": [
+        1,
+        2,
+        3
+      ],
+      "injected_unavailable_ids": [
+        4,
+        5
+      ],
+      "participants": {
+        "1": {
+          "protobuf_to_worker": 39140,
+          "protobuf_from_worker": 39232
+        },
+        "2": {
+          "protobuf_to_worker": 39140,
+          "protobuf_from_worker": 39232
+        },
+        "3": {
+          "protobuf_to_worker": 39140,
+          "protobuf_from_worker": 39232
+        },
+        "4": {
+          "protobuf_to_worker": 0,
+          "protobuf_from_worker": 0
+        },
+        "5": {
+          "protobuf_to_worker": 0,
+          "protobuf_from_worker": 0
+        }
+      },
+      "protobuf_to_workers": 117420,
+      "protobuf_from_workers": 117696,
+      "plaintext_array_records": 3,
+      "exchange_seconds": 0.008705773999999167,
+      "stage_seconds": 0.008705773999999167
+    }
+  ],
+  "process_count": 6,
+  "workers_joined": true,
+  "startup_seconds": 0.21106435699999793,
+  "shutdown_wait_seconds": 0.05316442699999868,
+  "total_seconds": 0.28153452999999473,
+  "local_generation_seconds": {
+    "1": 0.003505203999999651,
+    "2": 0.0035366059999972776,
+    "3": 0.00357920399999756,
+    "4": null,
+    "5": null
+  },
+  "memory": {
+    "rss_ready_bytes": {
+      "client-1": 60260352,
+      "client-2": 59977728,
+      "client-3": 60272640,
+      "client-4": 60268544,
+      "client-5": 60104704,
+      "server": 60125184,
+      "auditor": 63741952
+    },
+    "rss_peak_worker_bytes": {
+      "client-1": 63045632,
+      "client-2": 62599168,
+      "client-3": 62730240,
+      "client-4": 60268544,
+      "client-5": 60104704,
+      "server": 60944384
+    },
+    "rss_peak_simultaneous_workers_bytes": 369692672,
+    "all_workers_samples": 26,
+    "interval_seconds": 0.01
+  },
+  "execution_index": 32
+}

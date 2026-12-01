@@ -1,0 +1,298 @@
+{
+  "small": {
+    "parameters": 6,
+    "tensors": [
+      {
+        "name": "coordinates",
+        "shape": [
+          6
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      }
+    ]
+  },
+  "gru": {
+    "parameters": 3873,
+    "buffers": [],
+    "tensors": [
+      {
+        "name": "gru.weight_ih_l0",
+        "shape": [
+          96,
+          6
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "gru.weight_hh_l0",
+        "shape": [
+          96,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "gru.bias_ih_l0",
+        "shape": [
+          96
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "gru.bias_hh_l0",
+        "shape": [
+          96
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.1.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.1.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      }
+    ],
+    "logical_bytes": 15492
+  },
+  "lstm": {
+    "parameters": 5153,
+    "buffers": [],
+    "tensors": [
+      {
+        "name": "lstm.weight_ih_l0",
+        "shape": [
+          128,
+          6
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "lstm.weight_hh_l0",
+        "shape": [
+          128,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "lstm.bias_ih_l0",
+        "shape": [
+          128
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "lstm.bias_hh_l0",
+        "shape": [
+          128
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.1.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.1.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      }
+    ],
+    "logical_bytes": 20612
+  },
+  "transformer": {
+    "parameters": 9025,
+    "buffers": [],
+    "tensors": [
+      {
+        "name": "position_embedding",
+        "shape": [
+          1,
+          5,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "input_projection.weight",
+        "shape": [
+          32,
+          6
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "input_projection.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.self_attn.in_proj_weight",
+        "shape": [
+          96,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.self_attn.in_proj_bias",
+        "shape": [
+          96
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.self_attn.out_proj.weight",
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.self_attn.out_proj.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.linear1.weight",
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.linear1.bias",
+        "shape": [
+          64
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.linear2.weight",
+        "shape": [
+          32,
+          64
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.linear2.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.norm1.weight",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.norm1.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.norm2.weight",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "transformer.layers.0.norm2.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.0.weight",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.0.bias",
+        "shape": [
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.2.weight",
+        "shape": [
+          1,
+          32
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      },
+      {
+        "name": "classifier.2.bias",
+        "shape": [
+          1
+        ],
+        "dtype": "f32",
+        "kind": "parameter"
+      }
+    ],
+    "logical_bytes": 36100
+  }
+}

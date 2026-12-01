@@ -19,6 +19,7 @@ Este espaço documenta a implementação experimental de deteção binária de a
 | Demonstração Flower de 20 rondas e ataque de model poisoning | [Demonstração federada e segurança](federated-security-demo.md) |
 | Correção e utilidade da agregação robusta, com sensibilidade sintética | [Síntese da Fase 2](experiments/phase-2-summary.md) |
 | Privacidade diferencial, pertença e padrões sintéticos | [Síntese da Fase 3](experiments/phase-3-summary.md) |
+| Comunicação segura e agregação segura | [Síntese da Fase 4](experiments/phase-4-summary.md) · [Compatibilidade](experiments/security-mechanism-compatibility.md) · [Proposta da Fase 5](experiments/phase-5-evaluation-plan.md) |
 
 ## Resultados de referência
 

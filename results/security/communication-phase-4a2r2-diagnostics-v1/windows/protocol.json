@@ -1,0 +1,51 @@
+{
+  "protocol": "phase-4a2r2-listen-v3",
+  "initial": {
+    "architecture": "transformer",
+    "mode": "C0",
+    "seed": 123,
+    "backlog": 5,
+    "replications": 2,
+    "rounds": 20
+  },
+  "queue": {
+    "backlogs": [
+      5,
+      16,
+      32,
+      64
+    ],
+    "rounds": 12,
+    "replications": 3,
+    "order_seed": 6029
+  },
+  "transfer": {
+    "cases": [
+      [
+        "lstm",
+        "C0"
+      ],
+      [
+        "gru",
+        "C1"
+      ]
+    ],
+    "rounds": 10
+  },
+  "stability": {
+    "seeds": [
+      3079,
+      3907
+    ],
+    "rounds": 20,
+    "order_seed": 4891,
+    "required_completed": 18
+  },
+  "workers": 5,
+  "clients": 5,
+  "warmup": 2,
+  "timeout": 5,
+  "monitor_seconds": 0.25,
+  "selection": "smallest tested backlog with zero failed queue sessions; exclude 5 if exact reproduction fails; one candidate then stability; Windows failure in stability blocks Windows",
+  "matrix": "original order and seeds, single attempt per planned session; original prefix usable only for backlog 5 on unchanged Windows after gates"
+}

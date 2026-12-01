@@ -161,3 +161,10 @@ Executar a partir da raiz com `.\.venv\Scripts\python.exe -B -m pytest -p no:cac
 - `src/evaluation/evaluate_record_privacy.py` e `validate_secure_privacy.py` verificam o mecanismo com dados artificiais. `audit_privacy_pilot.py`, `consolidate_privacy_matrix.py` e `plot_privacy_matrix.py` servem a auditoria interna de execução. Os módulos `build_privacy_pilot_review.py` e `build_privacy_matrix_review.py` produzem atestados e projeções autorizados.
 - `src/evaluation/synthetic_membership_privacy.py`, `run_synthetic_membership.py` e `plot_synthetic_membership.py` implementam o ensaio sintético de pertença. `synthetic_pattern_inputs.py`, `synthetic_pattern_evaluation.py`, `run_synthetic_pattern_audit.py` e `plot_synthetic_patterns.py` compõem o ensaio de sondas fixas da Fase 3C.
 - Os cinco planos `configs/phase_3*.json` definem as condições avaliadas. Os testes de privacidade, matriz, consolidação e ensaios sintéticos estão em `tests/`. [Síntese científica](experiments/phase-3-summary.md).
+
+## Componentes da Fase 4
+
+- \`src/federated/communication_identity.py\`, \`communication_envelope.py\` e \`secure_loopback.py\` implementam identidades experimentais, envelopes versionados e aceitação em loopback. \`src/evaluation/run_communication_conformance.py\` executa a conformidade 4A.1.
+- \`src/evaluation/communication_lab/\` contém contratos sintéticos, transporte multiprocesso, contadores, agregação de referência e consolidação. \`communication_recovery/\` reúne diagnóstico e recuperação experimental. \`communication_stability/\` mantém a extensão versionada e a seleção da matriz WSL2.
+- \`src/evaluation/secagg_conformance/\` integra o workflow e o módulo de cliente SecAgg+ do Flower. \`secagg_matrix/\` define o desenho emparelhado, o baseline FedAvg, os trabalhadores, os contadores, a consolidação e as figuras.
+- As configurações \`configs/phase_4*.json\` e os cinco módulos de testes da Fase 4 acompanham a implementação. [Síntese científica](experiments/phase-4-summary.md).

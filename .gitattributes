@@ -75,3 +75,55 @@ results/security/** -text
 /tests/test_privacy_pilot.py -text
 /tests/test_synthetic_membership.py -text
 /tests/test_synthetic_pattern_audit.py -text
+
+# Preserve the reviewed Phase 4 source bytes across checkouts.
+/configs/phase_4a1_communication.json -text
+/configs/phase_4a2_multiprocess.json -text
+/configs/phase_4a2r2_stability.json -text
+/configs/phase_4b1_secagg.json -text
+/configs/phase_4b2_secagg_matrix.json -text
+/docs/experiments/phase-4a2r-communication-recovery.md -text
+/docs/experiments/phase-4a2r2-communication-stability.md -text
+/src/evaluation/communication_lab/__init__.py -text
+/src/evaluation/communication_lab/analysis.py -text
+/src/evaluation/communication_lab/conformance.py -text
+/src/evaluation/communication_lab/consolidate.py -text
+/src/evaluation/communication_lab/contracts.py -text
+/src/evaluation/communication_lab/figures.py -text
+/src/evaluation/communication_lab/resume_matrix.py -text
+/src/evaluation/communication_lab/runner.py -text
+/src/evaluation/communication_lab/trust.py -text
+/src/evaluation/communication_lab/wire.py -text
+/src/evaluation/communication_lab/workers.py -text
+/src/evaluation/communication_recovery/__init__.py -text
+/src/evaluation/communication_recovery/diagnostic.py -text
+/src/evaluation/communication_recovery/recover.py -text
+/src/evaluation/communication_stability/__init__.py -text
+/src/evaluation/communication_stability/consolidation.py -text
+/src/evaluation/communication_stability/experiment.py -text
+/src/evaluation/communication_stability/extension.py -text
+/src/evaluation/run_communication_conformance.py -text
+/src/evaluation/secagg_conformance/__init__.py -text
+/src/evaluation/secagg_conformance/reference.py -text
+/src/evaluation/secagg_conformance/runner.py -text
+/src/evaluation/secagg_conformance/transport.py -text
+/src/evaluation/secagg_matrix/__init__.py -text
+/src/evaluation/secagg_matrix/analysis.py -text
+/src/evaluation/secagg_matrix/consolidate.py -text
+/src/evaluation/secagg_matrix/figures.py -text
+/src/evaluation/secagg_matrix/protocol.py -text
+/src/evaluation/secagg_matrix/runner.py -text
+/src/evaluation/secagg_matrix/workers.py -text
+/src/federated/communication_envelope.py -text
+/src/federated/communication_identity.py -text
+/src/federated/secure_loopback.py -text
+/tests/test_communication_stability.py -text
+/tests/test_multiprocess_communication.py -text
+/tests/test_secagg_conformance.py -text
+/tests/test_secagg_matrix.py -text
+/tests/test_secure_communication.py -text
+
+# Preserve CRLF in the archived Windows diagnostics and recovery module.
+/results/security/communication-phase-4a2r-v1/diagnostics/windows-events.json whitespace=cr-at-eol
+/results/security/communication-phase-4a2r2-diagnostics-v1/windows/local-events.json whitespace=cr-at-eol
+/src/evaluation/communication_recovery/__init__.py whitespace=cr-at-eol

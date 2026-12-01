@@ -10,6 +10,8 @@ A Fase 2 concluiu a validação matemática, a comparação benigna interna e a 
 
 A Fase 3 validou a privacidade diferencial por janela processada sob hipóteses explícitas e avaliou indicadores sintéticos de pertença e exposição a padrões conhecidos. [Síntese científica](docs/experiments/phase-3-summary.md).
 
+A Fase 4 validou mTLS, assinaturas e comunicação multiprocesso em loopback e comparou FedAvg e SecAgg+ em IPC sintético. [Síntese científica](docs/experiments/phase-4-summary.md).
+
 ## Navegação
 
 | Documentação | Conteúdo |
