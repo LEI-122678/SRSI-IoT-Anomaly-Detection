@@ -1,0 +1,33 @@
+{
+  "protocol": "phase-3a2b-privacy-utility-v1",
+  "architectures": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "public_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "noise_multipliers": [
+    0,
+    0.8,
+    1.2,
+    2
+  ],
+  "composition": {
+    "epsilon_limit": 19,
+    "delta": 0.000001,
+    "expected_epsilon": 18.671043936034874
+  },
+  "expected_per_execution": {
+    "0.8": 5.251063029821443,
+    "1.2": 2.183104126496019,
+    "2.0": 1.0625792410028385
+  },
+  "pilots": {
+    "gru-s42-control": "control",
+    "gru-s42-dp-1p2": "dp"
+  }
+}

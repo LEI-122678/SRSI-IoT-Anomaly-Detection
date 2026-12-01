@@ -1,0 +1,47 @@
+{
+  "run_id": "privacy-secure-runtime-v1",
+  "source_scope": "public_synthetic_only",
+  "status": "completed",
+  "secure_mode_initialized": true,
+  "device": "cpu",
+  "torch_threads": 1,
+  "torchcsprng_revision": "78c1bd0576ce4666be5f611cc1c6733b6c022ccd",
+  "wheel": {
+    "name": "torchcsprng-0.3.0a0+78c1bd0-cp312-cp312-linux_x86_64.whl",
+    "sha256": "e1bdb8999136eaa6135d717a3ba8d01f350dae3e37314973c79435021cfd5f71"
+  },
+  "environment": {
+    "system": "Linux",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "python": "3.12.3",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "opacus": "1.6.0",
+      "torchcsprng": "0.3.0a0+78c1bd0",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "opt-einsum": "3.4.0",
+      "psutil": "7.2.2",
+      "pytest": "9.2.0",
+      "setuptools": "84.2.1",
+      "ninja": "1.13.2",
+      "wheel": "0.48.0"
+    }
+  },
+  "sources_sha256": {
+    "src/evaluation/validate_secure_privacy.py": "abde6ca60840fe48e567afdfc68846fcce417ad52fc43d47e2ba0886ffd5a3e3",
+    "src/federated/record_privacy.py": "0d8aa5c71230428b36b502ac7c0e8d0a9eb4b3ee468ff8ae5c2c94e743178ba0",
+    "src/models/privacy_variants.py": "aac1e7eb8849c3e06b0dcecec880be331d27da6d78a3b00a7df50249a2a2ffc0",
+    "src/models/factory.py": "943afe1fdb551812499148e7b41520117d14a28771cb3ba0d16bbae95b33a175",
+    "src/models/gru.py": "42e55ffbb13556e462bb58091364d44aa2563259aeb6f736622a1f997030f890",
+    "src/models/lstm.py": "99903551a67931ff6be270ed69dac935d97dfb34453163df49c969b2ce3a92ec",
+    "src/models/transformer.py": "c312af7cc8d3fef4523fdea9cadc386deec00fac60e37ebbd3a0d516a9a40ca8",
+    "configs/phase_3a_privacy.json": "6c4942aa8e0c52148502565b71b2a68d51fbe16d8f37f074fecbdb24738c9ce1"
+  },
+  "artifacts_sha256": {
+    "proposed_schedule.json": "3354222795dea25ed462b5a6495b85410e2a2620fe48bb139071c2792b386c83",
+    "secure_mechanism.json": "c718143a01cd200fa547d20dd52f6ba835f6a4e77863d32c62f947dd4408c221",
+    "secure_sessions.json": "784832c36f74413b4410f05305d7f153a858f533f2e8eb24a2e0a9ec499501a2"
+  }
+}

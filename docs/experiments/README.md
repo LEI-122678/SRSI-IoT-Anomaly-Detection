@@ -61,3 +61,11 @@ O [encerramento científico](phase-1b-summary.md) reúne a reprodução GRU seed
 ## Leitura recomendada
 
 Começa por [metodologia](../methodology.md), segue para [V2-B](v2b.md) e [V2-C](v2c.md) e termina em [comparação centralizada/federada](../results/centralized-vs-federated.md) e [limitações](../results/limitations.md).
+
+## Fase 3 · Privacidade
+
+- [Síntese científica](phase-3-summary.md)
+- [Fase 3A · Protocolo DP](phase-3a-privacy-protocol.md) · [Ambiente seguro](phase-3a-secure-runtime.md) · [Matriz e composição](phase-3a2b-privacy-utility.md)
+- [Fase 3B · Indicadores de pertença](phase-3b-membership-privacy-evaluation.md)
+- [Fase 3C · Padrões artificiais conhecidos](phase-3c-reconstruction-privacy-evaluation.md)
+- [Proposta de divulgação académica](phase-3a-academic-release-plan.md)
