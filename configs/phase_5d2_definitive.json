@@ -1,0 +1,58 @@
+{
+  "status": "authorized-five-d-two",
+  "dataset": "v2c_internal",
+  "models": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "clients": 5,
+  "train_windows": 15951,
+  "train_ips": 30,
+  "validation_windows": 5060,
+  "validation_ips": 7,
+  "epochs": 20,
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "BCEWithLogitsLoss",
+  "gradient_max_norm": 1,
+  "threshold": 0.5,
+  "threads": 1,
+  "device": "cpu",
+  "pilot": [
+    [
+      "gru",
+      42,
+      "local",
+      0
+    ],
+    [
+      "gru",
+      42,
+      "central",
+      null
+    ]
+  ],
+  "selection": "first_minimum_validation_bce_epochs_1_to_20",
+  "inference": {
+    "batches": [
+      1,
+      32
+    ],
+    "repetitions": 3,
+    "warmup": 10,
+    "measured": 100,
+    "window": [
+      5,
+      6
+    ],
+    "order_seed": 52026,
+    "input_seed": 5026
+  }
+}

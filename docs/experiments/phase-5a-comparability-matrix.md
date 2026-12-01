@@ -1,0 +1,11 @@
+# Fase 5A · Matriz de comparabilidade
+
+A unidade de emparelhamento é definida pelo protocolo. Para classificadores, verificar arquitetura, seed, dados, partições, hiperparâmetros, otimizador, método, ronda, critério do checkpoint e limiar. Para custos, verificar plataforma, runtime, concorrência, unidade, carga, denominador e fronteira temporal. A classificação aplica-se à comparação indicada e ao seu objetivo. [Matriz em CSV](../../results/security/phase-5a-evidence-v1/comparability.csv).
+
+- **Diretamente comparável.** Candidatos benignos 2B e referências 1A na mesma ronda, arquitetura, seed, dados e configuração. O efeito observado pertence à estratégia inteira, incluindo a diferença de ponderação. C1–C0 e C2–C1 na matriz WSL2 usam a mesma arquitetura, repetição e carga. O p95 é calculado por sessão.
+- **Comparável com ressalvas.** Estados selecionados por menor BCE respondem à pergunta de desempenho sob o mesmo critério, com rondas potencialmente distintas. A comparação centralizado–federado da V2-C Final usa o mesmo conjunto histórico, mas difere em percurso de treino. SecAgg+ D2 e FedAvg D2 usam os mesmos vetores e pesos; a etapa final existe apenas no SecAgg+. Tempos 1A–2B exigem anotação de instrumentação e concorrência.
+- **Apenas contextual.** Adam histórico e SGD do controlo próprio 3A diferem em otimizador, clipping, amostragem, ambiente e percurso experimental. A comparação principal do efeito do ruído é candidato DP contra o controlo SGD da mesma arquitetura, seed e ronda. Os pares por checkpoint são secundários. A série Windows parcial é contexto para WSL2, com falhas e diferenças de plataforma.
+- **Não comparável.** Validação interna e avaliação histórica reservada para o mesmo efeito causal. Classificação real, utilidade sintética e erro de agregação para uma pontuação única. Bytes TCP e protobuf IPC como tráfego equivalente. Tempos de benchmarks independentes como custo ponta a ponta. Permutações de um caso 2C como repetições independentes.
+
+A valência de uma alteração F1, FPR ou BCE depende do desenho e da distribuição de classes. Medianas e desvios-padrão amostrais são descritivos com três seeds. Usar frações nos dados, pontos percentuais no Δ das métricas proporcionais e BCE na escala original. Arredondar apenas na apresentação.
+

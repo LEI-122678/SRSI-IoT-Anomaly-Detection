@@ -1,0 +1,1006 @@
+{
+  "case": {
+    "model": "transformer",
+    "scenario": "D0",
+    "seed": 2026,
+    "profile": "ordinary",
+    "accepted": true,
+    "stage": "none",
+    "drop": []
+  },
+  "session": "b8d36bb6207c42878028cadfbe6b374b",
+  "committed": true,
+  "contributors": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "state_unchanged": false,
+  "stages": [
+    {
+      "stage": "setup",
+      "requested_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "controlled_unavailable_ids": [],
+      "protobuf_to": 1160,
+      "protobuf_from": 2615,
+      "frame_to": 1940,
+      "frame_from": 3395,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.002723524000003863
+    },
+    {
+      "stage": "share_keys",
+      "requested_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "controlled_unavailable_ids": [],
+      "protobuf_to": 11665,
+      "protobuf_from": 12805,
+      "frame_to": 12445,
+      "frame_from": 13585,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.011273590000001832
+    },
+    {
+      "stage": "collect_masked_vectors",
+      "requested_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "controlled_unavailable_ids": [],
+      "protobuf_to": 208485,
+      "protobuf_from": 375305,
+      "frame_to": 209265,
+      "frame_from": 376085,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.014140158000003566
+    },
+    {
+      "stage": "unmask",
+      "requested_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "responded_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "controlled_unavailable_ids": [],
+      "protobuf_to": 630,
+      "protobuf_from": 1865,
+      "frame_to": 1410,
+      "frame_from": 2645,
+      "plaintext_array_records": 0,
+      "exchange_seconds": 0.0016002309999976205
+    }
+  ],
+  "workflow_s": 0.058651204000000234,
+  "rss_bytes": 67678208,
+  "uploaded": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "final": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "oracle_verified": true,
+  "aggregate_projection": {
+    "l2": 26.02005087539929,
+    "first_coordinate": -0.1322265625
+  },
+  "error_vs_clear": {
+    "max_abs": 4.530847072603539e-05,
+    "mae": 8.879035076052783e-06,
+    "rmse": 1.1135250533882283e-05
+  },
+  "error_vs_clipped": {
+    "max_abs": 4.530847072603539e-05,
+    "mae": 8.879035076052783e-06,
+    "rmse": 1.1135250533882283e-05
+  },
+  "weight_sum": 80,
+  "clipped_coordinates": 0,
+  "tolerance": 6.198883056640625e-05,
+  "cost": {
+    "logical_uploaded": 180500,
+    "protobuf_to": 221940,
+    "protobuf_from": 392590,
+    "frame_to": 225060,
+    "frame_from": 395710,
+    "tcp_to": 233384,
+    "tcp_from": 403350
+  },
+  "client_metrics": {
+    "1": {
+      "connection_s": 4.525800000010349e-05,
+      "rss_bytes": 67514368,
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "sign_s": 3.7367999993875856e-05,
+          "digest_s": 6.885000004785979e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "sign_s": 3.598000000692991e-05,
+          "digest_s": 1.0142000007817842e-05
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "sign_s": 4.564599998957419e-05,
+          "digest_s": 4.889500000615499e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "sign_s": 3.672700000834084e-05,
+          "digest_s": 4.271999998195497e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "verify_s": 0.0002524119999947061,
+          "digest_s": 8.363999995708582e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "verify_s": 9.558699998990505e-05,
+          "digest_s": 5.56799999174018e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "verify_s": 9.816100001103223e-05,
+          "digest_s": 2.628400000048714e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "verify_s": 0.00010586499999476473,
+          "digest_s": 5.3199999996422775e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 202,
+          "verify_s": 0.00010756099999298385,
+          "digest_s": 5.91599999211212e-06
+        }
+      ],
+      "tx": 80672,
+      "rx": 46678,
+      "handshake_s": 0.0015618959999983417,
+      "nodelay": true
+    },
+    "2": {
+      "connection_s": 3.2622999995624014e-05,
+      "rss_bytes": 67481600,
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "sign_s": 3.759899999522531e-05,
+          "digest_s": 7.049999993569145e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "sign_s": 3.494300000284056e-05,
+          "digest_s": 8.856000007995135e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "sign_s": 4.098099999794158e-05,
+          "digest_s": 6.792399999255849e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "sign_s": 3.75580000024911e-05,
+          "digest_s": 3.660999993826408e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "verify_s": 0.00021162500000571072,
+          "digest_s": 6.846000005111819e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "verify_s": 9.59010000087801e-05,
+          "digest_s": 5.44799999602219e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "verify_s": 9.764899999709087e-05,
+          "digest_s": 2.6089000002116336e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "verify_s": 0.0001008259999935035,
+          "digest_s": 5.364000003282854e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 202,
+          "verify_s": 0.00010729299999923114,
+          "digest_s": 5.181000005904934e-06
+        }
+      ],
+      "tx": 80669,
+      "rx": 46676,
+      "handshake_s": 0.002892965999990338,
+      "nodelay": true
+    },
+    "3": {
+      "connection_s": 7.528000000434076e-05,
+      "rss_bytes": 67686400,
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "sign_s": 3.886000000363765e-05,
+          "digest_s": 6.338000005712274e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "sign_s": 3.6730999994460944e-05,
+          "digest_s": 9.989000005816706e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "sign_s": 4.07760000058488e-05,
+          "digest_s": 4.4629999990775104e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "sign_s": 3.508000000351785e-05,
+          "digest_s": 4.496999991943085e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "verify_s": 0.000248209999995197,
+          "digest_s": 7.897000003254107e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "verify_s": 9.716199998877073e-05,
+          "digest_s": 5.121000000940512e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "verify_s": 9.703400000660167e-05,
+          "digest_s": 2.642199999058903e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "verify_s": 0.00010045999999874766,
+          "digest_s": 5.227999992030163e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 202,
+          "verify_s": 0.00010432400000581765,
+          "digest_s": 5.068999996638013e-06
+        }
+      ],
+      "tx": 80669,
+      "rx": 46676,
+      "handshake_s": 0.0012814709999986462,
+      "nodelay": true
+    },
+    "4": {
+      "connection_s": 3.020100000128423e-05,
+      "rss_bytes": 67211264,
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "sign_s": 3.4501000001796456e-05,
+          "digest_s": 6.1759999994137615e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "sign_s": 3.9020000002665256e-05,
+          "digest_s": 9.159000001091044e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "sign_s": 3.949999999974807e-05,
+          "digest_s": 4.4742000000042026e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "sign_s": 3.4223000000110915e-05,
+          "digest_s": 3.3970000004046597e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "verify_s": 0.00024639800000159084,
+          "digest_s": 7.647999993309895e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "verify_s": 9.475199999542383e-05,
+          "digest_s": 5.055000002585075e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "verify_s": 9.851800000149069e-05,
+          "digest_s": 2.6332000004458678e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "verify_s": 0.00010229099999037317,
+          "digest_s": 4.975999999601299e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 202,
+          "verify_s": 0.00010791099998641585,
+          "digest_s": 5.743000002667031e-06
+        }
+      ],
+      "tx": 80671,
+      "rx": 46677,
+      "handshake_s": 0.004483956000001399,
+      "nodelay": true
+    },
+    "5": {
+      "connection_s": 9.081000000321637e-05,
+      "rss_bytes": 67678208,
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "sign_s": 3.739400000313253e-05,
+          "digest_s": 6.630000001450753e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "sign_s": 4.2519000004404006e-05,
+          "digest_s": 1.1737000008338327e-05
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "sign_s": 3.9438000001723594e-05,
+          "digest_s": 4.48219999924504e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "sign_s": 3.334699999868462e-05,
+          "digest_s": 3.7730000030933297e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "verify_s": 0.00025669600000810533,
+          "digest_s": 8.07499999666561e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "verify_s": 9.658799999101575e-05,
+          "digest_s": 5.504000000655651e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "verify_s": 0.00010312399999179434,
+          "digest_s": 2.7062000000910302e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "verify_s": 9.909099999561022e-05,
+          "digest_s": 5.146999995986334e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 202,
+          "verify_s": 0.00011593699998968532,
+          "digest_s": 6.901999995534425e-06
+        }
+      ],
+      "tx": 80669,
+      "rx": 46677,
+      "handshake_s": 0.001969230000000266,
+      "nodelay": true
+    }
+  },
+  "server_channels": {
+    "5": {
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "sign_s": 2.8190999998400912e-05,
+          "digest_s": 1.9590000022162712e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "sign_s": 2.811299999905259e-05,
+          "digest_s": 3.1089999907862875e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "sign_s": 3.1459999988214804e-05,
+          "digest_s": 2.382299999226234e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "sign_s": 2.7116999987697454e-05,
+          "digest_s": 1.6780000038352227e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 178,
+          "sign_s": 5.4258999995226986e-05,
+          "digest_s": 1.0552999995638856e-05
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "verify_s": 8.409900000572179e-05,
+          "digest_s": 1.2819999994917453e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "verify_s": 8.462099999917427e-05,
+          "digest_s": 2.5070000049254304e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "verify_s": 9.180200000002969e-05,
+          "digest_s": 4.058300000053805e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "verify_s": 8.133900000473204e-05,
+          "digest_s": 1.152000010051779e-06
+        }
+      ],
+      "tx": 46677,
+      "rx": 80669,
+      "handshake_s": 0.0028717359999888004,
+      "nodelay": true
+    },
+    "1": {
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "sign_s": 0.00019301099999324833,
+          "digest_s": 9.208999998122636e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "sign_s": 2.9964000006543756e-05,
+          "digest_s": 3.793000004748137e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "sign_s": 3.7950999995928214e-05,
+          "digest_s": 2.5544999999738138e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "sign_s": 3.7293000005433896e-05,
+          "digest_s": 5.70499999241747e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 178,
+          "sign_s": 3.913199999772132e-05,
+          "digest_s": 4.433000000858556e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "verify_s": 9.682699999302713e-05,
+          "digest_s": 4.263999997533574e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "verify_s": 0.00010341300000504816,
+          "digest_s": 7.0219999912524145e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "verify_s": 0.0001096889999985251,
+          "digest_s": 4.394000001184395e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "verify_s": 8.761600000184444e-05,
+          "digest_s": 2.6199999894060966e-06
+        }
+      ],
+      "tx": 46678,
+      "rx": 80672,
+      "handshake_s": 0.0017102300000004789,
+      "nodelay": true
+    },
+    "2": {
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "sign_s": 3.196200000843419e-05,
+          "digest_s": 5.385000008573115e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "sign_s": 3.019800000458872e-05,
+          "digest_s": 3.929000001789973e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "sign_s": 3.46919999998363e-05,
+          "digest_s": 2.4658000000954416e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "sign_s": 3.0495999993718215e-05,
+          "digest_s": 3.2559999993964084e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 178,
+          "sign_s": 2.9173000001492255e-05,
+          "digest_s": 2.528999999640291e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "verify_s": 8.865099999866288e-05,
+          "digest_s": 2.5719999996454135e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "verify_s": 0.00010008499999969445,
+          "digest_s": 5.958000002692643e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "verify_s": 9.312899999258661e-05,
+          "digest_s": 4.119199999763623e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "verify_s": 8.3345999996709e-05,
+          "digest_s": 1.6440000081274775e-06
+        }
+      ],
+      "tx": 46676,
+      "rx": 80669,
+      "handshake_s": 0.0016457910000013953,
+      "nodelay": true
+    },
+    "4": {
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "sign_s": 2.8321000002051733e-05,
+          "digest_s": 2.030000004538124e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "sign_s": 2.8252999996425388e-05,
+          "digest_s": 3.230000004350586e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "sign_s": 3.0930000008311254e-05,
+          "digest_s": 2.4035999999227897e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "sign_s": 2.751099999898088e-05,
+          "digest_s": 1.8709999949351186e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 178,
+          "sign_s": 2.847899999380843e-05,
+          "digest_s": 2.1070000002509914e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "verify_s": 8.416199999317087e-05,
+          "digest_s": 1.354000005449052e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "verify_s": 8.513299999890478e-05,
+          "digest_s": 2.8159999914123546e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "verify_s": 9.191399999508576e-05,
+          "digest_s": 4.104899998935707e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "verify_s": 8.006800000259773e-05,
+          "digest_s": 1.1630000074092095e-06
+        }
+      ],
+      "tx": 46677,
+      "rx": 80671,
+      "handshake_s": 0.00173309000000188,
+      "nodelay": true
+    },
+    "3": {
+      "sent": [
+        {
+          "stage": 0,
+          "protobuf": 232,
+          "frame": 388,
+          "flow": 410,
+          "sign_s": 2.9475000005163565e-05,
+          "digest_s": 2.6470000022982276e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2333,
+          "frame": 2489,
+          "flow": 2511,
+          "sign_s": 2.891500000146152e-05,
+          "digest_s": 3.3990000076755678e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 41697,
+          "frame": 41853,
+          "flow": 41919,
+          "sign_s": 3.202599999951872e-05,
+          "digest_s": 2.42489999919826e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 126,
+          "frame": 282,
+          "flow": 304,
+          "sign_s": 2.8231999991135126e-05,
+          "digest_s": 2.019999996605293e-06
+        },
+        {
+          "stage": 4,
+          "protobuf": 0,
+          "frame": 156,
+          "flow": 178,
+          "sign_s": 2.8240999995432503e-05,
+          "digest_s": 1.7670000005409747e-06
+        }
+      ],
+      "received": [
+        {
+          "stage": 0,
+          "protobuf": 523,
+          "frame": 679,
+          "flow": 701,
+          "verify_s": 8.48760000025095e-05,
+          "digest_s": 1.613999998539839e-06
+        },
+        {
+          "stage": 1,
+          "protobuf": 2561,
+          "frame": 2717,
+          "flow": 2739,
+          "verify_s": 9.548500000278182e-05,
+          "digest_s": 3.7039999938315304e-06
+        },
+        {
+          "stage": 2,
+          "protobuf": 75061,
+          "frame": 75217,
+          "flow": 75327,
+          "verify_s": 9.759000000997275e-05,
+          "digest_s": 4.180999999903179e-05
+        },
+        {
+          "stage": 3,
+          "protobuf": 373,
+          "frame": 529,
+          "flow": 551,
+          "verify_s": 8.301799999799186e-05,
+          "digest_s": 1.3030000047820067e-06
+        }
+      ],
+      "tx": 46676,
+      "rx": 80669,
+      "handshake_s": 0.0022182979999882946,
+      "nodelay": true
+    }
+  },
+  "elapsed_s": 0.5793772009999998,
+  "worker_exits": {
+    "server": 0,
+    "client-1": 0,
+    "client-2": 0,
+    "client-3": 0,
+    "client-4": 0,
+    "client-5": 0
+  },
+  "auditor_rss_bytes": 66269184
+}

@@ -1,0 +1,71 @@
+{
+  "protocol": "phase-5c-secagg-mtls-v1",
+  "flower": "1.44.0",
+  "host": "127.0.0.1",
+  "nodelay": true,
+  "socket_timeout_seconds": 5,
+  "max_protobuf_bytes": 2097152,
+  "threads": 1,
+  "models": [
+    "gru",
+    "lstm",
+    "transformer"
+  ],
+  "matrix_seed": 2026,
+  "pilot_seed": 3079,
+  "conformance_seed": 3907,
+  "numerical": {
+    "shares": 5,
+    "threshold": 3,
+    "max_weight": 32,
+    "clipping_range": 1,
+    "quantization_range": 65536,
+    "modulus_range": 4294967296,
+    "timeout_seconds": 12,
+    "weights": [
+      8,
+      12,
+      16,
+      20,
+      24
+    ]
+  },
+  "availability": {
+    "D0": {
+      "stage": "none",
+      "drop": []
+    },
+    "D1": {
+      "stage": "collect_masked_vectors",
+      "drop": [
+        4,
+        5
+      ]
+    },
+    "D2": {
+      "stage": "unmask",
+      "drop": [
+        4,
+        5
+      ]
+    }
+  },
+  "refusals": {
+    "below_upload": {
+      "stage": "collect_masked_vectors",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    },
+    "below_final": {
+      "stage": "unmask",
+      "drop": [
+        3,
+        4,
+        5
+      ]
+    }
+  }
+}

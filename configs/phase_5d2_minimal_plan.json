@@ -1,0 +1,58 @@
+{
+  "status": "proposed-not-authorized",
+  "training": {
+    "dataset": "ToN_IoT V2-C internal",
+    "partition": "existing five clients and common seven-IP internal validation",
+    "models": [
+      "gru",
+      "lstm",
+      "transformer"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "clients": 5,
+    "local_runs": 45,
+    "centralized_runs": 9,
+    "reused_fedavg_runs": 9,
+    "epochs": 20,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "clip_grad_norm": 1,
+    "model_selection": "first minimum validation BCE among epochs 1–20; epoch 20 primary",
+    "classification_threshold": 0.5,
+    "cpu_threads": 1,
+    "reserved_ip_evaluation": false
+  },
+  "inference": {
+    "data": "deterministic artificial float32",
+    "model_weights": "initialized in memory; no checkpoints",
+    "window_shape": [
+      5,
+      6
+    ],
+    "models": [
+      "gru",
+      "lstm",
+      "transformer"
+    ],
+    "batches": [
+      1,
+      32
+    ],
+    "process_repetitions": 3,
+    "warmup_calls": 10,
+    "measured_calls": 100,
+    "torch_threads": 1,
+    "hardware": "single recorded CPU and platform"
+  },
+  "deferred": [
+    "physical_edge_gateway_cloud_deployment",
+    "new_v2c_reserved_evaluation",
+    "poisoning_or_interception_campaigns",
+    "new_real_dp"
+  ]
+}
