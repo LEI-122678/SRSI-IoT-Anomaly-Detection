@@ -141,27 +141,134 @@ def test_historical_imports_do_not_write_or_set_threads(monkeypatch):
     assert "MKL_NUM_THREADS" not in os.environ
 
 
-@pytest.mark.skipif(os.name != "nt", reason="Verificação da ACL nativa Windows")
-def test_windows_acl_provisioning(tmp_path, monkeypatch):
+@pytest.fixture
+def windows_acl_directory(tmp_path, monkeypatch):
+    """Provision only a temporary destination and check the fixture's owner."""
     import subprocess
 
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
     output = tmp_path / "private"
     output.mkdir()
+    powershell = Path(os.environ["SystemRoot"]) / "System32/WindowsPowerShell/v1.0/powershell.exe"
+    setup = """$ErrorActionPreference = 'Stop'
+    try {
+        $path = $env:SRSI_PRIVATE_ACL_TARGET
+        $variant = $env:SRSI_TEST_ACL_VARIANT
+        $identity = [Security.Principal.WindowsIdentity]::GetCurrent().User
+        $acl = [IO.Directory]::GetAccessControl($path)
+        $acl.SetOwner($identity)
+        $acl.SetAccessRuleProtection($variant -ne 'inheritance', $false)
+        foreach ($rule in @($acl.GetAccessRules($true, $false, [Security.Principal.SecurityIdentifier]))) {
+            $acl.RemoveAccessRuleSpecific($rule)
+        }
+        $inherit = [Security.AccessControl.InheritanceFlags]'ContainerInherit, ObjectInherit'
+        $rights = if ($variant -eq 'permissions') { 'ReadAndExecute' } else { 'FullControl' }
+        $acl.AddAccessRule([Security.AccessControl.FileSystemAccessRule]::new(
+            $identity, $rights, $inherit, 'None', 'Allow'))
+        if ($variant -eq 'identity') {
+            $administrators = [Security.Principal.SecurityIdentifier]::new('S-1-5-32-544')
+            $acl.AddAccessRule([Security.AccessControl.FileSystemAccessRule]::new(
+                $administrators, 'ReadAndExecute', $inherit, 'None', 'Allow'))
+        }
+        [IO.Directory]::SetAccessControl($path, $acl)
+        $saved = [IO.Directory]::GetAccessControl($path)
+        if ($saved.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $identity.Value) { exit 51 }
+        if ($saved.AreAccessRulesProtected -ne ($variant -ne 'inheritance')) { exit 52 }
+        $bits = [Security.AccessControl.FileSystemRights]$rights
+        $own = @($saved.GetAccessRules($true, $false, [Security.Principal.SecurityIdentifier]) |
+            Where-Object { $_.IdentityReference.Value -eq $identity.Value -and
+                ($_.FileSystemRights -band $bits) -eq $bits -and
+                ($_.InheritanceFlags -band $inherit) -eq $inherit -and
+                $_.PropagationFlags -eq 'None' -and $_.AccessControlType -eq 'Allow' })
+        if ($own.Count -eq 0) { exit 53 }
+        exit 0
+    } catch { exit 54 }
+    """
+
+    def provision(variant):
+        result = subprocess.run(
+            [str(powershell), "-NoProfile", "-NonInteractive", "-Command", setup],
+            env={**os.environ, "SRSI_PRIVATE_ACL_TARGET": str(output), "SRSI_TEST_ACL_VARIANT": variant},
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=15, check=False,
+        )
+        assert result.returncode == 0, f"Falha na preparação da fixture de ACL [{result.returncode}]"
+        return output
+
+    return output, provision
+
+
+@pytest.mark.skipif(os.name != "nt", reason="Verificação da ACL nativa Windows")
+def test_windows_acl_provisioning(tmp_path, windows_acl_directory):
+    output, provision = windows_acl_directory
     with pytest.raises(ValueError, match="ACL"):
         validate_empty_private_output(output, tmp_path / "repo")
-    executable = Path(os.environ["SystemRoot"]) / "System32/WindowsPowerShell/v1.0/powershell.exe"
-    setup = """$ErrorActionPreference = 'Stop'
-    $path = $env:SRSI_PRIVATE_ACL_TARGET
-    $identity = [Security.Principal.WindowsIdentity]::GetCurrent().User
-    $acl = [IO.Directory]::GetAccessControl($path)
-    $acl.SetAccessRuleProtection($true, $false)
-    foreach ($rule in @($acl.Access)) { $acl.RemoveAccessRuleSpecific($rule) }
-    $inherit = [Security.AccessControl.InheritanceFlags]'ContainerInherit, ObjectInherit'
-    $acl.AddAccessRule([Security.AccessControl.FileSystemAccessRule]::new(
-        $identity, 'FullControl', $inherit, 'None', 'Allow'))
-    [IO.Directory]::SetAccessControl($path, $acl)
-    """
-    subprocess.run([str(executable), "-NoProfile", "-NonInteractive", "-Command", setup],
-                   env={**os.environ, "SRSI_PRIVATE_ACL_TARGET": str(output)}, check=True)
-    assert validate_empty_private_output(output, tmp_path / "repo") == output
+    assert validate_empty_private_output(provision("valid"), tmp_path / "repo") == output
+
+
+@pytest.mark.skipif(os.name != "nt", reason="Verificação da ACL nativa Windows")
+@pytest.mark.parametrize(("variant", "reason"), [
+    ("inheritance", "inheritance_enabled"),
+    ("identity", "unauthorized_identity"),
+    ("permissions", "insufficient_owner_permissions"),
+])
+def test_windows_acl_rejects_insecure_descriptor(tmp_path, windows_acl_directory, variant, reason):
+    _, provision = windows_acl_directory
+    with pytest.raises(ValueError, match=reason):
+        validate_empty_private_output(provision(variant), tmp_path / "repo")
+
+
+@pytest.mark.parametrize(("exit_code", "reason"), [
+    (40, "owner_administrators"),
+    (41, "owner_other"),
+    (44, "unexpected_ace"),
+    (46, "acl_unreadable"),
+    (47, "acl_check_exception"),
+    (1, "powershell_failed"),
+])
+def test_windows_acl_rejection_diagnostics(tmp_path, monkeypatch, exit_code, reason):
+    from src.evaluation import private_output
+
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+    monkeypatch.setenv("SystemRoot", str(tmp_path))
+    monkeypatch.setattr(private_output.subprocess, "run",
+                        lambda *args, **kwargs: private_output.subprocess.CompletedProcess([], exit_code))
+    with pytest.raises(ValueError, match=reason):
+        private_output._check_windows_acl(tmp_path / "synthetic")
+
+
+def test_windows_acl_execution_failure_is_fail_closed(tmp_path, monkeypatch):
+    from src.evaluation import private_output
+
+    def unavailable(*args, **kwargs):
+        raise OSError("synthetic execution error")
+
+    monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+    monkeypatch.setenv("SystemRoot", str(tmp_path))
+    monkeypatch.setattr(private_output.subprocess, "run", unavailable)
+    with pytest.raises(ValueError, match="Não foi possível verificar a ACL"):
+        private_output._check_windows_acl(tmp_path / "synthetic")
+
+
+def test_5d2_output_reservation_is_exclusive_before_loading_data(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    from src.evaluation import phase_5d2_learning as learning
+
+    root = tmp_path / "synthetic"
+    root.mkdir()
+    monkeypatch.setattr(learning, "os", SimpleNamespace(name="nt"))
+    # The ACL is covered separately. Simulate two callers that both validated an empty path.
+    monkeypatch.setattr(learning, "validate_empty_private_output", lambda path, repo: path)
+    calls = []
+
+    def stop_after_reservation():
+        assert (root / ".phase-5d2-in-progress").is_file()
+        calls.append(True)
+        raise RuntimeError("interrompido antes dos dados")
+
+    monkeypatch.setattr(learning.d, "protocol", stop_after_reservation)
+    monkeypatch.setattr(learning, "load_development_data", lambda *args: pytest.fail("Dataset opened"))
+    with pytest.raises(RuntimeError, match="antes dos dados"):
+        learning.run(root)
+    with pytest.raises(FileExistsError):
+        learning.run(root)
+    assert calls == [True]
