@@ -21,7 +21,7 @@ A robustez das atualizações, a agregação robusta, os custos e a arquitetura 
 
 A [síntese da Fase 3](phase-3-summary.md) fecha o âmbito experimental. A proteção por dispositivo ou cliente, a validação de ponta a ponta e a divulgação académica dos resultados reais permanecem pendentes.
 
-[Síntese da Fase 4](phase-4-summary.md) · [Compatibilidade dos mecanismos](security-mechanism-compatibility.md) · [Proposta da Fase 5](phase-5-evaluation-plan.md).
+[Síntese da Fase 4](phase-4-summary.md) · [Compatibilidade dos mecanismos](security-mechanism-compatibility.md).
 
 
 ## Confronto documental na Fase 5A
@@ -39,7 +39,7 @@ Questões pendentes
 - Que elementos do vídeo, do relatório e do repositório devem ser submetidos?
 - Que autorização se aplica aos resultados restritos da Fase 3A e à eventual avaliação reservada?
 
-[Síntese global 5A](phase-5a-global-evidence-consolidation.md) · [Comparabilidade](phase-5a-comparability-matrix.md) · [Artefactos para o relatório](phase-5a-report-artifact-inventory.md).
+[Síntese global 5A](phase-5a-global-evidence-consolidation.md) · [Comparabilidade](phase-5a-comparability-matrix.md).
 
 
 ## Diagnóstico complementar na Fase 5B
@@ -49,16 +49,16 @@ Em loopback WSL2, a matriz sintética 5B reproduziu o contraste de latência mTL
 
 ## Integração funcional na Fase 5C
 
-O adaptador experimental do Flower 1.44.0 transportou os protobuf oficiais SecAgg+ sobre mTLS 1.3, com autenticação Ed25519 dos envelopes e validação de sessão, ronda, etapa, identidade e metadados públicos. As nove sessões sintéticas em loopback confirmaram o FedAvg ponderado perante o oráculo separado. Duas recusas abaixo do limiar conservaram o estado e não libertaram agregado. A evidência cobre o workflow integrado e a disponibilidade programada. A camada de rede oficial Flower, a implantação distribuída, a resistência a conluio e a combinação com DP ou agregação robusta permanecem por avaliar. [Resultados da Fase 5C](phase-5c-integrated-demonstration-results.md) · [Inventário académico preliminar](phase-5c-academic-evidence-inventory.md).
+O adaptador experimental do Flower 1.44.0 transportou os protobuf oficiais SecAgg+ sobre mTLS 1.3, com autenticação Ed25519 dos envelopes e validação de sessão, ronda, etapa, identidade e metadados públicos. As nove sessões sintéticas em loopback confirmaram o FedAvg ponderado perante o oráculo separado. Duas recusas abaixo do limiar conservaram o estado e não libertaram agregado. A evidência cobre o workflow integrado e a disponibilidade programada. A camada de rede oficial Flower, a implantação distribuída, a resistência a conluio e a combinação com DP ou agregação robusta permanecem por avaliar. [Resultados da Fase 5C](phase-5c-integrated-demonstration-results.md).
 
 
 ## Auditoria da proposta na Fase 5D.1
 
-A proposta exige comparar aprendizagem exclusivamente local, centralizada e federada, medir latência de inferência, RAM, CPU e tempo, e enquadrar a viabilidade Edge, Gateway e Cloud. A [auditoria académica](phase-5d-academic-objective-audit.md) identificou a ausência de uma baseline exclusivamente local comparável e a cobertura parcial de inferência. O [plano mínimo](phase-5d2-minimal-evaluation-plan.md) especifica duas avaliações sujeitas a autorização. A [arquitetura final](final-iot-architecture-proposal.md) distingue a implantação futura da evidência de protótipo local. Recomenda-se preservar a avaliação V2-C histórica, incluindo os resultados separados dos dois IPs mistos. A visibilidade pública verificada no GitHub diverge da proposta de repositório privado e fica para decisão do responsável. [Inventário do relatório](phase-5d1-report-inventory.md).
+A proposta exige comparar aprendizagem exclusivamente local, centralizada e federada, medir latência de inferência, RAM, CPU e tempo, e enquadrar a viabilidade Edge, Gateway e Cloud. A [auditoria académica](phase-5d-academic-objective-audit.md) identificou a ausência de uma baseline exclusivamente local comparável e a cobertura parcial de inferência. O [plano mínimo](phase-5d2-minimal-evaluation-plan.md) especifica duas avaliações sujeitas a autorização. A [arquitetura final](final-iot-architecture-proposal.md) distingue a implantação futura da evidência de protótipo local. Recomenda-se preservar a avaliação V2-C histórica, incluindo os resultados separados dos dois IPs mistos. A visibilidade pública verificada no GitHub diverge da proposta de repositório privado e fica para decisão do responsável.
 
 ## Encerramento experimental na Fase 5D.2
 
-As 45 execuções exclusivamente locais e as nove centralizadas completaram a comparação interna com as nove referências FedAvg 1A preservadas. A época/ronda 20 é primária, a seleção por BCE é secundária e a seed é a unidade do emparelhamento. Os novos resultados reais e os respetivos checkpoints permanecem sob acesso local restrito e não privado. Os 18 processos de inferência artificial acrescentam latência por lote, throughput, CPU e RSS na bancada Windows. O âmbito de implantação Edge, Gateway ou Cloud permanece conceptual. A V2-C reservada e os mecanismos DP originais ficaram preservados. [Aprendizagem](phase-5d2-learning-strategies-evaluation.md) · [Inferência](phase-5d2-inference-efficiency-evaluation.md) · [Auditoria, comparabilidade e inventário suplementares](phase-5d2-academic-closeout.md).
+As 45 execuções exclusivamente locais e as nove centralizadas completaram a comparação interna com as nove referências FedAvg 1A preservadas. A época/ronda 20 é primária, a seleção por BCE é secundária e a seed é a unidade do emparelhamento. Os novos resultados reais e os respetivos checkpoints permanecem sob acesso local restrito e não privado. Os 18 processos de inferência artificial acrescentam latência por lote, throughput, CPU e RSS na bancada Windows. O âmbito de implantação Edge, Gateway ou Cloud permanece conceptual. A V2-C reservada e os mecanismos DP originais ficaram preservados. [Aprendizagem](phase-5d2-learning-strategies-evaluation.md) · [Inferência](phase-5d2-inference-efficiency-evaluation.md).
 
 ## Encerramento académico
 

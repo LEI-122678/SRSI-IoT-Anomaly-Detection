@@ -19,4 +19,4 @@
 
 ## Encerramento
 
-A [síntese da Fase 5](phase-5-summary.md), a [síntese experimental final](final-experimental-summary.md) e o [inventário definitivo](final-evidence-index.md) orientam a leitura dos resultados. A [divulgação v1](final-release-register.md) indica as saídas publicadas e as que permanecem restritas. Os [planos da Fase 5](phase-5-evaluation-plan.md), [5B](phase-5b-latency-diagnosis-plan.md), [5C](phase-5c-integrated-demonstration-plan.md) e [5D.2](phase-5d2-minimal-evaluation-plan.md) registam as decisões antes da execução.
+A [síntese da Fase 5](phase-5-summary.md), a [síntese experimental final](final-experimental-summary.md) e o [inventário definitivo](final-evidence-index.md) orientam a leitura dos resultados. A [divulgação v1](final-release-register.md) indica as saídas publicadas e as que permanecem restritas. Os protocolos prospetivos de [5B](phase-5b-latency-diagnosis-plan.md), [5C](phase-5c-integrated-demonstration-plan.md) e [5D.2](phase-5d2-minimal-evaluation-plan.md) registam as decisões antes da execução.

@@ -20,7 +20,7 @@ Os custos reais distinguem inicialização e preparação do modelo local, trein
 
 O arquivo local Windows fica fora do repositório, com ACL dedicada para a conta do operador e SYSTEM, e manifesto privado. Inclui checkpoints, históricos, divergências emparelhadas e tabelas de custos e distribuição de classes. As figuras restritas de F1, precision/recall/FPR, dispersão por cliente e diferenças emparelhadas têm PDF vetorial e PNG de 300 dpi. A leitura académica e eventual exportação exigem aprovação separada das saídas e audiência. Os modelos locais e centralizados são **não privados** e ficam fora da garantia e do orçamento da Fase 3A.
 
-A avaliação reservada histórica V2-C e as matrizes anteriores foram preservadas. Não houve treino DP, consulta aos três IPs reservados ou nova avaliação final. [Complemento académico](phase-5d2-academic-closeout.md).
+A avaliação reservada histórica V2-C e as matrizes anteriores foram preservadas. Não houve treino DP, consulta aos três IPs reservados ou nova avaliação final.
 
 
 ## Atualização editorial · agregados públicos

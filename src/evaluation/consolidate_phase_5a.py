@@ -9,6 +9,9 @@ from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 from src.evaluation.communication_lab.analysis import summarize_session, table
+from src.evaluation.historical_integrity import (
+    PHASE_5A_POLICY, phase_5a_artifact, phase_5a_artifact_status, phase_5a_source_statuses,
+)
 
 ROOT = Path(__file__).resolve().parents[2]
 SEC = "results/security/"
@@ -439,10 +442,36 @@ def build(root=ROOT):
     csv_out("cost-inventory", costs)
     return outputs, sources
 
+def verify_frozen(root=ROOT):
+    rules = json.loads((root / PHASE_5A_POLICY).read_bytes())
+    manifest = json.loads((root / OUT / "manifest.json").read_bytes())
+    if rules["manifest"] != OUT + "manifest.json":
+        raise ValueError("Unexpected Phase 5A manifest path")
+    statuses = phase_5a_source_statuses(root, manifest, rules)
+    for name, status in statuses.items():
+        if status not in {"exact", "line-endings", "sanitized"}:
+            raise ValueError(f"Phase 5A source {name}: {status}")
+    aliases = rules["canonical_artifacts"]
+    for name, expected in manifest["artifacts_sha256"].items():
+        status = phase_5a_artifact_status(root, name, expected, aliases)
+        if status not in {"exact", "canonical-alias"}:
+            raise ValueError(f"Phase 5A artifact {name}: {status}")
+    outputs, sources = build(root)
+    if sources.keys() != manifest["source_sha256"].keys():
+        raise ValueError("Phase 5A source inventory differs from the frozen manifest")
+    for name, data in outputs.items():
+        if name not in manifest["artifacts_sha256"] or data != phase_5a_artifact(root, name, aliases):
+            raise ValueError(f"Phase 5A regenerated output differs: {name}")
+    return statuses
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="verificar sem escrever")
     args = parser.parse_args()
+    if args.check:
+        verify_frozen()
+        return
     outputs, sources = build()
     target = ROOT / OUT
     authored = sorted(p for p in target.iterdir() if p.name not in outputs and p.name != "manifest.json")
@@ -456,10 +485,7 @@ def main():
     ))
     for name, data in outputs.items():
         path = target / name
-        if args.check:
-            assert path.read_bytes() == data, name
-        else:
-            path.write_bytes(data)
+        path.write_bytes(data)
 
 if __name__ == "__main__":
     main()

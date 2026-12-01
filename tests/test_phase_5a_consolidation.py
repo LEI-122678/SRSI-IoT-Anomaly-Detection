@@ -6,9 +6,10 @@ from math import isclose
 
 import pytest
 
-from src.evaluation.consolidate_phase_5a import METRICS, OUT, ROOT, build, digest, rounded
+from src.evaluation.consolidate_phase_5a import METRICS, OUT, ROOT, build, digest, rounded, verify_frozen
 from src.evaluation.historical_integrity import (
-    PHASE_5A_POLICY, phase_5a_artifact, read_source, source_status,
+    PHASE_5A_POLICY, PHASE_5A_SANITIZATION, phase_5a_artifact, sanitized_bytes,
+    source_status, verify_sanitization,
 )
 
 DIRECTORY = ROOT / OUT
@@ -36,14 +37,35 @@ def test_manifest_and_sources():
             assert digest((ROOT / aliases[name]).read_bytes()) == value
     assert rules["manifest"] == OUT + "manifest.json"
     assert set(rules["text"]) <= set(manifest["source_sha256"])
-    for name, value in manifest["source_sha256"].items():
-        status = source_status(read_source(ROOT, name), value,
-                               text_representations=rules["text"].get(name))
-        assert status in {"exact", "line-endings"}, (name, status)
+    statuses = verify_frozen()
+    catalog = json.loads((ROOT / PHASE_5A_SANITIZATION).read_bytes())
+    assert {name for name, status in statuses.items() if status == "sanitized"} == catalog["entries"].keys()
 
     outputs, sources = build()
     assert sources.keys() == manifest["source_sha256"].keys()
     assert all(phase_5a_artifact(ROOT, name, aliases) == value for name, value in outputs.items())
+
+
+@pytest.mark.parametrize(("field", "value"), [
+    ("f1", 0.9), ("count", 11), ("seed", 7), ("seconds", 3.0),
+    ("checkpoint", "<CHECKPOINT_DIR>/other.pt"), ("extra", []),
+])
+def test_sanitization_rejects_changes_outside_authorized_value(field, value):
+    report = dict(checkpoint="/example/old/weights.pt", f1=0.8, count=10, seed=42, seconds=2.0)
+    original = json.dumps(report).encode()
+    public = sanitized_bytes(original, "checkpoint")
+    expected = digest(original)
+    entry = dict(sha256=digest(public), historical_blob_sha256=expected,
+                 historical_manifest_sha256=expected, field="checkpoint")
+    assert verify_sanitization(original, public, entry)
+    assert source_status(public, expected, sanitized=entry) == "sanitized"
+    edited = json.loads(public)
+    edited[field] = value
+    modified = json.dumps(edited).encode()
+    assert source_status(modified, expected, sanitized=entry) == "different"
+    assert not verify_sanitization(original, modified, dict(entry, sha256=digest(modified)))
+    assert source_status(public, "0" * 64, sanitized=entry) == "different"
+    assert source_status(None, expected, sanitized=entry) == "missing"
 
 
 def test_inventory_units_and_no_double_counting():

@@ -37,7 +37,7 @@ O relógio de CPU teve granularidade empírica de 15,625 ms perante períodos ac
 
 No **Edge**, manter amostras na origem e perfilar GRU e LSTM primeiro pelo menor estado e pelos perfis unitários observados. No **Gateway**, colocar inferência em lote ou treino local se a capacidade e o domínio de confiança permitirem, incluindo pré-processamento, concorrência e retenção no orçamento. No **Cloud**, coordenar participação e quórum, publicar estados e verificar identidade e metadados; proteger tráfego com mTLS e vincular o contexto com Ed25519. SecAgg+ limita o que o agregador observa na fronteira defendida. A escolha de mecanismos robustos que precisam de valores individuais e a garantia DP requerem protocolos e políticas próprios. Registar orçamentos de p95, RAM, CPU, throughput, comunicação por ronda, disponibilidade e qualidade de deteção em cada alvo. Os custos loopback ajudam a dimensionar ensaios, e não medem a implantação. A escolha do modelo fica condicionada à utilidade e FPR autorizadas e ao perfil do dispositivo-alvo. [Diagrama vetorial existente](figures/final-iot-architecture.pdf) · [Fronteiras de confiança](final-iot-architecture-proposal.md).
 
-[Objetivos finais](final-academic-objective-matrix.md) · [Plano de divulgação](final-academic-release-decision.md) · [Índice do relatório](final-report-outline.md).
+[Objetivos finais](final-academic-objective-matrix.md) · [Plano de divulgação](final-academic-release-decision.md).
 
 ## Resultados reais autorizados · versão 1
 
