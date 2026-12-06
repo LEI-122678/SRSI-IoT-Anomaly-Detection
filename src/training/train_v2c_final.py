@@ -1,3 +1,5 @@
+"""Train the frozen V2-C final centralized models across the 37 development IPs."""
+
 from pathlib import Path
 import argparse
 import json
@@ -205,7 +207,7 @@ def train_final(name, seed, protocol):
 
 
 def main():
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--model",
         choices=["gru", "lstm", "transformer", "all"],

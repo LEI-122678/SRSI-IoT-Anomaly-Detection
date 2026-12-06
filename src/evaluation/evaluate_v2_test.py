@@ -1,3 +1,4 @@
+"""Evaluate V2-B baselines and checkpoints on the temporal test split."""
 
 from pathlib import Path
 

@@ -1,9 +1,9 @@
+"""Configure and run the single-round Flower FedAvg demonstration server."""
 
 from pathlib import Path
 import json
 
 import numpy as np
-import os
 import pandas as pd
 import torch
 

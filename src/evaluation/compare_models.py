@@ -1,3 +1,4 @@
+"""Compare prototype GRU, LSTM, and Transformer models on the temporal scanning split."""
 
 from pathlib import Path
 import json

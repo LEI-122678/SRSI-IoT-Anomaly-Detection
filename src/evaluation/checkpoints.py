@@ -9,6 +9,7 @@ from torch import nn
 
 
 def load_model_checkpoint(path: Path, model: nn.Module) -> Mapping:
+    """Load a tensor-only checkpoint on CPU and verify its state_dict matches ``model``."""
     if not path.is_file():
         raise FileNotFoundError(f"Checkpoint não encontrado: {path.name}")
 

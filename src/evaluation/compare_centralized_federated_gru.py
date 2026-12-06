@@ -1,3 +1,4 @@
+"""Compare historical V2-B centralized and federated GRU checkpoints on validation."""
 
 import argparse
 from pathlib import Path

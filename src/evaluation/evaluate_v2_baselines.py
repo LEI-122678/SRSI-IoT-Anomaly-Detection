@@ -1,3 +1,4 @@
+"""Evaluate simple non-sequential V2-B baselines on the temporal validation split."""
 
 from pathlib import Path
 

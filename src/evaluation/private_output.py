@@ -106,4 +106,5 @@ def validate_private_directory(path: Path, repository: Path, *, empty: bool = Fa
 
 
 def validate_empty_private_output(path: Path, repository: Path) -> Path:
+    """Validate that ``path`` is an existing, empty, platform-restricted private directory."""
     return validate_private_directory(path, repository, empty=True)

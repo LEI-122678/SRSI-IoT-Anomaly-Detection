@@ -1,3 +1,4 @@
+"""Train the initial prototype GRU classifier on the temporal scanning split."""
 
 from pathlib import Path
 import json

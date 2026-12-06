@@ -1,3 +1,4 @@
+"""Train centralized GRU, LSTM, and Transformer models for the V2-B temporal split."""
 
 from pathlib import Path
 import argparse
@@ -330,7 +331,7 @@ def train_model(name, seed, device):
 
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description=__doc__)
 
     parser.add_argument(
         "--model",

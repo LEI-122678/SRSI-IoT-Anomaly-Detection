@@ -1,3 +1,4 @@
+"""Measure V2-B CPU inference latency and throughput across saved checkpoints."""
 
 from pathlib import Path
 import time

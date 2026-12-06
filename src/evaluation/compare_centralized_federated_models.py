@@ -1,3 +1,4 @@
+"""Compare historical V2-B centralized and federated checkpoints across all architectures."""
 
 import argparse
 from pathlib import Path

@@ -1,10 +1,10 @@
+"""Evaluate V2-C internal centralized checkpoints on the mixed-traffic IP subset."""
 
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import torch
-from sklearn.metrics import confusion_matrix
 
 from src.models.gru import GRUClassifier
 from src.models.lstm import LSTMClassifier
