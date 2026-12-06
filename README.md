@@ -21,7 +21,7 @@ A [versão científica congelada](https://github.com/LEI-122678/SRSI-IoT-Anomaly
 
 [Grupo A · DP](results/security/phase-3a-academic-v1/README.md) · [Grupo B · Aprendizagem](results/security/phase-5d2-learning-academic-v1/README.md) · [Demonstração](docs/experiments/phase-5c-demonstration-README.md) · [Proposta IoT](docs/experiments/final-iot-architecture-proposal.md) · [Registo de divulgação](docs/experiments/final-release-register.md)
 
-O código em `src/` usa PyTorch, Flower e cryptography. `configs/` contém os desenhos experimentais, `tests/` contém as suites e `results/` contém a evidência publicada. Obter os dados da UNSW e seguir as condições de uso académico e as oito referências exigidas. [ToN_IoT oficial](https://research.unsw.edu.au/projects/toniot-datasets) · [Atribuição e condições](docs/experiments/final-dataset-terms.md)
+O código em `src/` usa PyTorch, Flower e cryptography. [`configs/`](configs/README.md) contém os desenhos experimentais, `tests/` contém as suites e `results/` contém a evidência publicada. Obter os dados da UNSW e seguir as condições de uso académico e as oito referências exigidas. [ToN_IoT oficial](https://research.unsw.edu.au/projects/toniot-datasets) · [Atribuição e condições](docs/experiments/final-dataset-terms.md)
 
 ## Windows · preparar um ambiente novo
 
@@ -31,7 +31,9 @@ A versão experimental foi Python 3.14.3. Executar na raiz do repositório.
 py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-windows.txt
 .\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m compileall -q src tests
 .\.venv\Scripts\python.exe -B -m pytest -q -p no:cacheprovider -m "public and fast"
+.\.venv\Scripts\python.exe -B -m src.evaluation.consolidate_phase_5a --check
 ```
 
 A seleção rápida usa fixtures e artefactos públicos. Os testes privados e os dos ZIP históricos têm seleções próprias. A suite 5B também pode verificar o ZIP histórico da Fase 5A quando fornecido. A reprodução sobre dados originais e a verificação de checkpoints excluídos requerem acesso local autorizado. [Matriz de execução](docs/reproducibility.md)
