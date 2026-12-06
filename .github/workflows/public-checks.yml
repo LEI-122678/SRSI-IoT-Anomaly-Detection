@@ -25,3 +25,4 @@ jobs:
       - run: python -m pip check
       - run: python -m compileall -q src tests
       - run: python -B -m pytest -q -p no:cacheprovider -m "public and fast"
+      - run: python -B -m src.evaluation.consolidate_phase_5a --check

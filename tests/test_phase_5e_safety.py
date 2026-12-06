@@ -272,3 +272,21 @@ def test_5d2_output_reservation_is_exclusive_before_loading_data(tmp_path, monke
     with pytest.raises(FileExistsError):
         learning.run(root)
     assert calls == [True]
+
+
+def test_public_json_configs_are_valid_utf8_and_finite():
+    import json
+
+    configs_dir = Path(__file__).resolve().parents[1] / "configs"
+    config_files = sorted(configs_dir.glob("*.json"))
+    assert config_files
+
+    def reject_nonfinite(constant):
+        raise ValueError(f"Non-finite JSON constant: {constant}")
+
+    for path in config_files:
+        parsed = json.loads(
+            path.read_text(encoding="utf-8"),
+            parse_constant=reject_nonfinite,
+        )
+        assert isinstance(parsed, dict) and parsed, path.name
